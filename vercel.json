@@ -1,0 +1,19 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "redirects": [
+    { "source": "/index.html", "destination": "/", "permanent": true },
+    { "source": "/about.html", "destination": "/about", "permanent": true },
+    { "source": "/under-the-tree.html", "destination": "/under-the-tree", "permanent": true },
+    { "source": "/books.html", "destination": "/books", "permanent": true },
+    { "source": "/media.html", "destination": "/media", "permanent": true },
+    { "source": "/impact.html", "destination": "/impact", "permanent": true },
+    { "source": "/gallery.html", "destination": "/gallery", "permanent": true },
+    { "source": "/contact.html", "destination": "/contact", "permanent": true },
+    { "source": "/sources.html", "destination": "/sources", "permanent": true },
+    { "source": "/purple-tint.html", "destination": "/", "permanent": true },
+    { "source": "/purple-tint", "destination": "/", "permanent": true }
+  ],
+  "rewrites": [
+    { "source": "/(.*)", "destination": "/index.html" }
+  ]
+}

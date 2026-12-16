@@ -1,0 +1,16 @@
+# dependencies & build output
+node_modules/
+dist/
+
+# original static site (kept locally only)
+V1/
+
+# vercel / env
+.vercel/
+.env
+.env.*
+
+# editor / OS
+.DS_Store
+Thumbs.db
+*.log
