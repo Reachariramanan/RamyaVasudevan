@@ -2,8 +2,9 @@
 node_modules/
 dist/
 
-# original static site (kept locally only)
+# archived earlier versions (kept locally only; V2 is also tagged v2.0.0 in git)
 V1/
+V2/
 
 # vercel / env
 .vercel/
