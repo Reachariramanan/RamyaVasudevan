@@ -14,6 +14,10 @@
     { "source": "/purple-tint", "destination": "/", "permanent": true }
   ],
   "rewrites": [
+    { "source": "/api/admin/:a/:b", "destination": "/api/admin/r?__p=:a/:b" },
+    { "source": "/api/admin/:a/:b/:c", "destination": "/api/admin/r?__p=:a/:b/:c" },
+    { "source": "/api/content/:a/:b", "destination": "/api/content/r?__p=:a/:b" },
+    { "source": "/api/img/:a/:b", "destination": "/api/img/r?__p=:a/:b" },
     { "source": "/sitemap.xml", "destination": "/api/seo/sitemap" },
     { "source": "/blog/:slug", "destination": "/api/seo/post?slug=:slug" },
     { "source": "/((?!api/).*)", "destination": "/index.html" }

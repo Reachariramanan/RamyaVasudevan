@@ -75,6 +75,9 @@ export function setCookie(res, name, value, { maxAge, secure = true } = {}) {
 /** Path segments after the route's own folder, e.g. /api/admin/posts/abc -> ['posts','abc'] */
 export function segments(req, base) {
   const url = new URL(req.url, 'http://localhost');
+  // On Vercel, deeper paths are rewritten (see vercel.json) to /api/<base>/r?__p=<the real path>.
+  const p = url.searchParams.get('__p');
+  if (p) return p.split('/').filter(Boolean);
   const rest = url.pathname.replace(/^\/api\//, '').replace(new RegExp(`^${base}/?`), '');
   return rest.split('/').filter(Boolean).map(decodeURIComponent);
 }
