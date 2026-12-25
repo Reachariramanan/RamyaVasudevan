@@ -1,61 +1,77 @@
+import { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
 import PageHero from '../components/PageHero.jsx';
 import { ExtLink, APPLE_PODCASTS, UNDER_THE_TREE } from '../components/ExtLink.jsx';
+import { content } from '../lib/api.js';
+import { youtubeId } from '../lib/youtube.js';
+import { DEFAULT_MEDIA, MEDIA_LABELS } from '../data/defaultMedia.js';
 import usePageMeta from '../hooks/usePageMeta.js';
 
-const VIDEOS = [
-  ['umt11vICOFk', 'Ananda Vikatan interview', 'Stories reduce anxiety and calm the mind', 'This long-form interview provides context for selected pull-quotes used across the site.'],
-  ['mJntCeQUULY', 'Shruti TV Literature', 'Avalum Naanum launch & Aranganodu Pozhudhugal introduction', 'Book-launch coverage from February 2026, including the Aranganodu Pozhudhugal introduction.'],
-  ['s1ON1EF3eBk', 'Maalaimalar', 'A rare storyteller of 1,000+ stories', 'A public profile / interview centred on her storytelling work.'],
-  ['4APbl-xak-g', 'VK Records', 'Asadu · La Sa Ra · Under the Tree', 'A literary storytelling video explicitly credited to Ramya Vasudevan / Under the Tree.'],
-  ['ObVMVTW76Jk', 'VK Records', 'Temples of India · Srirangam · Episode 01', 'A spiritual series about Srirangam, narrated by Ramya Vasudevan.'],
-  ['f5hQst6TOJY', 'VK Records', 'Kurukshetram · Day 11', 'Part of the documented Kurukshetra spiritual series.'],
-];
-
-const PRESS = [
-  ['Thendral · Apr 2024', '1,600-story profile', 'Early life, reading, the 2019 origin story, libraries, narration style and Siruvani recognition.', 'https://www.tamilonline.com/thendral/article.aspx?aid=15505'],
-  ['Dinamalar · May 2025', '“Every story is a seed”', 'Daily schedule, 2,100+ story milestone, books, libraries and the ad-free philosophy.', 'https://www.dinamalar.com/weekly/virunthinar-paguthi/every-story-is-a-seed-amazing-storyteller-ramya-vasudevan/3921513'],
-  ['Jeyamohan.in · Jun 2026', 'Writer / storyteller profile', 'A brief author profile describing her as a Tamil writer, storyteller and children’s-book author.', 'https://www.jeyamohan.in/233286/'],
-];
+const WATCH_TYPES = ['interview', 'speech', 'talk', 'video'];
+const FILTERS = [['all', 'All'], ['interview', 'Interviews'], ['speech', 'Speeches'], ['talk', 'Talks & events'], ['video', 'Videos']];
+const newestFirst = (a, b) => (b.date ? new Date(b.date).getTime() : 0) - (a.date ? new Date(a.date).getTime() : 0);
 
 export default function Media() {
   usePageMeta({
     title: 'Listen & Watch — Ramya Vasudevan',
-    description: 'YouTube, podcast, press and media links for Ramya Vasudevan.',
+    description: 'Interviews, speeches, talks, podcast and press links for Ramya Vasudevan.',
   });
+
+  const [items, setItems] = useState(DEFAULT_MEDIA);
+  const [filter, setFilter] = useState('all');
+
+  useEffect(() => {
+    content.media().then((list) => { if (list.length) setItems(list); }).catch(() => {});
+  }, []);
+
+  const watch = items.filter((i) => WATCH_TYPES.includes(i.type)).sort(newestFirst);
+  const press = items.filter((i) => i.type === 'press').sort(newestFirst);
+  const shown = watch.filter((i) => filter === 'all' || i.type === filter);
 
   return (
     <>
       <PageHero
-        eyebrow="Video · podcast · press"
+        eyebrow="Interviews · speeches · podcast · press"
         title={<>Let the archive <em>speak.</em></>}
-        lede="A media page works best when it feels playable at a glance: real YouTube thumbnails, direct listening links, press cards and short context notes instead of a wall of URLs."
+        lede="Every interview, speech and talk in one place: real video thumbnails, direct listening links and press cards with short context notes instead of a wall of URLs."
         actions={<><ExtLink className="button button-primary" href={APPLE_PODCASTS}>Listen on Apple Podcasts ↗</ExtLink><ExtLink className="button" href={UNDER_THE_TREE}>Under the Tree website ↗</ExtLink></>}
-        note="YouTube cards below use official public video links discovered during this build."
+        note="New interviews and talks are added here as they happen."
         image="/assets/images/oil-pastel-speech-at-the-podium.webp"
         imageAlt="Painterly portrait of Ramya Vasudevan"
       />
 
       <section className="section shell">
         <div className="section-head">
-          <div><p className="section-kicker">Watch</p><h2>Selected video doorway.</h2></div>
-          <p>Video thumbnails are pulled from YouTube by video ID when the page is online, so the site feels current without bundling copies of third-party thumbnails.</p>
+          <div><p className="section-kicker">Watch</p><h2>Interviews, speeches &amp; talks.</h2></div>
+          <p>Thumbnails come straight from YouTube, so each card opens the original video.</p>
         </div>
-        <div className="media-grid">
-          {VIDEOS.map(([id, tag, title, text]) => (
-            <article className="media-card" key={id}>
-              <div className="media-thumb">
-                <img loading="lazy" src={`https://img.youtube.com/vi/${id}/hqdefault.jpg`} alt={`YouTube thumbnail for ${title}`} />
-                <span className="play">▶</span>
-              </div>
-              <div className="media-body">
-                <span className="tag">{tag}</span>
-                <h3>{title}</h3>
-                <p>{text}</p>
-                <ExtLink href={`https://www.youtube.com/watch?v=${id}`}>Watch on YouTube ↗</ExtLink>
-              </div>
-            </article>
+        <div className="filter-bar" role="group" aria-label="Filter videos">
+          {FILTERS.map(([key, label]) => (
+            <button key={key} type="button" className={filter === key ? 'filter-btn active' : 'filter-btn'} aria-pressed={filter === key} onClick={() => setFilter(key)}>{label}</button>
           ))}
+        </div>
+        {shown.length === 0 && <p className="notice">Nothing in this group yet.</p>}
+        <div className="media-grid">
+          {shown.map((i) => {
+            const id = youtubeId(i.url);
+            const thumb = i.thumb || (id ? `https://img.youtube.com/vi/${id}/hqdefault.jpg` : '');
+            return (
+              <article className="media-card" key={i.id}>
+                {thumb && (
+                  <div className="media-thumb">
+                    <img loading="lazy" src={thumb} alt={`Thumbnail for ${i.title}`} />
+                    <span className="play">▶</span>
+                  </div>
+                )}
+                <div className="media-body">
+                  <span className="tag">{MEDIA_LABELS[i.type]}{i.source ? ` · ${i.source}` : ''}</span>
+                  <h3>{i.title}</h3>
+                  {i.description && <p>{i.description}</p>}
+                  <ExtLink href={i.url}>{id ? 'Watch on YouTube ↗' : 'Open ↗'}</ExtLink>
+                </div>
+              </article>
+            );
+          })}
         </div>
       </section>
 
@@ -71,24 +87,26 @@ export default function Media() {
         </div>
       </section>
 
-      <section className="section shell">
-        <div className="section-head">
-          <div><p className="section-kicker">Read / press</p><h2>Profiles, interviews & public records.</h2></div>
-          <p>These are the core web sources visitors can use to go deeper without turning the main pages into footnote-heavy research documents.</p>
-        </div>
-        <div className="media-grid">
-          {PRESS.map(([tag, title, text, href]) => (
-            <article className="media-card" key={href}>
-              <div className="media-body">
-                <span className="tag">{tag}</span>
-                <h3>{title}</h3>
-                <p>{text}</p>
-                <ExtLink href={href}>Read ↗</ExtLink>
-              </div>
-            </article>
-          ))}
-        </div>
-      </section>
+      {press.length > 0 && (
+        <section className="section shell">
+          <div className="section-head">
+            <div><p className="section-kicker">Read / press</p><h2>Profiles, interviews & public records.</h2></div>
+            <p>The core web sources for going deeper without turning the main pages into footnote-heavy research documents.</p>
+          </div>
+          <div className="media-grid">
+            {press.map((i) => (
+              <article className="media-card" key={i.id}>
+                <div className="media-body">
+                  <span className="tag">{i.source || 'Press'}</span>
+                  <h3>{i.title}</h3>
+                  {i.description && <p>{i.description}</p>}
+                  <ExtLink href={i.url}>Read ↗</ExtLink>
+                </div>
+              </article>
+            ))}
+          </div>
+        </section>
+      )}
     </>
   );
 }

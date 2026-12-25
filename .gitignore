@@ -15,3 +15,5 @@ V2/
 .DS_Store
 Thumbs.db
 *.log
+
+.env*

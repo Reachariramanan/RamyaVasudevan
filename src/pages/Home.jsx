@@ -1,5 +1,6 @@
 import { Link } from 'react-router-dom';
 import Reveal from '../components/Reveal.jsx';
+import LatestCarousel from '../components/LatestCarousel.jsx';
 import { GalleryItem } from '../components/Lightbox.jsx';
 import { ExtLink, APPLE_PODCASTS } from '../components/ExtLink.jsx';
 import usePageMeta from '../hooks/usePageMeta.js';
@@ -45,6 +46,8 @@ export default function Home() {
           </Reveal>
         </div>
       </section>
+
+      <LatestCarousel />
 
       <section className="identity-strip" aria-label="Ramya Vasudevan at a glance">
         <div className="shell identity-grid">
