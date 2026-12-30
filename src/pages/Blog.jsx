@@ -36,6 +36,11 @@ export default function Blog() {
     loadCatalogue().then(setCatalogue).catch(() => setFailed(true));
   }, []);
 
+  // What the list on screen was loaded for. Until it matches what is asked for, say it is loading
+  // rather than showing the previous list under the new filter's name.
+  const wanted = JSON.stringify([q, tag, genre, page]);
+  const loading = !!view && view.wanted !== wanted;
+
   useEffect(() => {
     if (!catalogue) return undefined;
     let live = true;
@@ -47,7 +52,7 @@ export default function Blog() {
       const refs = filterRows([...index.rows, ...extraRows(extra)], { q, tag, genre });
       return { ...(await refsPage({ ...common, refs })), tagLabel: index.labels[tag]?.[0] };
     })()
-      .then((v) => live && (setView(v), setFailed(false)))
+      .then((v) => live && (setView({ ...v, wanted }), setFailed(false)))
       .catch(() => live && setFailed(true));
     return () => { live = false; };
   }, [catalogue, q, tag, genre, page]);
@@ -123,7 +128,8 @@ export default function Blog() {
                 })}
               </details>
             )}
-            {filtered && view && (
+            {loading && !failed && <p className="result-line" role="status">Loading…</p>}
+            {filtered && view && !loading && (
               <p className="result-line" aria-live="polite">
                 {view.total} {view.total === 1 ? 'post' : 'posts'}
                 {tag && <> about <strong>{tagLabel}</strong></>}
@@ -136,7 +142,7 @@ export default function Blog() {
         )}
 
         {view?.items.length > 0 && (
-          <div className="card-grid blog-grid">
+          <div className={loading ? 'card-grid blog-grid is-loading' : 'card-grid blog-grid'} aria-busy={loading}>
             {view.items.map((p) => (
               <Reveal as="article" className="card post-card" key={p.slug}>
                 {p.cover && (
