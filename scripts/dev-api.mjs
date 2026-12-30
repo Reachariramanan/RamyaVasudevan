@@ -2,18 +2,13 @@
 // Usage: node scripts/dev-api.mjs   (then `npm run dev`; Vite proxies /api to this port)
 // Reads .env.local, maps /api/** onto the files in api/, and fills req.query like Vercel does.
 // Outside production the Blob keys carry a "dev/" prefix, so this never touches live content.
-import { readFileSync, existsSync, readdirSync } from 'node:fs';
+import { readdirSync } from 'node:fs';
 import { createServer } from 'node:http';
-import { join, resolve } from 'node:path';
+import { join } from 'node:path';
 import { pathToFileURL } from 'node:url';
+import { loadEnv, root } from './load-env.mjs';
 
-const root = resolve(import.meta.dirname, '..');
-if (existsSync(join(root, '.env.local'))) {
-  for (const line of readFileSync(join(root, '.env.local'), 'utf8').split(/\r?\n/)) {
-    const m = line.match(/^([A-Z0-9_]+)=(.*)$/);
-    if (m && !(m[1] in process.env)) process.env[m[1]] = m[2].replace(/^"(.*)"$/, '$1');
-  }
-}
+loadEnv();
 
 // Build the route table: api/auth/[action].js -> /api/auth/:action, [...path] -> catch-all.
 const routes = [];

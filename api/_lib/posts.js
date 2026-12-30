@@ -1,5 +1,7 @@
 // Pure helpers for blog posts: slugs, input cleaning, index entries. No I/O, so they are unit-tested.
 import { randomBytes } from 'node:crypto';
+import { isGenre } from '../../src/data/genres.js';
+import { cleanSource } from '../../src/data/sources.js';
 
 export const SLUG_RE = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
 const MAX = { title: 200, excerpt: 400, tag: 40, tags: 10, body: 200_000 };
@@ -38,6 +40,7 @@ function isoOrEmpty(v) {
 export function cleanMeta(input = {}) {
   const tags = Array.isArray(input.tags) ? input.tags : [];
   const cover = str(input.cover, 300);
+  const source = cleanSource(input.source);
   return {
     title: str(input.title, MAX.title),
     slug: isValidSlug(input.slug) ? input.slug : '',
@@ -46,6 +49,8 @@ export function cleanMeta(input = {}) {
     theme: /^[a-z0-9-]{1,40}$/.test(input.theme || '') ? input.theme : '',
     cover: cover.startsWith('/api/img/') ? cover : '', // only our own image URLs
     publishAt: isoOrEmpty(input.publishAt),
+    genre: isGenre(input.genre) ? input.genre : '',
+    ...(source ? { source } : {}), // set only on imported posts
   };
 }
 
@@ -58,6 +63,13 @@ export function readingMinutes(body) {
   return Math.max(1, Math.round(words / 180));
 }
 
+// Markdown pictures that live in our own store: ![alt](/api/img/...)
+const BODY_IMAGE = /!\[(?:\\.|[^\]\\])*\]\((\/api\/img\/[^\s)]+)[^)]*\)/g;
+
+/** Cover first, then the pictures in the text, each once. The Gallery is built from these. */
+export const postImages = (cover, body) =>
+  [...new Set([cover, ...[...String(body || '').matchAll(BODY_IMAGE)].map((m) => m[1])].filter(Boolean))].slice(0, 20);
+
 /** Entry stored in blog/index.json for a published post. */
 export function indexEntry(slug, meta, body) {
   return {
@@ -67,6 +79,9 @@ export function indexEntry(slug, meta, body) {
     tags: meta.tags || [],
     theme: meta.theme || '',
     cover: meta.cover || '',
+    images: postImages(meta.cover, body),
+    genre: meta.genre || '',
+    ...(meta.source ? { source: meta.source } : {}),
     date: meta.publishAt || meta.publishedAt,
     readingMinutes: readingMinutes(body),
   };

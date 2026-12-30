@@ -5,6 +5,8 @@ import Markdown from '../components/Markdown.jsx';
 import { content, ApiError } from '../lib/api.js';
 import { formatDate } from './Blog.jsx';
 import usePageMeta from '../hooks/usePageMeta.js';
+import { genreLabel } from '../data/genres.js';
+import { SOURCES } from '../data/sources.js';
 
 export default function BlogPost() {
   const { slug } = useParams();
@@ -55,11 +57,20 @@ export default function BlogPost() {
       <p className="post-back"><Link to="/blog">← All posts</Link></p>
       <BlogFrame themeId={meta.theme}>
         <header className="post-head">
-          <p className="post-meta">{formatDate(meta.date)}{meta.tags?.length ? ` · ${meta.tags.map((t) => `#${t}`).join(' ')}` : ''}</p>
+          <p className="post-meta">
+            {meta.genre && <><Link to={`/blog?genre=${meta.genre}`}>{genreLabel(meta.genre)}</Link> · </>}
+            {formatDate(meta.date)}{meta.tags?.length ? ` · ${meta.tags.map((t) => `#${t}`).join(' ')}` : ''}
+          </p>
           <h1>{meta.title}</h1>
         </header>
         {meta.cover && <img className="post-hero-img" src={meta.cover} alt="" />}
         <div className="post-body"><Markdown>{body}</Markdown></div>
+        {SOURCES[meta.source?.platform] && (
+          <p className="post-source">
+            Source: {SOURCES[meta.source.platform].label} ·{' '}
+            <a href={meta.source.url} target="_blank" rel="noopener noreferrer">View original post ↗</a>
+          </p>
+        )}
         <footer className="post-foot">
           <a className="button" href={`https://wa.me/?text=${encodeURIComponent(`${meta.title} ${url}`)}`} target="_blank" rel="noopener noreferrer">Share on WhatsApp ↗</a>
           <button type="button" className="button" onClick={copy}>{copied ? 'Link copied ✓' : 'Copy link'}</button>

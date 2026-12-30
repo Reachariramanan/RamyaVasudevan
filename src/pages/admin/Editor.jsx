@@ -11,6 +11,8 @@ import { youtubeId } from '../../lib/youtube.js';
 import { THEMES, themeById, borderDataUri } from '../../themes/blogThemes.js';
 import BlogFrame from '../../components/BlogFrame.jsx';
 import Markdown from '../../components/Markdown.jsx';
+import { GENRES } from '../../data/genres.js';
+import { SOURCES } from '../../data/sources.js';
 
 const pad = (n) => String(n).padStart(2, '0');
 const toLocalInput = (iso) => {
@@ -19,7 +21,7 @@ const toLocalInput = (iso) => {
   return `${d.getFullYear()}-${pad(d.getMonth() + 1)}-${pad(d.getDate())}T${pad(d.getHours())}:${pad(d.getMinutes())}`;
 };
 
-const EMPTY_META = { title: '', slug: '', excerpt: '', tagsText: '', theme: '', cover: '', publishAt: '' };
+const EMPTY_META = { title: '', slug: '', excerpt: '', tagsText: '', theme: '', cover: '', publishAt: '', genre: '', source: null };
 
 const toPayload = (m) => ({
   title: m.title,
@@ -29,6 +31,7 @@ const toPayload = (m) => ({
   theme: m.theme,
   cover: m.cover,
   publishAt: m.publishAt ? new Date(m.publishAt).toISOString() : '',
+  genre: m.genre,
 });
 
 const fromServer = (meta = {}) => ({
@@ -39,6 +42,8 @@ const fromServer = (meta = {}) => ({
   theme: meta.theme || '',
   cover: meta.cover || '',
   publishAt: toLocalInput(meta.publishAt),
+  genre: meta.genre || '',
+  source: meta.source || null, // read-only here; the server keeps its own copy
 });
 
 function ThemePicker({ value, onChange }) {
@@ -246,6 +251,10 @@ export default function Editor() {
 
   const publish = async () => {
     if (!meta.title.trim()) return setError('Please add a title first.');
+    if (meta.source && !meta.genre) {
+      document.getElementById('post-genre')?.focus(); // also scrolls it into view
+      return setError('Please choose a genre first.');
+    }
     setBusy('Publishing…');
     setError('');
     try {
@@ -314,6 +323,19 @@ export default function Editor() {
         </section>
 
         <aside className="editor-side">
+          {meta.source && (
+            <p className="admin-note">
+              From {SOURCES[meta.source.platform]?.label}.{' '}
+              <a href={meta.source.url} target="_blank" rel="noopener noreferrer">View the original ↗</a>
+            </p>
+          )}
+
+          <label htmlFor="post-genre">Genre</label>
+          <select id="post-genre" value={meta.genre} onChange={setField('genre')}>
+            <option value="">Choose a genre…</option>
+            {GENRES.map((g) => <option key={g.id} value={g.id}>{g.label}</option>)}
+          </select>
+
           <fieldset>
             <legend>Border theme</legend>
             <ThemePicker value={meta.theme} onChange={(v) => setValue('theme', v)} />
@@ -343,7 +365,7 @@ export default function Editor() {
             </>
           )}
 
-          <label htmlFor="post-when">{status === 'published' ? 'Date shown on the post' : 'Publish later (optional)'}</label>
+          <label htmlFor="post-when">{status === 'published' || meta.source ? 'Date shown on the post' : 'Publish later (optional)'}</label>
           <input id="post-when" type="datetime-local" value={meta.publishAt} onChange={setField('publishAt')} />
 
           <div className="admin-actions stack">

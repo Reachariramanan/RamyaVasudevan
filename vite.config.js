@@ -9,6 +9,6 @@ export default defineConfig({
   },
   test: {
     environment: 'node',
-    include: ['api/**/*.test.js', 'src/**/*.test.js'],
+    include: ['api/**/*.test.js', 'src/**/*.test.js', 'scrapers/**/*.test.js'],
   },
 });

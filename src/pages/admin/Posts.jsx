@@ -2,6 +2,7 @@ import { useCallback, useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { api } from '../../lib/api.js';
 import { formatDate } from '../Blog.jsx';
+import { SOURCES } from '../../data/sources.js';
 
 export default function Posts() {
   const [data, setData] = useState(null);
@@ -25,6 +26,32 @@ export default function Posts() {
   if (error) return <p className="admin-error" role="alert">{error}</p>;
   if (!data) return <p className="admin-note">Loading…</p>;
 
+  const written = data.drafts.filter((d) => !d.source);
+  // Imported drafts, one group per source, newest original post first.
+  const imported = Object.entries(SOURCES)
+    .map(([platform, { label }]) => ({
+      label,
+      drafts: data.drafts.filter((d) => d.source?.platform === platform).sort((a, b) => new Date(b.date) - new Date(a.date)),
+    }))
+    .filter((g) => g.drafts.length > 0);
+
+  const draftList = (drafts, detail) => (
+    <ul className="admin-list">
+      {drafts.map((d) => (
+        <li key={d.id}>
+          <div>
+            <strong>{d.title || 'Untitled draft'}</strong>
+            <small>{detail(d)}</small>
+          </div>
+          <div className="admin-actions">
+            <Link className="admin-btn" to={`/admin/posts/${d.id}`}>Edit</Link>
+            <button type="button" className="admin-btn danger" onClick={() => remove(d.id, d.title)}>Delete</button>
+          </div>
+        </li>
+      ))}
+    </ul>
+  );
+
   return (
     <>
       <div className="admin-head">
@@ -33,21 +60,16 @@ export default function Posts() {
       </div>
 
       <h2>Drafts</h2>
-      {data.drafts.length === 0 && <p className="admin-note">No drafts. Press “Write a new post” to begin.</p>}
-      <ul className="admin-list">
-        {data.drafts.map((d) => (
-          <li key={d.id}>
-            <div>
-              <strong>{d.title || 'Untitled draft'}</strong>
-              <small>Last saved {formatDate(d.updatedAt)}</small>
-            </div>
-            <div className="admin-actions">
-              <Link className="admin-btn" to={`/admin/posts/${d.id}`}>Edit</Link>
-              <button type="button" className="admin-btn danger" onClick={() => remove(d.id, d.title)}>Delete</button>
-            </div>
-          </li>
-        ))}
-      </ul>
+      {written.length === 0 && <p className="admin-note">No drafts. Press “Write a new post” to begin.</p>}
+      {draftList(written, (d) => `Last saved ${formatDate(d.updatedAt)}`)}
+
+      {imported.map((g) => (
+        <section key={g.label}>
+          <h2>From {g.label} ({g.drafts.length})</h2>
+          <p className="admin-note">Open one, choose its genre, then publish. Delete any that should not be on the website.</p>
+          {draftList(g.drafts, (d) => `Posted ${formatDate(d.date)}`)}
+        </section>
+      ))}
 
       <h2>Published</h2>
       {data.published.length === 0 && <p className="admin-note">Nothing published yet.</p>}

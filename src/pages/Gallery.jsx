@@ -1,7 +1,10 @@
+import { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
 import PageHero from '../components/PageHero.jsx';
 import { GalleryItem } from '../components/Lightbox.jsx';
 import usePageMeta from '../hooks/usePageMeta.js';
+import { content } from '../lib/api.js';
+import { formatDate } from './Blog.jsx';
 
 const IMAGES = [
   ['pastel-storyteller-at-the-studio-microphone', 'Studio microphone', 'Voice · recording', 'tall'],
@@ -16,7 +19,21 @@ const IMAGES = [
   ['pastel-saree-portrait-in-a-verandah', 'Saree portrait in a verandah', 'Portrait'],
 ];
 
+const PAGE_SIZE = 24;
+
+// Pictures of published posts only (drafts never reach the public list), newest post first.
+const postPictures = (posts) =>
+  posts.flatMap((p) => (p.images || (p.cover ? [p.cover] : [])).map((src, i) => ({ key: `${p.slug}:${i}`, src, post: p })));
+
 export default function Gallery() {
+  const [pictures, setPictures] = useState([]);
+  const [count, setCount] = useState(PAGE_SIZE);
+
+  useEffect(() => {
+    // The portraits above stand on their own, so a failure here just leaves this section out.
+    content.posts().then((posts) => setPictures(postPictures(posts))).catch(() => {});
+  }, []);
+
   usePageMeta({
     title: 'Gallery — Ramya Vasudevan',
     description: 'A painterly visual journal of Ramya Vasudevan’s storytelling, reading, books, talks and creative life.',
@@ -41,6 +58,35 @@ export default function Gallery() {
           ))}
         </div>
       </section>
+
+      {pictures.length > 0 && (
+        <section className="section shell">
+          <div className="section-head">
+            <div>
+              <p className="section-kicker">From the blog</p>
+              <h2>Pictures from her posts</h2>
+            </div>
+          </div>
+          <div className="gallery-grid post-pictures">
+            {pictures.slice(0, count).map(({ key, src, post }) => (
+              <GalleryItem
+                key={key}
+                src={src}
+                alt={`Picture from “${post.title}”`}
+                caption={`${post.title} · ${formatDate(post.date)}`}
+                label={post.title}
+                href={`/blog/${post.slug}`}
+                lazy
+              />
+            ))}
+          </div>
+          {pictures.length > count && (
+            <div className="actions">
+              <button type="button" className="button" onClick={() => setCount((c) => c + PAGE_SIZE)}>Show more pictures</button>
+            </div>
+          )}
+        </section>
+      )}
     </>
   );
 }

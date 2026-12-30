@@ -5,6 +5,7 @@
 //   drafts/<id>.md                  a draft
 import { readJson, readText, writeJson, writeText, remove, listAll } from './blob.js';
 import { parsePost, stringifyPost } from './frontmatter.js';
+import { cleanSource } from '../../src/data/sources.js';
 import { cleanMeta, cleanBody, indexEntry, sortNewestFirst, slugify, isValidSlug, isDraftId, newDraftId } from './posts.js';
 import { HttpError } from './http.js';
 
@@ -52,13 +53,25 @@ export async function readPublished(slug) {
 }
 
 export async function listDrafts() {
-  const files = (await listAll('drafts/')).filter((b) => b.pathname.endsWith('.md'));
+  const files = (await listAll('drafts/'))
+    .filter((b) => b.pathname.endsWith('.md'))
+    .map((f) => ({ ...f, id: f.pathname.slice('drafts/'.length, -'.md'.length) }))
+    .filter((f) => isDraftId(f.id));
   const out = [];
-  for (const f of files) {
-    const id = f.pathname.slice('drafts/'.length, -'.md'.length);
-    if (!isDraftId(id)) continue;
-    const { meta } = parsePost((await readText(f.pathname)) || '');
-    out.push({ id, title: meta.title || '', excerpt: meta.excerpt || '', updatedAt: meta.updatedAt || f.uploadedAt });
+  // Read in small batches: an import can leave hundreds of drafts.
+  for (let i = 0; i < files.length; i += 20) {
+    out.push(...(await Promise.all(files.slice(i, i + 20).map(async (f) => {
+      const { meta } = parsePost((await readText(f.pathname)) || '');
+      return {
+        id: f.id,
+        title: meta.title || '',
+        excerpt: meta.excerpt || '',
+        genre: meta.genre || '',
+        source: meta.source || null,
+        date: meta.publishAt || '',
+        updatedAt: meta.updatedAt || f.uploadedAt,
+      };
+    }))));
   }
   return out.sort((a, b) => new Date(b.updatedAt) - new Date(a.updatedAt));
 }
@@ -75,8 +88,8 @@ export async function loadForEdit(id) {
   return post ? { id, status: 'published', ...post } : null;
 }
 
-export async function createDraft(metaIn = {}, bodyIn = '') {
-  const id = newDraftId();
+export async function createDraft(metaIn = {}, bodyIn = '', { id = newDraftId() } = {}) {
+  if (!isDraftId(id)) throw new HttpError(400, 'Bad id');
   const meta = { ...cleanMeta(metaIn), updatedAt: new Date().toISOString() };
   await writeText(draftPath(id), stringifyPost(meta, cleanBody(bodyIn)), { cacheSeconds: 60 });
   return id;
@@ -87,7 +100,10 @@ export async function saveExisting(id, metaIn, bodyIn) {
   if (!current) throw new HttpError(404, 'Post not found');
   const body = cleanBody(bodyIn);
   const now = new Date().toISOString();
-  const cleaned = cleanMeta(metaIn);
+  // Where a post came from is fixed: whatever the editor sends, the stored source stays.
+  const { source: _ignored, ...cleaned } = cleanMeta(metaIn);
+  const source = cleanSource(current.meta.source);
+  if (source) cleaned.source = source;
 
   if (current.status === 'draft') {
     await writeText(draftPath(id), stringifyPost({ ...cleaned, updatedAt: now }, body));
@@ -102,10 +118,12 @@ export async function saveExisting(id, metaIn, bodyIn) {
 }
 
 async function uniqueSlug(wanted) {
-  let slug = wanted;
+  // A slug shaped like a draft id (e.g. "documentation") would be mistaken for a draft.
+  const base = isDraftId(wanted) ? `${wanted}-post` : wanted;
+  let slug = base;
   for (let n = 2; n < 50; n++) {
     if ((await readText(postPath(slug))) === null) return slug;
-    slug = `${wanted.slice(0, 70)}-${n}`;
+    slug = `${base.slice(0, 70)}-${n}`;
   }
   throw new HttpError(409, 'Could not find a free address for this post');
 }
@@ -116,6 +134,7 @@ export async function publishDraft(id, publishAtIn) {
   const meta = cleanMeta({ ...draft.meta, ...(publishAtIn ? { publishAt: publishAtIn } : {}) });
   if (!meta.title) throw new HttpError(400, 'Please add a title before publishing');
   if (!draft.body.trim()) throw new HttpError(400, 'Please write something before publishing');
+  if (meta.source && !meta.genre) throw new HttpError(400, 'Please choose a genre before publishing');
   const slug = await uniqueSlug(meta.slug || slugify(meta.title));
   const now = new Date().toISOString();
   const finalMeta = { ...meta, slug, publishedAt: now, updatedAt: now };

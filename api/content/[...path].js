@@ -5,6 +5,7 @@ import { readJson } from '../_lib/blob.js';
 import { getIndex, readPublished } from '../_lib/store.js';
 import { isLive, isValidSlug } from '../_lib/posts.js';
 import { cleanSettings } from '../_lib/site.js';
+import { cleanSource } from '../../src/data/sources.js';
 
 const CACHE = { 'Cache-Control': 'public, s-maxage=60, stale-while-revalidate=300' };
 
@@ -23,10 +24,10 @@ export default route(async (req, res) => {
     if (!entry || !isLive(entry)) throw new HttpError(404, 'Not found'); // drafts/scheduled posts stay hidden
     const post = await readPublished(slug);
     if (!post) throw new HttpError(404, 'Not found');
-    const { title, excerpt, tags, theme, cover, publishedAt, updatedAt } = post.meta;
+    const { title, excerpt, tags, theme, cover, publishedAt, updatedAt, genre } = post.meta;
     return send(res, 200, {
       slug,
-      meta: { title, excerpt, tags: tags || [], theme: theme || '', cover: cover || '', date: entry.date, publishedAt, updatedAt },
+      meta: { title, excerpt, tags: tags || [], theme: theme || '', cover: cover || '', date: entry.date, publishedAt, updatedAt, genre: genre || '', source: cleanSource(post.meta.source) },
       body: post.body,
     }, CACHE);
   }

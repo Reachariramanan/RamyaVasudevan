@@ -1,6 +1,6 @@
 import { describe, it, expect } from 'vitest';
 import { parsePost, stringifyPost } from './frontmatter.js';
-import { slugify, isValidSlug, cleanMeta, cleanBody, isLive, sortNewestFirst, isDraftId, newDraftId, indexEntry } from './posts.js';
+import { slugify, isValidSlug, cleanMeta, cleanBody, isLive, sortNewestFirst, isDraftId, newDraftId, indexEntry, postImages } from './posts.js';
 
 describe('front-matter', () => {
   it('round-trips meta and body, including Tamil, colons and quotes', () => {
@@ -72,6 +72,12 @@ describe('index + scheduling', () => {
     expect([a, b, future].filter((e) => isLive(e, now))).toHaveLength(2);
     expect(sortNewestFirst([a, future, b]).map((e) => e.slug)).toEqual(['f', 'b', 'a']);
   });
+  it('lists a post’s own pictures for the gallery, cover first, each once', () => {
+    const body = 'Text\n\n![](/api/img/202610/b.webp)\n![a \\] bracket](/api/img/202610/c.jpg "t")\n![](/api/img/202610/a.webp)\n![](https://elsewhere.example/x.png)';
+    expect(postImages('/api/img/202610/a.webp', body)).toEqual(['/api/img/202610/a.webp', '/api/img/202610/b.webp', '/api/img/202610/c.jpg']);
+    expect(postImages('', 'no pictures')).toEqual([]);
+  });
+
   it('builds an index entry with reading time', () => {
     const e = indexEntry('s', { title: 'T', excerpt: 'x', tags: [], theme: '', cover: '', publishedAt: '2026-12-25T00:00:00Z' }, 'word '.repeat(360));
     expect(e).toMatchObject({ slug: 's', title: 'T', date: '2026-12-25T00:00:00Z', readingMinutes: 2 });

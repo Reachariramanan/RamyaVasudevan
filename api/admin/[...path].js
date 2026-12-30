@@ -12,26 +12,18 @@
 //   POST   /api/admin/oembed                    title + thumbnail for a YouTube link
 //   GET    /api/admin/usage                     storage used
 //   GET    /api/admin/export                    zip of every file (posts, images, settings)
-import { randomBytes } from 'node:crypto';
 import { zipSync, strToU8 } from 'fflate';
 import { route, send, allow, readBody, segments, HttpError } from '../_lib/http.js';
 import { requireAdmin, requireAdminWrite } from '../_lib/auth.js';
-import { readBlob, writeBlob, writeJson, listAll } from '../_lib/blob.js';
+import { readBlob, writeJson, listAll } from '../_lib/blob.js';
+import { MAX_IMAGE_BYTES, sniffImage, saveImage } from '../_lib/images.js';
 import {
   getIndex, listDrafts, loadForEdit, createDraft, saveExisting, publishDraft, unpublish, deletePost, rebuildIndex,
 } from '../_lib/store.js';
 import { cleanSettings, cleanMediaList, cleanFeatured, youtubeId } from '../_lib/site.js';
 
 const NO_STORE = { 'Cache-Control': 'no-store' };
-const MAX_IMAGE_BYTES = 1_500_000;
 const STORAGE_LIMIT_BYTES = 1_000_000_000; // Hobby plan: 1 GB
-
-function sniffImage(buf) {
-  if (buf.length > 12 && buf.toString('ascii', 0, 4) === 'RIFF' && buf.toString('ascii', 8, 12) === 'WEBP') return 'webp';
-  if (buf.length > 3 && buf[0] === 0xff && buf[1] === 0xd8 && buf[2] === 0xff) return 'jpg';
-  if (buf.length > 8 && buf.subarray(0, 8).equals(Buffer.from([0x89, 0x50, 0x4e, 0x47, 0x0d, 0x0a, 0x1a, 0x0a]))) return 'png';
-  return null;
-}
 
 async function handleUpload(req, res) {
   const { data } = await readBody(req, 2_400_000);
@@ -40,13 +32,7 @@ async function handleUpload(req, res) {
   if (buf.length === 0 || buf.length > MAX_IMAGE_BYTES) throw new HttpError(413, 'Image is too large (max 1.5 MB after resizing)');
   const ext = sniffImage(buf); // trust the bytes, not the file name the browser sent
   if (!ext) throw new HttpError(415, 'Only WebP, JPEG or PNG images are allowed');
-  const month = new Date().toISOString().slice(0, 7).replace('-', '');
-  const name = `${randomBytes(8).toString('hex')}.${ext}`;
-  await writeBlob(`img/${month}/${name}`, buf, {
-    contentType: { webp: 'image/webp', jpg: 'image/jpeg', png: 'image/png' }[ext],
-    cacheSeconds: 31536000,
-  });
-  return send(res, 200, { url: `/api/img/${month}/${name}` }, NO_STORE);
+  return send(res, 200, { url: await saveImage(buf, ext) }, NO_STORE);
 }
 
 async function handleOembed(req, res) {
@@ -68,7 +54,7 @@ async function handleOembed(req, res) {
 
 async function handleExport(res) {
   const files = {};
-  for (const folder of ['blog/', 'drafts/', 'img/', 'site/']) {
+  for (const folder of ['blog/', 'drafts/', 'img/', 'site/', 'scraped/']) {
     for (const f of await listAll(folder)) {
       const blob = await readBlob(f.pathname);
       if (blob) files[f.pathname] = new Uint8Array(await new Response(blob.stream).arrayBuffer());
@@ -79,7 +65,8 @@ async function handleExport(res) {
     'blog/posts/<slug>/post.md  published posts (Markdown with a YAML header)\n' +
     'drafts/                    unpublished drafts\n' +
     'img/                       images; posts refer to them as /api/img/<yyyymm>/<file>\n' +
-    'site/                      settings.json, media.json, featured.json\n'
+    'site/                      settings.json, media.json, featured.json\n' +
+    'scraped/<source>/          original text and details of imported posts\n'
   );
   const zip = Buffer.from(zipSync(files, { level: 6 }));
   res.statusCode = 200;
