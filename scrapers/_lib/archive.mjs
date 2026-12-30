@@ -4,7 +4,7 @@
 //   public/archive/posts/fb-<id>.json     one post in full. These are also the durable store:
 //                                         a post stays even if this PC's saved copy is lost.
 //   public/archive/search.json            what search and tag filters need
-//   public/archive/series.json            the playlists: parts of each serial, in order
+//   public/archive/series/<id>.json       one playlist: every part, numbered, with its opening line
 //   public/archive/seo.json               link previews and sitemap (read by the server)
 //   public/archive/img/<hash>.*           pictures, each stored once
 // Files are rewritten only when they change, so an update adds little to Git history.
@@ -14,9 +14,9 @@ import { join } from 'node:path';
 import { sniffImage } from '../../api/_lib/images.js';
 import { readingMinutes } from '../../api/_lib/posts.js';
 import { ARCHIVE_PREFIX, TAG_KINDS, fold, monthOf, newestFirst, refOf } from '../../src/data/archive.js';
-import { toMarkdown, makeTitle, makeExcerpt, normalize } from './text.mjs';
+import { toMarkdown, makeTitle, makeExcerpt, shorten, normalize } from './text.mjs';
 import { skipReason } from './import.mjs';
-import { autoTag } from './knowledge.mjs';
+import { autoTag, findSeries } from './knowledge.mjs';
 
 const URL_BASE = '/archive';
 const TOP_TAGS = { concepts: 18, people: 12, places: 6, works: 8 };
@@ -57,6 +57,31 @@ function excerptAfter(title, text) {
   const [first, ...rest] = normalize(text).split('\n');
   const repeats = first.replace(/\s+/g, ' ').trim().startsWith(title.replace(/…$/, '')) && first.trim().length <= title.length + 2;
   return (repeats && makeExcerpt(rest.join('\n'))) || makeExcerpt(text);
+}
+
+/**
+ * The line that tells one part of a serial from the next: the first words that are not the series
+ * name, the part number or her own name.
+ */
+export function teaser(body, series) {
+  const lines = String(body || '')
+    .replace(/!\[\]\([^)]*\)/g, '')
+    .replace(/<https?:[^>]*>/g, '')
+    .replace(/\\$/gm, '')
+    .replace(/\\([^\p{L}\p{N}\s])/gu, '$1')
+    .split('\n');
+  for (const line of lines) {
+    let rest = line.replace(/^[\s#*_>]+/, '');
+    if (findSeries(rest, { series }).series) rest = rest.replace(/^[^0-9]*[0-9]{1,3}/, '');
+    rest = rest
+      .replace(/ரம்யா வாசுதேவன்|(?:பகுதி|chapter)\s*[0-9]+/giu, '')
+      .replace(/^[^\p{L}\p{N}"'“‘(]+/u, '')
+      .replace(/[\s*_]+$/, '')
+      .trim();
+    const isName = (series.match || []).some((name) => rest.replace(/[^\p{L}\p{M}]/gu, '') === name.replace(/[^\p{L}\p{M}]/gu, ''));
+    if (rest.length > 3 && !isName) return shorten(rest, 90);
+  }
+  return '';
 }
 
 const picturesMarkdown = (images) => images.slice(1).map((p) => `![](${p.src})`).join('\n\n');
@@ -123,7 +148,8 @@ export async function buildArchive({ posts, knowledge, outDir, pictureFile, conv
   const postsDir = join(outDir, 'posts');
   const monthsDir = join(outDir, 'months');
   const imgDir = join(outDir, 'img');
-  for (const dir of [postsDir, monthsDir, imgDir]) mkdirSync(dir, { recursive: true });
+  const seriesDir = join(outDir, 'series');
+  for (const dir of [postsDir, monthsDir, imgDir, seriesDir]) mkdirSync(dir, { recursive: true });
 
   const warnings = [];
   const autoTagged = [];
@@ -213,6 +239,13 @@ export async function buildArchive({ posts, knowledge, outDir, pictureFile, conv
     .slice(0, TOP_TAGS[kind])
     .map(([key, count]) => ({ key, ...label(key), count })));
 
+  // Each series is listed under the genre most of its parts have.
+  const mainGenre = (parts) => {
+    const n = {};
+    for (const r of parts) n[r.meta.genre] = (n[r.meta.genre] || 0) + 1;
+    return Object.entries(n).sort((a, b) => b[1] - a[1])[0][0];
+  };
+
   write(join(outDir, 'manifest.json'), {
     total: all.length,
     months: [...months].sort((a, b) => b[0].localeCompare(a[0])).map(([m, list]) => ({
@@ -228,11 +261,16 @@ export async function buildArchive({ posts, knowledge, outDir, pictureFile, conv
       en: knowledge.series[id].en,
       about: knowledge.series[id].about || '',
       count: parts.length,
+      genre: mainGenre(parts),
       cover: parts.find((r) => r.images.length)?.images[0].thumb || '',
     })),
   });
 
-  write(join(outDir, 'series.json'), Object.fromEntries(ordered.map(([id, parts]) => [id, parts.map((r) => refOf(r.meta.date, r.slug))])));
+  for (const [id, parts] of ordered) {
+    write(join(seriesDir, `${id}.json`), parts.map((r) => ({
+      slug: r.slug, part: r.meta.series.part, date: r.meta.date, line: teaser(r.body, knowledge.series[id]),
+    })));
+  }
 
   write(join(outDir, 'search.json'), {
     labels: Object.fromEntries(Object.keys(counts).sort().map((key) => [key, [label(key).en, label(key).ta]])),
@@ -252,6 +290,7 @@ export async function buildArchive({ posts, knowledge, outDir, pictureFile, conv
     ...listFiles(postsDir).filter((f) => !records.has(f.replace(/\.json$/, ''))).map((f) => join(postsDir, f)),
     ...listFiles(monthsDir).filter((f) => !months.has(f.replace(/\.json$/, ''))).map((f) => join(monthsDir, f)),
     ...listFiles(imgDir).filter((f) => !used.has(f)).map((f) => join(imgDir, f)),
+    ...listFiles(seriesDir).filter((f) => !playlists.has(f.replace(/\.json$/, ''))).map((f) => join(seriesDir, f)),
   ];
   for (const file of stale) rmSync(file);
 

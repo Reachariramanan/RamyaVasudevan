@@ -66,6 +66,8 @@ export default function BlogPost() {
           {meta.series && (
             <p className="post-series">
               <Link to={`/blog?series=${meta.series.id}`} title={meta.series.en}>▤ {meta.series.ta}</Link> · part {meta.series.part}
+              {post.series?.prev && <> · <Link to={`/blog/${post.series.prev.slug}`}>‹ Previous</Link></>}
+              {post.series?.next && <> · <Link to={`/blog/${post.series.next.slug}`}>Next ›</Link></>}
             </p>
           )}
         </header>

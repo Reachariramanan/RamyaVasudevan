@@ -2,7 +2,7 @@ import { describe, it, expect, beforeEach, afterEach } from 'vitest';
 import { mkdtempSync, rmSync, readFileSync, writeFileSync, existsSync, readdirSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
-import { buildArchive } from './archive.mjs';
+import { buildArchive, teaser } from './archive.mjs';
 import { emptyKnowledge, mergeBatches } from './knowledge.mjs';
 
 let dir;
@@ -55,7 +55,8 @@ describe('buildArchive', () => {
     Object.assign(knowledge.posts['100001'], { series: 'walk', part: 2 }); // posted first, numbered second
     Object.assign(knowledge.posts['100002'], { series: 'walk', part: 1 });
     await build(posts, knowledge);
-    expect(read('series.json').walk.map((ref) => ref.split(':')[1])).toEqual(['fb-100002', 'fb-100001']);
+    expect(read('series/walk.json').map((p) => [p.slug, p.part])).toEqual([['fb-100002', 1], ['fb-100001', 2]]);
+    expect(read('series/walk.json')[0].line).toContain('An invented story');
     expect(read('manifest.json').series[0]).toMatchObject({ id: 'walk', count: 2 });
     expect(read('posts/fb-100002.json').series).toMatchObject({ prev: null, next: { slug: 'fb-100001', part: 2 } });
     expect(read('posts/fb-100002.json').related).toEqual([]);
@@ -88,5 +89,16 @@ describe('buildArchive', () => {
     const result = await build([post('100003', '2024-03-01T10:00:00Z'), { ...post('100004', '2024-03-02T10:00:00Z'), text: 'Hello' }], knowledge);
     expect(result.posts).toBe(1);
     expect(knowledge.posts['100003']).toMatchObject({ auto: true, genre: 'other' });
+  });
+});
+
+describe('teaser', () => {
+  const series = { match: ['அட்சர நதி'] };
+  it('skips the series name, the number and her name', () => {
+    expect(teaser('அட்சர நதி - 3\n\nரம்யா வாசுதேவன்\n\nபுதிய வரி இங்கே', series)).toBe('புதிய வரி இங்கே');
+    expect(teaser('அட்சர நதி - 2 லா. ச. ராவின் உலகம்', series)).toBe('லா. ச. ராவின் உலகம்');
+  });
+  it('removes Markdown escapes', () => {
+    expect(teaser('\\"Hello\\" she said\\\nand left', series)).toBe('"Hello" she said');
   });
 });
