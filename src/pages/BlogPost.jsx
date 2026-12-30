@@ -3,6 +3,8 @@ import { Link, useParams } from 'react-router-dom';
 import BlogFrame from '../components/BlogFrame.jsx';
 import Markdown from '../components/Markdown.jsx';
 import { content, ApiError } from '../lib/api.js';
+import { archive } from '../lib/archive.js';
+import { isArchiveSlug } from '../data/archive.js';
 import { formatDate } from './Blog.jsx';
 import usePageMeta from '../hooks/usePageMeta.js';
 import { genreLabel } from '../data/genres.js';
@@ -17,8 +19,7 @@ export default function BlogPost() {
   useEffect(() => {
     let live = true;
     setState('loading');
-    content
-      .post(slug)
+    (isArchiveSlug(slug) ? archive.post(slug) : content.post(slug))
       .then((p) => live && (setPost(p), setState('ready')))
       .catch((e) => live && setState(e instanceof ApiError && e.status === 404 ? 'missing' : 'error'));
     return () => { live = false; };
@@ -65,6 +66,11 @@ export default function BlogPost() {
         </header>
         {meta.cover && <img className="post-hero-img" src={meta.cover} alt="" />}
         <div className="post-body"><Markdown>{body}</Markdown></div>
+        {meta.topics?.length > 0 && (
+          <p className="post-topics">
+            {meta.topics.map((t) => <Link key={t.key} to={`/blog?tag=${encodeURIComponent(t.key)}`} title={t.ta || undefined}>{t.en}</Link>)}
+          </p>
+        )}
         {SOURCES[meta.source?.platform] && (
           <p className="post-source">
             Source: {SOURCES[meta.source.platform].label} ·{' '}
@@ -76,6 +82,14 @@ export default function BlogPost() {
           <button type="button" className="button" onClick={copy}>{copied ? 'Link copied ✓' : 'Copy link'}</button>
         </footer>
       </BlogFrame>
+      {post.related?.length > 0 && (
+        <aside className="related-posts">
+          <h2>Related posts</h2>
+          <ul>
+            {post.related.map((r) => <li key={r.slug}><Link to={`/blog/${r.slug}`}>{r.title}</Link> <span>{formatDate(r.date)}</span></li>)}
+          </ul>
+        </aside>
+      )}
     </section>
   );
 }

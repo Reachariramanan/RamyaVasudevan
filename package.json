@@ -10,7 +10,8 @@
     "test": "vitest run",
     "dev:api": "node scripts/dev-api.mjs",
     "scrape": "node scrapers/run.mjs",
-    "scrape:fb": "node scrapers/run.mjs fb"
+    "scrape:fb": "node scrapers/run.mjs fb",
+    "archive": "node scrapers/archive.mjs"
   },
   "dependencies": {
     "@tiptap/extension-image": "^3.35.3",

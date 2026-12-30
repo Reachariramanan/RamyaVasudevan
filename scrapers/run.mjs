@@ -1,11 +1,11 @@
-// Run one scraper or all of them and import what is new.
-//   npm run scrape                        all sources, into the dev/ area
-//   npm run scrape -- --live              all sources, into the real site
+// Run one scraper or all of them.
+//   npm run scrape                        save what is new on this computer and rebuild public/archive
 //   npm run scrape:fb -- --login          one-time sign-in
 //   npm run scrape:fb -- --dry-run --limit 5
 //   npm run scrape:fb -- --full           walk the whole history
-//   npm run scrape:fb -- --local          save to scrapers/fb/data on this computer; no server
-//   npm run scrape:fb -- --saved          import what was already read, without opening the source
+//   npm run scrape:fb -- --local          save on this computer only, without rebuilding the archive
+//   npm run scrape:fb -- --saved          use what was already read, without opening the source
+//   npm run scrape -- --drafts [--live]   instead make /admin drafts in Blob (dev/ area unless --live)
 import { parseArgs } from 'node:util';
 import { loadEnv } from '../scripts/load-env.mjs';
 import { loadPosts, savePosts } from './_lib/saved.mjs';
@@ -25,6 +25,7 @@ async function main() {
       capture: { type: 'boolean' },
       saved: { type: 'boolean' },
       local: { type: 'boolean' },
+      drafts: { type: 'boolean' },
       'dry-run': { type: 'boolean' },
       limit: { type: 'string' },
     },
@@ -40,16 +41,21 @@ async function main() {
     return;
   }
 
-  if (values.local && !values['dry-run']) {
-    for (const name of names) await saveLocally(await SOURCES[name](), values, limit);
+  if (values.live && !values.drafts) throw new Error('--live goes with --drafts. The archive goes live when it is committed and pushed.');
+  if (!values.drafts && !values['dry-run']) {
+    for (const name of names) {
+      await saveLocally(await SOURCES[name](), values, limit);
+      if (!values.local) await (await import('./archive.mjs')).archive(name);
+    }
+    if (!values.local) console.log('\nTo put it on the website: git add public/archive scrapers/knowledge, commit and push.');
     return;
   }
 
-  loadEnv();
+  if (values.drafts) loadEnv();
   // The storage layer picks the live or dev/ area from this; only --live may select the live one.
   if (values.live) process.env.VERCEL_ENV = 'production';
   else delete process.env.VERCEL_ENV;
-  if (!values['dry-run'] && !process.env.BLOB_READ_WRITE_TOKEN) {
+  if (values.drafts && !values['dry-run'] && !process.env.BLOB_READ_WRITE_TOKEN) {
     throw new Error('BLOB_READ_WRITE_TOKEN is missing. Run: vercel env pull .env.local');
   }
   const { importPosts, knownIds, skipReason } = await import('./_lib/import.mjs');
@@ -58,12 +64,8 @@ async function main() {
   for (const name of names) {
     const scraper = await SOURCES[name]();
     console.log(`\n${name}: ${values.saved ? 'using what was read before' : 'reading'}${values['dry-run'] ? ' (dry run, nothing will be saved)' : `, saving to ${area}`}`);
-    let known = new Set();
-    try {
-      known = await knownIds(scraper.source);
-    } catch (e) {
-      if (!values['dry-run']) throw e;
-    }
+    // Without --drafts this is a dry run, compared with the copy on this computer.
+    const known = values.drafts ? await knownIds(scraper.source) : new Set(loadPosts(scraper.source).map((p) => p.id));
     const { posts, rejected, stopped, incomplete } = values.saved
       ? { posts: loadPosts(scraper.source).slice(0, limit), rejected: {}, stopped: 'taken from the saved copy', incomplete: false }
       : await scraper.fetchPosts({
@@ -80,7 +82,7 @@ async function main() {
 
     if (values['dry-run']) {
       for (const p of posts) {
-        const note = known.has(p.id) ? 'already imported' : skipReason(p) ? `no draft: ${skipReason(p)}` : 'would become a draft';
+        const note = known.has(p.id) ? 'already saved' : skipReason(p) ? `left off the blog: ${skipReason(p)}` : 'new';
         console.log(`\n  ${p.createdAt.slice(0, 10)}  ${p.url}\n  ${p.images.length} picture(s), ${note}\n  ${p.text.replace(/\s+/g, ' ').slice(0, 160)}`);
       }
       continue;
@@ -94,7 +96,7 @@ async function main() {
     for (const p of s.failed) console.log(`  NOT saved: ${p.url} (${p.reason})`);
     if (s.abandoned) console.log(`  stopped after repeated failures; ${s.abandoned} posts not tried`);
     if (s.failed.length) {
-      console.log(`Once the problem is gone: npm run scrape:${name} -- --saved${values.live ? ' --live' : ''}`);
+      console.log(`Once the problem is gone: npm run scrape:${name} -- --saved --drafts${values.live ? ' --live' : ''}`);
       process.exitCode = 1;
     }
     if (incomplete) console.log(`\nThe run was cut short, so older new posts may be missing. Run again with --full.`);

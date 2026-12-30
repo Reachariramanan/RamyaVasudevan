@@ -1,0 +1,3 @@
+# Generated files: keep the bytes as written, so a rebuild changes only what is new.
+public/archive/** -text
+scrapers/knowledge/*.json text eol=lf

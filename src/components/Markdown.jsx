@@ -42,9 +42,9 @@ function SafeLink({ href = '', children }) {
 }
 
 function SafeImage({ src = '', alt = '' }) {
-  // Own uploads or https images only.
-  if (!(src.startsWith('/api/img/') || /^https:\/\//i.test(src))) return null;
-  return <img src={src} alt={alt} loading="lazy" />;
+  // Own uploads, archive pictures or https images only.
+  if (!(src.startsWith('/api/img/') || src.startsWith('/archive/img/') || /^https:\/\//i.test(src))) return null;
+  return <img src={src} alt={alt} loading="lazy" decoding="async" />;
 }
 
 /** Renders post Markdown. Raw HTML is not supported and the output is sanitised. */

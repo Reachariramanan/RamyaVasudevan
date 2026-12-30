@@ -46,15 +46,15 @@ export function LightboxProvider({ children }) {
 }
 
 /** A gallery tile that opens the shared lightbox. */
-export function GalleryItem({ src, alt, caption, label, size, href, lazy = false }) {
+export function GalleryItem({ src, full, alt, caption, label, size, href, lazy = false }) {
   const open = useLightbox();
   return (
     <button
       type="button"
       className={['gallery-item', size].filter(Boolean).join(' ')}
-      onClick={() => open(src, alt, caption, href)}
+      onClick={() => open(full || src, alt, caption, href)}
     >
-      <img src={src} loading={lazy ? 'lazy' : undefined} alt={alt} />
+      <img src={src} loading={lazy ? 'lazy' : undefined} decoding="async" alt={alt} />
       <span>{label}</span>
     </button>
   );

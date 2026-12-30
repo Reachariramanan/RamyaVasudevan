@@ -1,0 +1,8414 @@
+{
+ "labels": {
+  "concepts": {
+   "tamil-literature": {
+    "en": "Tamil literature",
+    "ta": "தமிழ் இலக்கியம்"
+   },
+   "language": {
+    "en": "Language",
+    "ta": "மொழி"
+   },
+   "events": {
+    "en": "Events",
+    "ta": "நிகழ்வுகள்"
+   },
+   "devotion": {
+    "en": "Devotion",
+    "ta": "பக்தி"
+   },
+   "devi": {
+    "en": "Devi",
+    "ta": "தேவி"
+   },
+   "friendship": {
+    "en": "Friendship",
+    "ta": "நட்பு"
+   },
+   "gratitude": {
+    "en": "Gratitude",
+    "ta": "நன்றியுணர்வு"
+   },
+   "women": {
+    "en": "Women",
+    "ta": "பெண்கள்"
+   },
+   "self-reflection": {
+    "en": "Self-reflection",
+    "ta": "சுயபரிசோதனை"
+   },
+   "temples": {
+    "en": "Temples",
+    "ta": "கோவில்கள்"
+   },
+   "bhakti-literature": {
+    "en": "Bhakti literature",
+    "ta": "பக்தி இலக்கியம்"
+   },
+   "childhood": {
+    "en": "Childhood",
+    "ta": "குழந்தைப் பருவம்"
+   },
+   "humour": {
+    "en": "Humour",
+    "ta": "நகைச்சுவை"
+   },
+   "education": {
+    "en": "Education",
+    "ta": "கல்வி"
+   },
+   "teachers": {
+    "en": "Teachers",
+    "ta": "ஆசிரியர்கள்"
+   },
+   "kindness": {
+    "en": "Kindness",
+    "ta": "கருணை"
+   },
+   "family": {
+    "en": "Family",
+    "ta": "குடும்பம்"
+   },
+   "father": {
+    "en": "Father",
+    "ta": "தந்தை"
+   },
+   "memory": {
+    "en": "Memory",
+    "ta": "நினைவுகள்"
+   },
+   "food": {
+    "en": "Food",
+    "ta": "உணவு"
+   },
+   "storytelling": {
+    "en": "Storytelling",
+    "ta": "கதைசொல்லல்"
+   },
+   "history": {
+    "en": "History",
+    "ta": "வரலாறு"
+   },
+   "grandparents": {
+    "en": "Grandparents",
+    "ta": "தாத்தா பாட்டி"
+   },
+   "animals": {
+    "en": "Animals",
+    "ta": "விலங்குகள்"
+   },
+   "nature": {
+    "en": "Nature",
+    "ta": "இயற்கை"
+   },
+   "festivals": {
+    "en": "Festivals",
+    "ta": "திருவிழாக்கள்"
+   },
+   "school": {
+    "en": "School",
+    "ta": "பள்ளிக்கூடம்"
+   },
+   "parenting": {
+    "en": "Parenting",
+    "ta": "குழந்தை வளர்ப்பு"
+   },
+   "children": {
+    "en": "Children",
+    "ta": "குழந்தைகள்"
+   },
+   "games": {
+    "en": "Childhood games",
+    "ta": "விளையாட்டுகள்"
+   },
+   "surrender": {
+    "en": "Surrender to God",
+    "ta": "சரணாகதி"
+   },
+   "marriage": {
+    "en": "Marriage",
+    "ta": "திருமணம்"
+   },
+   "work": {
+    "en": "Work",
+    "ta": "பணி"
+   },
+   "nonbu": {
+    "en": "Vows and fasting (nonbu)",
+    "ta": "நோன்பு"
+   },
+   "art": {
+    "en": "Art",
+    "ta": "கலை"
+   },
+   "travel": {
+    "en": "Travel",
+    "ta": "பயணம்"
+   },
+   "writing": {
+    "en": "Writing",
+    "ta": "எழுத்து"
+   },
+   "guru": {
+    "en": "Guru",
+    "ta": "ஆச்சாரியன்"
+   },
+   "reading": {
+    "en": "Reading",
+    "ta": "வாசிப்பு"
+   },
+   "books": {
+    "en": "Books",
+    "ta": "புத்தகங்கள்"
+   },
+   "mother": {
+    "en": "Mother",
+    "ta": "அம்மா"
+   },
+   "health": {
+    "en": "Health",
+    "ta": "ஆரோக்கியம்"
+   },
+   "music": {
+    "en": "Music",
+    "ta": "இசை"
+   },
+   "technology": {
+    "en": "Technology",
+    "ta": "தொழில்நுட்பம்"
+   },
+   "science": {
+    "en": "Science",
+    "ta": "அறிவியல்"
+   },
+   "society": {
+    "en": "Society",
+    "ta": "சமூகம்"
+   },
+   "poetry": {
+    "en": "Poetry",
+    "ta": "கவிதை"
+   },
+   "awards": {
+    "en": "Awards",
+    "ta": "விருதுகள்"
+   },
+   "imagination": {
+    "en": "Imagination",
+    "ta": "கற்பனை"
+   },
+   "humility": {
+    "en": "Humility",
+    "ta": "பணிவு"
+   },
+   "vaishnavism": {
+    "en": "Vaishnavism",
+    "ta": "வைணவம்"
+   },
+   "grief": {
+    "en": "Grief",
+    "ta": "துயரம்"
+   },
+   "sustainability": {
+    "en": "Sustainability",
+    "ta": "நிலைத்த வாழ்வியல்"
+   },
+   "tradition": {
+    "en": "Tradition",
+    "ta": "பாரம்பரியம்"
+   },
+   "service": {
+    "en": "Service to God",
+    "ta": "கைங்கரியம்"
+   },
+   "spirituality": {
+    "en": "Spirituality",
+    "ta": "ஆன்மீகம்"
+   },
+   "death": {
+    "en": "Death",
+    "ta": "மரணம்"
+   }
+  },
+  "people": {
+   "thiruvalluvar": {
+    "en": "Thiruvalluvar",
+    "ta": "திருவள்ளுவர்"
+   },
+   "dattatreyan": {
+    "en": "Sri Dattatreyan",
+    "ta": "ஸ்ரீ தத்தாத்ரேயன்"
+   },
+   "meenakshi": {
+    "en": "Meenakshi",
+    "ta": "மீனாட்சி"
+   },
+   "kasturi-sumathi": {
+    "en": "Kasturi Sumathi",
+    "ta": "கஸ்தூரி சுமதி"
+   },
+   "kumbhakarna": {
+    "en": "Kumbhakarna",
+    "ta": "கும்பகர்ணன்"
+   },
+   "ravana": {
+    "en": "Ravana",
+    "ta": "ராவணன்"
+   },
+   "karna": {
+    "en": "Karna",
+    "ta": "கர்ணன்"
+   },
+   "duryodhana": {
+    "en": "Duryodhana",
+    "ta": "துரியோதனன்"
+   },
+   "andal": {
+    "en": "Andal",
+    "ta": "ஆண்டாள்"
+   },
+   "ranganatha": {
+    "en": "Ranganatha",
+    "ta": "அரங்கநாதர்"
+   },
+   "ramanuja": {
+    "en": "Ramanuja",
+    "ta": "ராமானுஜர்"
+   },
+   "nammalvar": {
+    "en": "Nammalvar",
+    "ta": "நம்மாழ்வார்"
+   },
+   "manavala-mamunigal": {
+    "en": "Manavala Mamunigal",
+    "ta": "மணவாள மாமுனிகள்"
+   },
+   "rama": {
+    "en": "Rama",
+    "ta": "ராமர்"
+   },
+   "vasishtha": {
+    "en": "Vasishtha",
+    "ta": "வசிஷ்டர்"
+   },
+   "vishvamitra": {
+    "en": "Vishvamitra",
+    "ta": "விஸ்வாமித்திரர்"
+   },
+   "ekalavya": {
+    "en": "Ekalavya",
+    "ta": "ஏகலைவன்"
+   },
+   "arjuna": {
+    "en": "Arjuna",
+    "ta": "அர்ஜுனன்"
+   },
+   "krishna": {
+    "en": "Krishna",
+    "ta": "கிருஷ்ணர்"
+   },
+   "parikshit": {
+    "en": "Parikshit",
+    "ta": "பரீட்சித்"
+   },
+   "dhruva": {
+    "en": "Dhruva",
+    "ta": "துருவன்"
+   },
+   "shabari": {
+    "en": "Shabari",
+    "ta": "சபரி"
+   },
+   "guhan": {
+    "en": "Guhan",
+    "ta": "குகன்"
+   },
+   "yudhishthira": {
+    "en": "Yudhishthira",
+    "ta": "தருமர்"
+   },
+   "kuchela": {
+    "en": "Kuchela (Sudama)",
+    "ta": "குசேலர்"
+   },
+   "vallalar": {
+    "en": "Vallalar",
+    "ta": "வள்ளலார்"
+   },
+   "dasharatha": {
+    "en": "Dasharatha",
+    "ta": "தசரதன்"
+   },
+   "bharata": {
+    "en": "Bharata",
+    "ta": "பரதன்"
+   },
+   "kausalya": {
+    "en": "Kausalya",
+    "ta": "கௌசல்யை"
+   },
+   "draupadi": {
+    "en": "Draupadi",
+    "ta": "திரௌபதி"
+   },
+   "prahlada": {
+    "en": "Prahlada",
+    "ta": "பிரகலாதன்"
+   },
+   "periyalvar": {
+    "en": "Periyalvar (Vishnuchittar)",
+    "ta": "பெரியாழ்வார்"
+   },
+   "yashoda": {
+    "en": "Yashoda",
+    "ta": "யசோதை"
+   },
+   "selvanambi": {
+    "en": "Selvanambi",
+    "ta": "செல்வநம்பி"
+   },
+   "vallabhadeva": {
+    "en": "King Vallabhadevan",
+    "ta": "வல்லபதேவன்"
+   },
+   "bhudevi": {
+    "en": "Bhudevi",
+    "ta": "பூமிப்பிராட்டி"
+   },
+   "vasudeva": {
+    "en": "Vasudeva",
+    "ta": "வசுதேவர்"
+   },
+   "devaki": {
+    "en": "Devaki",
+    "ta": "தேவகி"
+   },
+   "kamsa": {
+    "en": "Kamsa",
+    "ta": "கம்சன்"
+   },
+   "durga": {
+    "en": "Durga",
+    "ta": "துர்க்கா தேவி"
+   },
+   "kaliya": {
+    "en": "Kaliya",
+    "ta": "காளிங்கன்"
+   },
+   "villi": {
+    "en": "Villi",
+    "ta": "வில்லி"
+   },
+   "varaha": {
+    "en": "Varaha",
+    "ta": "வராஹம்"
+   },
+   "brahma": {
+    "en": "Brahma",
+    "ta": "பிரம்மா"
+   },
+   "hiranyaksha": {
+    "en": "Hiranyaksha",
+    "ta": "ஹிரண்யாட்சன்"
+   },
+   "vishnu": {
+    "en": "Vishnu",
+    "ta": "விஷ்ணு"
+   },
+   "kapila": {
+    "en": "Kapila",
+    "ta": "கபிலர்"
+   },
+   "devahuti": {
+    "en": "Devahuti",
+    "ta": "தேவஹூதி"
+   },
+   "dadhi-pandan": {
+    "en": "Dadhi Pandan",
+    "ta": "ததி பாண்டன்"
+   },
+   "narada": {
+    "en": "Narada",
+    "ta": "நாரதர்"
+   },
+   "kurma": {
+    "en": "Kurma",
+    "ta": "கூர்மம்"
+   },
+   "durvasa": {
+    "en": "Durvasa",
+    "ta": "துர்வாசர்"
+   },
+   "indra": {
+    "en": "Indra",
+    "ta": "இந்திரன்"
+   },
+   "shiva": {
+    "en": "Shiva",
+    "ta": "சிவபெருமான்"
+   },
+   "lakshmi": {
+    "en": "Lakshmi",
+    "ta": "மகாலட்சுமி"
+   },
+   "kunti": {
+    "en": "Kunti",
+    "ta": "குந்தி"
+   },
+   "balarama": {
+    "en": "Balarama",
+    "ta": "பலராமன்"
+   },
+   "radha": {
+    "en": "Radha",
+    "ta": "ராதை"
+   },
+   "shuka": {
+    "en": "Shuka Brahmam",
+    "ta": "சுக பிரம்மம்"
+   },
+   "hanuman": {
+    "en": "Hanuman",
+    "ta": "அனுமன்"
+   },
+   "sita": {
+    "en": "Sita",
+    "ta": "சீதை"
+   },
+   "narasimha": {
+    "en": "Narasimha",
+    "ta": "நரசிம்மர்"
+   },
+   "hiranyakashipu": {
+    "en": "Hiranyakashipu",
+    "ta": "ஹிரண்யகசிபு"
+   },
+   "rukmini": {
+    "en": "Rukmini",
+    "ta": "ருக்மணி"
+   },
+   "shishupala": {
+    "en": "Shishupala",
+    "ta": "சிசுபாலன்"
+   },
+   "k-sumathi": {
+    "en": "Sumathi",
+    "ta": "சுமதி"
+   },
+   "vamana": {
+    "en": "Vamana",
+    "ta": "வாமனன்"
+   },
+   "mahabali": {
+    "en": "Mahabali",
+    "ta": "மகாபலி"
+   },
+   "varuna": {
+    "en": "Varuna",
+    "ta": "வருணன்"
+   },
+   "nandagopan": {
+    "en": "Nandagopan",
+    "ta": "நந்தகோபன்"
+   },
+   "nappinnai": {
+    "en": "Nappinnai",
+    "ta": "நப்பின்னை"
+   },
+   "manmatha": {
+    "en": "Manmatha",
+    "ta": "மன்மதன்"
+   },
+   "la-sa-ramamirtham": {
+    "en": "La. Sa. Ramamirtham",
+    "ta": "லா. ச. ராமாமிர்தம்"
+   },
+   "saptharishi-la-sa-ra": {
+    "en": "La. Sa. Ra. Saptharishi",
+    "ta": "லா. ச. ரா. சப்தரிஷி"
+   },
+   "raman-andals-brother": {
+    "en": "Raman (Andal's brother)",
+    "ta": "ராமன் (ஆண்டாளின் தமையன்)"
+   },
+   "bharathiyar": {
+    "en": "Bharathiyar",
+    "ta": "பாரதியார்"
+   },
+   "pudhumaipithan": {
+    "en": "Pudhumaipithan",
+    "ta": "புதுமைப்பித்தன்"
+   },
+   "sandipani": {
+    "en": "Sandipani",
+    "ta": "சாந்தீபனி"
+   },
+   "nv-natarajan": {
+    "en": "N. V. Natarajan",
+    "ta": "என். வி. நடராஜன்"
+   },
+   "mangai-natarajan": {
+    "en": "Mangai Natarajan",
+    "ta": "மங்கை நடராஜன்"
+   },
+   "ramandar": {
+    "en": "Ramandar",
+    "ta": "ராமாண்டார்"
+   },
+   "veena-dhanammal": {
+    "en": "Veena Dhanammal",
+    "ta": "வீணை தனம்மாள்"
+   },
+   "madurai-ponnuthai": {
+    "en": "Ponnuthai Ammal",
+    "ta": "பொன்னுத்தாய் அம்மாள்"
+   },
+   "tn-rajarathinam-pillai": {
+    "en": "T. N. Rajarathinam Pillai",
+    "ta": "டி.என். ராஜரத்தினம் பிள்ளை"
+   },
+   "girija-raghavan": {
+    "en": "Girija Raghavan",
+    "ta": "கிரிஜா ராகவன்"
+   },
+   "narendra-babu": {
+    "en": "Narendra Babu",
+    "ta": "நரேந்திர பாபு"
+   },
+   "meeran-mydeen": {
+    "en": "Meeran Mydeen",
+    "ta": "மீரான் மைதீன்"
+   },
+   "rabia-basri": {
+    "en": "Rabia Basri",
+    "ta": "ராபியா பஸ்ரியா"
+   },
+   "syed-asiya-ummal": {
+    "en": "Syed Asiya Ummal",
+    "ta": "செயது ஆசியா உம்மாள்"
+   },
+   "kachchi-pillai-ammal": {
+    "en": "Kachchi Pillai Ammal",
+    "ta": "கச்சிப் பிள்ளை அம்மாள்"
+   },
+   "rasool-beevi": {
+    "en": "Rasool Beevi",
+    "ta": "ரசூல் பீவி"
+   },
+   "gayathri-girish": {
+    "en": "Gayathri Girish",
+    "ta": "காயத்ரி கிரீஷ்"
+   },
+   "raviprakash": {
+    "en": "Raviprakash",
+    "ta": "ரவிபிரகாஷ்"
+   },
+   "sottai-nambi": {
+    "en": "Sottai Nambi",
+    "ta": "சொட்டை நம்பி"
+   },
+   "alavandar": {
+    "en": "Alavandar",
+    "ta": "ஆளவந்தார்"
+   },
+   "sendalangara-jeeyar": {
+    "en": "Sendalangara Jeeyar",
+    "ta": "செண்டலங்கார ஜீயர்"
+   },
+   "koorathazhwan": {
+    "en": "Koorathazhwan",
+    "ta": "கூரத்தாழ்வான்"
+   },
+   "koorathandal": {
+    "en": "Andal, wife of Koorathazhwan",
+    "ta": "கூரத்தாண்டாள்"
+   },
+   "tirukkachi-nambi": {
+    "en": "Thirukachi Nambi",
+    "ta": "திருக்கச்சி நம்பிகள்"
+   },
+   "varadaraja-perumal": {
+    "en": "Varadaraja Perumal",
+    "ta": "வரதராஜப் பெருமாள்"
+   },
+   "j-krishnamurti": {
+    "en": "J. Krishnamurti",
+    "ta": "ஜே. கிருஷ்ணமூர்த்தி"
+   },
+   "koil-nambi": {
+    "en": "Koil Nambi",
+    "ta": "கோவில் நம்பி"
+   },
+   "thirukkoshtiyur-nambi": {
+    "en": "Thirukkoshtiyur Nambi",
+    "ta": "திருக்கோட்டியூர் நம்பி"
+   },
+   "era-murugan": {
+    "en": "Era. Murukan",
+    "ta": "இரா. முருகன்"
+   },
+   "bodhayana": {
+    "en": "Bodhayana",
+    "ta": "போதாயனர்"
+   },
+   "saraswathi": {
+    "en": "Saraswathi",
+    "ta": "சரஸ்வதி"
+   },
+   "madhurakavi-azhwar": {
+    "en": "Madhurakavi Azhwar",
+    "ta": "மதுரகவி ஆழ்வார்"
+   },
+   "ma-pe-srinivasan": {
+    "en": "M. Pe. Srinivasan",
+    "ta": "ம.பெ. சீனிவாசன்"
+   },
+   "parasara-bhattar": {
+    "en": "Parasara Bhattar",
+    "ta": "பராசர பட்டர்"
+   },
+   "periya-nambi": {
+    "en": "Periya Nambi",
+    "ta": "பெரிய நம்பி"
+   },
+   "krimikanta-chola": {
+    "en": "Krimikanta Chola",
+    "ta": "கிருமிகண்ட சோழன்"
+   },
+   "azhagar": {
+    "en": "Azhagar",
+    "ta": "அழகர்"
+   },
+   "yogi-ramsuratkumar": {
+    "en": "Yogi Ramsuratkumar",
+    "ta": "யோகி ராம்சுரத்குமார்"
+   },
+   "mudaliyandan": {
+    "en": "Mudaliyandan",
+    "ta": "முதலியாண்டான்"
+   },
+   "athuzhai": {
+    "en": "Athuzhai",
+    "ta": "அத்துழாய்"
+   },
+   "tabby": {
+    "en": "Tabby (toy dog)",
+    "ta": "டாபி"
+   },
+   "the-gnanasundaram": {
+    "en": "The. Gnanasundaram",
+    "ta": "தெ. ஞானசுந்தரம்"
+   },
+   "jeeva-karikalan": {
+    "en": "Jeeva Karikalan",
+    "ta": "ஜீவா கரிகாலன்"
+   },
+   "kongu-piratti": {
+    "en": "Kongu Piratti",
+    "ta": "கொங்குப் பிராட்டி"
+   },
+   "kongil-achan": {
+    "en": "Kongil Achan",
+    "ta": "கொங்கிலாச்சான்"
+   },
+   "sri-krishna-sweets-krishnan": {
+    "en": "Krishnan (Sri Krishna Sweets)",
+    "ta": "ஸ்ரீ கிருஷ்ணா ஸ்வீட்ஸ் கிருஷ்ணன்"
+   },
+   "nanjil-nadan": {
+    "en": "Nanjil Nadan",
+    "ta": "நாஞ்சில் நாடன்"
+   },
+   "marabin-maindan-muthiah": {
+    "en": "Marabin Maindan Muthiah",
+    "ta": "மரபின் மைந்தன் முத்தையா"
+   },
+   "yadava-prakasa": {
+    "en": "Yadava Prakasa",
+    "ta": "யாதவப் பிரகாசர்"
+   },
+   "embar": {
+    "en": "Embar (Govinda)",
+    "ta": "எம்பார் (கோவிந்தர்)"
+   },
+   "periya-thirumalai-nambi": {
+    "en": "Periya Thirumalai Nambi",
+    "ta": "பெரிய திருமலை நம்பி"
+   },
+   "ilaiyaraaja": {
+    "en": "Ilaiyaraaja",
+    "ta": "இளையராஜா"
+   },
+   "s-p-balasubrahmanyam": {
+    "en": "S. P. Balasubrahmanyam",
+    "ta": "எஸ். பி. பாலசுப்ரமணியம்"
+   },
+   "s-janaki": {
+    "en": "S. Janaki",
+    "ta": "எஸ். ஜானகி"
+   },
+   "nampillai": {
+    "en": "Nampillai",
+    "ta": "நம்பிள்ளை"
+   },
+   "krishna-writer": {
+    "en": "Krishna (writer)",
+    "ta": "கிருஷ்ணா (எழுத்தாளர்)"
+   },
+   "azhagiyasingar": {
+    "en": "Azhagiyasingar",
+    "ta": "அழகியசிங்கர்"
+   },
+   "vedanta-desikan": {
+    "en": "Vedanta Desikan",
+    "ta": "வேதாந்த தேசிகர்"
+   },
+   "vibhishana": {
+    "en": "Vibhishana",
+    "ta": "விபீஷணன்"
+   },
+   "sujatha": {
+    "en": "Sujatha",
+    "ta": "சுஜாதா"
+   },
+   "sarvajna-bhattar": {
+    "en": "Sarvajna Bhattar",
+    "ta": "சர்வக்ஞ பட்டர்"
+   },
+   "pundarikakshar": {
+    "en": "Pundarikakshar",
+    "ta": "புண்டரீகாக்ஷர்"
+   },
+   "somasiyandan": {
+    "en": "Somasiyandan",
+    "ta": "சோமாசியாண்டான்"
+   },
+   "vedavyasa-bhattar": {
+    "en": "Vedavyasa Bhattar",
+    "ta": "வேதவ்யாச பட்டர்"
+   },
+   "nanjeeyar": {
+    "en": "Nanjeeyar (Madhavacharya)",
+    "ta": "நஞ்சீயர் (மாதவாச்சாரியார்)"
+   },
+   "sivaraman": {
+    "en": "Sivaraman",
+    "ta": "சிவராமன்"
+   },
+   "arulala-perumal-emberumanar": {
+    "en": "Arulala Perumal Emberumanar (Yajnamurti)",
+    "ta": "அருளாளப் பெருமாள் எம்பெருமானார் (யக்ஞ மூர்த்தி)"
+   },
+   "kidambi-achan": {
+    "en": "Kidambi Achan",
+    "ta": "கிடாம்பி ஆச்சான்"
+   },
+   "vangipurathu-nambi": {
+    "en": "Vangipurathu Nambi",
+    "ta": "வங்கிபுரத்து நம்பி"
+   },
+   "kandadai-annan": {
+    "en": "Kandadai Annan",
+    "ta": "கந்தாடை அண்ணன்"
+   },
+   "thiruvarangathu-amudhanar": {
+    "en": "Thiruvarangathu Amudhanar",
+    "ta": "திருவரங்கத்து அமுதனார்"
+   },
+   "thirumangai-azhwar": {
+    "en": "Thirumangai Azhwar",
+    "ta": "திருமங்கை ஆழ்வார்"
+   },
+   "thirukkurugai-piran-pillan": {
+    "en": "Thirukkurugai Piran Pillan",
+    "ta": "திருக்குருகைப்பிரான் பிள்ளான்"
+   },
+   "glory-teacher": {
+    "en": "Glory Miss",
+    "ta": "க்ளோரி மிஸ்"
+   },
+   "shakti": {
+    "en": "Shakti",
+    "ta": "சக்தி"
+   },
+   "jeyamohan": {
+    "en": "Jeyamohan",
+    "ta": "ஜெயமோகன்"
+   },
+   "virginia-woolf": {
+    "en": "Virginia Woolf",
+    "ta": "வர்ஜீனியா வுல்ஃப்"
+   },
+   "william-faulkner": {
+    "en": "William Faulkner",
+    "ta": "வில்லியம் ஃபாக்னர்"
+   },
+   "vaduga-nambi": {
+    "en": "Vaduga Nambi",
+    "ta": "வடுக நம்பி"
+   },
+   "thiruppanazhwar": {
+    "en": "Thiruppanazhwar",
+    "ta": "திருப்பாணாழ்வார்"
+   },
+   "rangasamy-thatha": {
+    "en": "Rangasamy Thatha",
+    "ta": "ரங்கசாமி தாத்தா"
+   },
+   "uncle-sundar": {
+    "en": "Uncle Sundar",
+    "ta": "சுந்தர் மாமா"
+   },
+   "pillai-urangavilli-dasar": {
+    "en": "Pillai Urangavilli Dasar",
+    "ta": "பிள்ளை உறங்காவில்லி தாசர்"
+   },
+   "ponnachiyar": {
+    "en": "Ponnachiyar",
+    "ta": "பொன்னாச்சியார்"
+   },
+   "ramesh-vaidya": {
+    "en": "Ramesh Vaidya",
+    "ta": "ரமேஷ் வைத்யா"
+   },
+   "ramji": {
+    "en": "Ramji (publisher)",
+    "ta": "ராம்ஜி (பதிப்பாளர்)"
+   },
+   "gayathri-publisher": {
+    "en": "Gayathri (publisher)",
+    "ta": "காயத்ரி (பதிப்பாளர்)"
+   },
+   "palanisamy-thatha": {
+    "en": "Palanisamy (Thottakaara Thatha)",
+    "ta": "பழனிசாமி (தோட்டக்கார தாத்தா)"
+   },
+   "velu": {
+    "en": "Velu",
+    "ta": "வேலு"
+   },
+   "engalazhwan": {
+    "en": "Engalazhwan (Vishnuchittar)",
+    "ta": "எங்களாழ்வான்"
+   },
+   "nadadur-ammal": {
+    "en": "Nadadur Ammal",
+    "ta": "நடாதூர் அம்மாள்"
+   },
+   "nadadur-azhwan": {
+    "en": "Nadadur Azhwan",
+    "ta": "நடாதூர் ஆழ்வான்"
+   },
+   "ammangi-ammal": {
+    "en": "Ammangi Ammal",
+    "ta": "அம்மங்கி அம்மாள்"
+   },
+   "suba-balakrishnan": {
+    "en": "Suba (Balakrishnan)",
+    "ta": "சுபா (பாலகிருஷ்ணன்)"
+   },
+   "azhagiyasingar-jeeyar": {
+    "en": "Srimad Azhagiyasingar",
+    "ta": "ஸ்ரீமத் அழகியசிங்கர்"
+   },
+   "thirukkolur-pen-pillai": {
+    "en": "Thirukkolur Pen Pillai",
+    "ta": "திருக்கோளூர் பெண் பிள்ளை"
+   },
+   "kubera": {
+    "en": "Kubera",
+    "ta": "குபேரன்"
+   },
+   "parvati": {
+    "en": "Parvati",
+    "ta": "பார்வதி"
+   },
+   "akrura": {
+    "en": "Akrura",
+    "ta": "அக்ரூரர்"
+   },
+   "ananthazhwan": {
+    "en": "Ananthazhwan",
+    "ta": "அனந்தாழ்வான்"
+   },
+   "vidura": {
+    "en": "Vidura",
+    "ta": "விதுரர்"
+   },
+   "yajna-patni": {
+    "en": "The sage's wife (Yajna Patni)",
+    "ta": "ரிஷி பத்னி"
+   },
+   "chintayanti": {
+    "en": "Chintayanti",
+    "ta": "சிந்தயந்தி"
+   },
+   "thondaiman": {
+    "en": "Thondaiman",
+    "ta": "தொண்டைமான்"
+   },
+   "venkateswara": {
+    "en": "Venkateswara",
+    "ta": "வேங்கடவன்"
+   },
+   "ghantakarna": {
+    "en": "Ghantakarna",
+    "ta": "கண்டாகர்ணன்"
+   },
+   "anasuya": {
+    "en": "Anasuya",
+    "ta": "அனசூயை"
+   },
+   "atri": {
+    "en": "Atri",
+    "ta": "அத்ரி"
+   },
+   "dattatreya": {
+    "en": "Dattatreya",
+    "ta": "தத்தாத்ரேயர்"
+   },
+   "suniti": {
+    "en": "Suniti",
+    "ta": "சுநீதி"
+   },
+   "kshatrabandhu": {
+    "en": "Kshatrabandhu",
+    "ta": "க்ஷத்ரபந்து"
+   },
+   "thondaradippodi-azhwar": {
+    "en": "Thondaradippodi Azhwar",
+    "ta": "தொண்டரடிப்பொடி ஆழ்வார்"
+   },
+   "ajamila": {
+    "en": "Ajamila",
+    "ta": "அஜாமிலன்"
+   },
+   "ahalya": {
+    "en": "Ahalya",
+    "ta": "அகலிகை"
+   },
+   "gautama": {
+    "en": "Gautama",
+    "ta": "கௌதமர்"
+   },
+   "thirumazhisai-azhwar": {
+    "en": "Thirumazhisai Azhwar",
+    "ta": "திருமழிசை ஆழ்வார்"
+   },
+   "peyazhwar": {
+    "en": "Pey Azhwar",
+    "ta": "பேயாழ்வார்"
+   },
+   "kulasekara-alvar": {
+    "en": "Kulasekara Azhwar",
+    "ta": "குலசேகர ஆழ்வார்"
+   },
+   "kabandha": {
+    "en": "Kabandha",
+    "ta": "கபந்தன்"
+   },
+   "jatayu": {
+    "en": "Jatayu",
+    "ta": "ஜடாயு"
+   },
+   "sugriva": {
+    "en": "Sugriva",
+    "ta": "சுக்ரீவன்"
+   },
+   "sampati": {
+    "en": "Sampati",
+    "ta": "சம்பாதி"
+   },
+   "trijata": {
+    "en": "Trijata",
+    "ta": "திரிஜடை"
+   },
+   "sarama": {
+    "en": "Sarama",
+    "ta": "சரமை"
+   },
+   "mandodari": {
+    "en": "Mandodari",
+    "ta": "மண்டோதரி"
+   },
+   "tara": {
+    "en": "Tara",
+    "ta": "தாரை"
+   },
+   "bhishma": {
+    "en": "Bhishma",
+    "ta": "பீஷ்மர்"
+   },
+   "uddhava": {
+    "en": "Uddhava",
+    "ta": "உத்தவர்"
+   },
+   "agastya": {
+    "en": "Agastya",
+    "ta": "அகஸ்தியர்"
+   },
+   "lakshmana": {
+    "en": "Lakshmana",
+    "ta": "லட்சுமணர்"
+   },
+   "sanjaya": {
+    "en": "Sanjaya",
+    "ta": "சஞ்சயன்"
+   },
+   "dhritarashtra": {
+    "en": "Dhritarashtra",
+    "ta": "திருதராஷ்டிரன்"
+   },
+   "vyasa": {
+    "en": "Vyasa",
+    "ta": "வியாசர்"
+   },
+   "janaka": {
+    "en": "Janaka",
+    "ta": "ஜனகர்"
+   },
+   "yajnavalkya": {
+    "en": "Yajnavalkya",
+    "ta": "யாக்ஞவல்கியர்"
+   },
+   "kumudavalli": {
+    "en": "Kumudavalli",
+    "ta": "குமுதவல்லி"
+   },
+   "adisesha": {
+    "en": "Adisesha",
+    "ta": "ஆதிசேஷன்"
+   },
+   "poigai-alvar": {
+    "en": "Poigai Alvar",
+    "ta": "பொய்கையாழ்வார்"
+   },
+   "kali": {
+    "en": "Kali",
+    "ta": "காளி"
+   },
+   "garuda": {
+    "en": "Garuda",
+    "ta": "கருடன்"
+   },
+   "nampaduvan": {
+    "en": "Nampaduvan",
+    "ta": "நம்பாடுவான்"
+   },
+   "bhoothathalvar": {
+    "en": "Bhoothathalvar",
+    "ta": "பூதத்தாழ்வார்"
+   },
+   "valmiki": {
+    "en": "Valmiki",
+    "ta": "வால்மீகி"
+   },
+   "subhadra": {
+    "en": "Subhadra",
+    "ta": "சுபத்திரை"
+   },
+   "loka-saranga-muni": {
+    "en": "Loka Saranga Muni",
+    "ta": "லோக சாரங்க முனிவர்"
+   },
+   "jarasandha": {
+    "en": "Jarasandha",
+    "ta": "ஜராசந்தன்"
+   },
+   "putana": {
+    "en": "Putana",
+    "ta": "பூதனை"
+   },
+   "ramana-maharshi": {
+    "en": "Ramana Maharshi",
+    "ta": "ரமண மகரிஷி"
+   },
+   "yama": {
+    "en": "Yama",
+    "ta": "எமதர்மராஜன்"
+   },
+   "chitragupta": {
+    "en": "Chitragupta",
+    "ta": "சித்திரகுப்தன்"
+   },
+   "patanjali": {
+    "en": "Patanjali",
+    "ta": "பதஞ்சலி"
+   },
+   "kanchi-mahaperiyava": {
+    "en": "Kanchi Mahaperiyava",
+    "ta": "காஞ்சி மகாபெரியவர்"
+   },
+   "ramakrishna-paramahamsa": {
+    "en": "Ramakrishna Paramahamsa",
+    "ta": "ராமகிருஷ்ண பரமஹம்சர்"
+   },
+   "swami-vivekananda": {
+    "en": "Swami Vivekananda",
+    "ta": "சுவாமி விவேகானந்தர்"
+   },
+   "sadhu-om": {
+    "en": "Sadhu Om",
+    "ta": "சாது ஓம் சுவாமிகள்"
+   },
+   "swami-saradananda": {
+    "en": "Swami Saradananda",
+    "ta": "சுவாமி சாரதானந்தர்"
+   },
+   "pillai-lokacharya": {
+    "en": "Pillai Lokacharya",
+    "ta": "பிள்ளை லோகாச்சாரியர்"
+   },
+   "kurava-nambi": {
+    "en": "Kurava Nambi",
+    "ta": "குரவ நம்பி"
+   },
+   "ilango-krishnan": {
+    "en": "Ilango Krishnan",
+    "ta": "இளங்கோ கிருஷ்ணன்"
+   },
+   "rm-r-ramesh": {
+    "en": "RM.R. Ramesh",
+    "ta": "RM.R. ரமேஷ்"
+   },
+   "gajendra": {
+    "en": "Gajendra",
+    "ta": "கஜேந்திரன்"
+   },
+   "kubja": {
+    "en": "Kubja (Trivakra)",
+    "ta": "கூனி (திரிவக்கிரை)"
+   },
+   "sudama-malakarar": {
+    "en": "Sudama the flower seller",
+    "ta": "மாலாகாரர் சுதாமா"
+   },
+   "amba": {
+    "en": "Amba",
+    "ta": "அம்பா"
+   },
+   "meera": {
+    "en": "Meera",
+    "ta": "மீரா"
+   },
+   "matanga": {
+    "en": "Matanga Muni",
+    "ta": "மதங்க முனிவர்"
+   }
+  },
+  "places": {
+   "chennai": {
+    "en": "Chennai",
+    "ta": "சென்னை"
+   },
+   "mylapore": {
+    "en": "Mylapore",
+    "ta": "மயிலாப்பூர்"
+   },
+   "srirangam": {
+    "en": "Srirangam",
+    "ta": "ஸ்ரீரங்கம்"
+   },
+   "tiruchirappalli": {
+    "en": "Tiruchirappalli",
+    "ta": "திருச்சி"
+   },
+   "uraiyur": {
+    "en": "Uraiyur",
+    "ta": "உறையூர்"
+   },
+   "srivilliputhur": {
+    "en": "Srivilliputhur",
+    "ta": "ஸ்ரீவில்லிபுத்தூர்"
+   },
+   "madurai": {
+    "en": "Madurai",
+    "ta": "மதுரை"
+   },
+   "tirumala": {
+    "en": "Tirumala",
+    "ta": "திருமலை"
+   },
+   "vrindavan": {
+    "en": "Vrindavan",
+    "ta": "பிருந்தாவனம்"
+   },
+   "gokulam": {
+    "en": "Gokulam",
+    "ta": "கோகுலம்"
+   },
+   "lanka": {
+    "en": "Lanka",
+    "ta": "இலங்கை"
+   },
+   "chitrakoot": {
+    "en": "Chitrakoot",
+    "ta": "சித்திரகூடம்"
+   },
+   "vidarbha": {
+    "en": "Vidarbha",
+    "ta": "விதர்ப்ப தேசம்"
+   },
+   "dwaraka": {
+    "en": "Dwaraka",
+    "ta": "துவாரகை"
+   },
+   "narmada": {
+    "en": "Narmada river",
+    "ta": "நர்மதை நதி"
+   },
+   "mathura": {
+    "en": "Mathura",
+    "ta": "வடமதுரை"
+   },
+   "yamuna": {
+    "en": "Yamuna river",
+    "ta": "யமுனை"
+   },
+   "delhi": {
+    "en": "Delhi",
+    "ta": "டெல்லி"
+   },
+   "thirumaliruncholai": {
+    "en": "Thirumaliruncholai",
+    "ta": "திருமாலிருஞ்சோலை"
+   },
+   "tirukannapuram": {
+    "en": "Tirukannapuram",
+    "ta": "திருக்கண்ணபுரம்"
+   },
+   "sweden": {
+    "en": "Sweden",
+    "ta": "ஸ்வீடன்"
+   },
+   "taj-mahal": {
+    "en": "Taj Mahal",
+    "ta": "தாஜ்மஹால்"
+   },
+   "namakkal": {
+    "en": "Namakkal",
+    "ta": "நாமக்கல்"
+   },
+   "thirunangur": {
+    "en": "Thirunangur",
+    "ta": "திருநாங்கூர்"
+   },
+   "sirkazhi": {
+    "en": "Sirkazhi",
+    "ta": "சீர்காழி"
+   },
+   "kooram": {
+    "en": "Kooram",
+    "ta": "கூரம்"
+   },
+   "kanchipuram": {
+    "en": "Kanchipuram",
+    "ta": "காஞ்சிபுரம்"
+   },
+   "kashmir": {
+    "en": "Kashmir",
+    "ta": "காஷ்மீரம்"
+   },
+   "thirukkoshtiyur": {
+    "en": "Thirukkoshtiyur",
+    "ta": "திருக்கோட்டியூர்"
+   },
+   "melkote": {
+    "en": "Melkote",
+    "ta": "மேல்கோட்டை"
+   },
+   "chola-nadu": {
+    "en": "Chola country",
+    "ta": "சோழ நாடு"
+   },
+   "coimbatore": {
+    "en": "Coimbatore",
+    "ta": "கோயம்புத்தூர்"
+   },
+   "vindhya-mountains": {
+    "en": "Vindhya Mountains",
+    "ta": "விந்திய மலை"
+   },
+   "kashi": {
+    "en": "Kashi",
+    "ta": "காசி"
+   },
+   "srikalahasti": {
+    "en": "Srikalahasti",
+    "ta": "காளஹஸ்தி"
+   },
+   "thiruvellarai": {
+    "en": "Thiruvellarai",
+    "ta": "திருவெள்ளறை"
+   },
+   "sriperumbudur": {
+    "en": "Sriperumbudur",
+    "ta": "ஸ்ரீபெரும்புதூர்"
+   },
+   "sirupputhur": {
+    "en": "Sirupputhur",
+    "ta": "சிறுப்புத்தூர்"
+   },
+   "saligramam-mithilapuri": {
+    "en": "Mithilapuri Saligramam",
+    "ta": "மிதிலாபுரி சாளக்கிராமம்"
+   },
+   "thiruvananthapuram": {
+    "en": "Thiruvananthapuram",
+    "ta": "திருவனந்தபுரம்"
+   },
+   "thirukkurungudi": {
+    "en": "Thirukkurungudi",
+    "ta": "திருக்குறுங்குடி"
+   },
+   "western-ghats": {
+    "en": "Western Ghats",
+    "ta": "மேற்குத் தொடர்ச்சி மலை"
+   },
+   "tambaram": {
+    "en": "Tambaram",
+    "ta": "தாம்பரம்"
+   },
+   "triplicane": {
+    "en": "Triplicane",
+    "ta": "திருவல்லிக்கேணி"
+   },
+   "adyar-river": {
+    "en": "Adyar River",
+    "ta": "அடையாறு"
+   },
+   "thirukkolur": {
+    "en": "Thirukkolur",
+    "ta": "திருக்கோளூர்"
+   },
+   "tamiraparani": {
+    "en": "Tamiraparani River",
+    "ta": "தாமிரபரணி"
+   },
+   "hastinapura": {
+    "en": "Hastinapuram",
+    "ta": "அஸ்தினாபுரம்"
+   },
+   "thirumazhisai": {
+    "en": "Thirumazhisai",
+    "ta": "திருமழிசை"
+   },
+   "thirukkurugur": {
+    "en": "Thirukkurugur (Alwarthirunagari)",
+    "ta": "திருக்குருகூர்"
+   },
+   "ayodhya": {
+    "en": "Ayodhya",
+    "ta": "அயோத்தி"
+   },
+   "kurukshetra": {
+    "en": "Kurukshetra",
+    "ta": "குருக்ஷேத்திரம்"
+   },
+   "panchavati": {
+    "en": "Panchavati",
+    "ta": "பஞ்சவடி"
+   },
+   "mithila": {
+    "en": "Mithila",
+    "ta": "மிதிலை"
+   },
+   "thirunaraiyur": {
+    "en": "Thirunaraiyur",
+    "ta": "திருநறையூர்"
+   },
+   "thirunindravur": {
+    "en": "Thirunindravur",
+    "ta": "திருநின்றவூர்"
+   },
+   "mamallapuram": {
+    "en": "Mamallapuram",
+    "ta": "மாமல்லபுரம்"
+   },
+   "thirukkovilur": {
+    "en": "Thirukkovilur",
+    "ta": "திருக்கோவலூர்"
+   },
+   "poonamallee": {
+    "en": "Poonamallee",
+    "ta": "பூவிருந்தவல்லி"
+   },
+   "dakshineswar": {
+    "en": "Dakshineswar",
+    "ta": "தட்சிணேஸ்வரம்"
+   },
+   "ramanasramam": {
+    "en": "Sri Ramanasramam",
+    "ta": "ரமணாச்சிரமம்"
+   },
+   "kumbakonam": {
+    "en": "Kumbakonam",
+    "ta": "கும்பகோணம்"
+   },
+   "kollegal": {
+    "en": "Kollegal",
+    "ta": "கொள்ளேகாலம்"
+   },
+   "puri": {
+    "en": "Puri",
+    "ta": "பூரி"
+   },
+   "mewar": {
+    "en": "Mewar",
+    "ta": "மேவார்"
+   },
+   "ganges": {
+    "en": "Ganges",
+    "ta": "கங்கை"
+   },
+   "sringiverapura": {
+    "en": "Sringiverapura",
+    "ta": "சிருங்கிபேரபுரம்"
+   },
+   "rishyamukha": {
+    "en": "Rishyamukha Hill",
+    "ta": "ரிஷ்யமுக மலை"
+   },
+   "pampa": {
+    "en": "Pampa River",
+    "ta": "பம்பை நதி"
+   }
+  },
+  "works": {
+   "thirukkural": {
+    "en": "Thirukkural",
+    "ta": "திருக்குறள்"
+   },
+   "bhagavata-purana": {
+    "en": "Bhagavata Purana",
+    "ta": "பாகவத புராணம்"
+   },
+   "nalayira-divya-prabandham": {
+    "en": "Divya Prabandham",
+    "ta": "திவ்ய பிரபந்தம்"
+   },
+   "ponniyin-selvan": {
+    "en": "Ponniyin Selvan",
+    "ta": "பொன்னியின் செல்வன்"
+   },
+   "kambaramayanam": {
+    "en": "Kamba Ramayanam",
+    "ta": "கம்ப ராமாயணம்"
+   },
+   "ramayana": {
+    "en": "Ramayana",
+    "ta": "இராமாயணம்"
+   },
+   "mahabharata": {
+    "en": "Mahabharata",
+    "ta": "மகாபாரதம்"
+   },
+   "bhagavad-gita": {
+    "en": "Bhagavad Gita",
+    "ta": "பகவத் கீதை"
+   },
+   "thiruppallandu": {
+    "en": "Thiruppallandu",
+    "ta": "திருப்பல்லாண்டு"
+   },
+   "thiruppavai": {
+    "en": "Thiruppavai",
+    "ta": "திருப்பாவை"
+   },
+   "hayagriva-stotram": {
+    "en": "Hayagriva Stotram",
+    "ta": "ஹயக்ரீவ ஸ்தோத்ரம்"
+   },
+   "kunti-stuti": {
+    "en": "Kunti Stuti",
+    "ta": "குந்தி ஸ்துதி"
+   },
+   "periyalvar-thirumozhi": {
+    "en": "Periyalvar Thirumozhi",
+    "ta": "பெரியாழ்வார் திருமொழி"
+   },
+   "poonthalir": {
+    "en": "Poonthalir",
+    "ta": "பூந்தளிர்"
+   },
+   "prahlada-stuti": {
+    "en": "Prahlada Stuti",
+    "ta": "பிரஹலாத ஸ்துதி"
+   },
+   "gokulam": {
+    "en": "Gokulam",
+    "ta": "கோகுலம்"
+   },
+   "ambulimama": {
+    "en": "Ambulimama",
+    "ta": "அம்புலிமாமா"
+   },
+   "kathopanishad": {
+    "en": "Katha Upanishad",
+    "ta": "கடோபநிஷத்"
+   },
+   "nachiyar-tirumozhi": {
+    "en": "Nachiyar Thirumozhi",
+    "ta": "நாச்சியார் திருமொழி"
+   },
+   "mayabazaar": {
+    "en": "Mayabazar",
+    "ta": "மாயாபஜார்"
+   },
+   "putra": {
+    "en": "Puthra",
+    "ta": "புத்ர"
+   },
+   "paarkadal": {
+    "en": "Paarkadal",
+    "ta": "பாற்கடல்"
+   },
+   "abitha": {
+    "en": "Abitha",
+    "ta": "அபிதா"
+   },
+   "sindha-nadhi": {
+    "en": "Sindha Nadhi",
+    "ta": "சிந்தா நதி"
+   },
+   "janani": {
+    "en": "Janani",
+    "ta": "ஜனனி"
+   },
+   "valappagam": {
+    "en": "Valappagam",
+    "ta": "வலப்பாகம்"
+   },
+   "devathaiyin-kanavan": {
+    "en": "Devathaiyin Kanavan",
+    "ta": "தேவதையின் கணவன்"
+   },
+   "kamali": {
+    "en": "Kamali",
+    "ta": "கமலி"
+   },
+   "vidai-pera-nil": {
+    "en": "Vidai Pera Nil",
+    "ta": "விடை பெற நில்"
+   },
+   "aranganodu-pozhuthugal": {
+    "en": "Aranganodu Pozhudhugal",
+    "ta": "அரங்கனோடு பொழுதுகள்"
+   },
+   "avalum-naanum": {
+    "en": "Avalum Naanum",
+    "ta": "அவளும் நானும்"
+   },
+   "ladies-special": {
+    "en": "Ladies Special",
+    "ta": "லேடீஸ் ஸ்பெஷல்"
+   },
+   "sri-bhashyam": {
+    "en": "Sri Bhashya",
+    "ta": "ஸ்ரீபாஷ்யம்"
+   },
+   "brahma-sutra": {
+    "en": "Brahma Sutra",
+    "ta": "பிரம்ம சூத்திரம்"
+   },
+   "bodhayana-vritti": {
+    "en": "Bodhayana Vritti",
+    "ta": "போதாயன விருத்தி"
+   },
+   "thiruvaimozhi": {
+    "en": "Thiruvaimozhi",
+    "ta": "திருவாய்மொழி"
+   },
+   "athimanusha-stavam": {
+    "en": "Athimanusha Stavam",
+    "ta": "அதிமானுஷ ஸ்தவம்"
+   },
+   "sundarabahu-stavam": {
+    "en": "Sundarabahu Stavam",
+    "ta": "சுந்தரபாஹு ஸ்தவம்"
+   },
+   "varadaraja-stavam": {
+    "en": "Varadaraja Stavam",
+    "ta": "வரதராஜ ஸ்தவம்"
+   },
+   "ctrl-alt-create": {
+    "en": "Ctrl+Alt=Create",
+    "ta": "Ctrl+Alt=Create"
+   },
+   "adhi-sakthikku-aayiram-namangal": {
+    "en": "Adhi Sakthikku Aayiram Namangal",
+    "ta": "ஆதி சக்திக்கு ஆயிரம் நாமங்கள்"
+   },
+   "yogi-ramsuratkumar-saritham": {
+    "en": "Yogi Ramsuratkumar Saritham",
+    "ta": "யோகி ராம்சுரத்குமார் சரிதம்"
+   },
+   "vaikunta-stavam": {
+    "en": "Vaikunta Stavam",
+    "ta": "வைகுண்ட ஸ்தவம்"
+   },
+   "annaiyaai-aththanaai": {
+    "en": "Annaiyaai Aththanaai",
+    "ta": "அன்னையாய் அத்தனாய்"
+   },
+   "jana-gana-mana": {
+    "en": "Jana Gana Mana",
+    "ta": "ஜன கண மன"
+   },
+   "chandogya-upanishad": {
+    "en": "Chandogya Upanishad",
+    "ta": "சாந்தோக்ய உபநிடதம்"
+   },
+   "under-the-tree": {
+    "en": "Under the Tree",
+    "ta": "Under the Tree"
+   },
+   "achutham-kesavam": {
+    "en": "Achutham Kesavam",
+    "ta": "அச்சுதம் கேசவம்"
+   },
+   "abhiti-stavam": {
+    "en": "Abhiti Stavam",
+    "ta": "அபீதி ஸ்தவம்"
+   },
+   "hum-log": {
+    "en": "Hum Log",
+    "ta": "ஹம் லோக்"
+   },
+   "thirunedunthandagam": {
+    "en": "Thirunedunthandagam",
+    "ta": "திருநெடுந்தாண்டகம்"
+   },
+   "nizhalgalin-nadanam": {
+    "en": "Nizhalgalin Nadanam",
+    "ta": "நிழல்களின் நடனம்"
+   },
+   "gnana-saram": {
+    "en": "Gnana Saram",
+    "ta": "ஞான சாரம்"
+   },
+   "prameya-saram": {
+    "en": "Prameya Saram",
+    "ta": "ப்ரமேய சாரம்"
+   },
+   "paatti-oru-kathai-sollu": {
+    "en": "Paatti Oru Kathai Sollu",
+    "ta": "பாட்டி ஒரு கதை சொல்லு"
+   },
+   "stotra-ratnam": {
+    "en": "Stotra Ratnam",
+    "ta": "ஸ்தோத்ர ரத்னம்"
+   },
+   "yathiraja-vimsati": {
+    "en": "Yathiraja Vimsati",
+    "ta": "யதிராஜ விம்சதி"
+   },
+   "ramanuja-nootrandadhi": {
+    "en": "Ramanuja Nootrandadhi",
+    "ta": "ராமானுஜ நூற்றந்தாதி"
+   },
+   "periya-thirumozhi": {
+    "en": "Periya Thirumozhi",
+    "ta": "பெரிய திருமொழி"
+   },
+   "arayirappadi": {
+    "en": "Arayirappadi",
+    "ta": "ஆறாயிரப்படி"
+   },
+   "vishnu-puranam": {
+    "en": "Vishnu Puranam",
+    "ta": "விஷ்ணு புராணம்"
+   },
+   "kottu-melam": {
+    "en": "Kottu Melam",
+    "ta": "கொட்டு மேளம்"
+   },
+   "putru": {
+    "en": "Putru",
+    "ta": "புற்று"
+   },
+   "yogam": {
+    "en": "Yogam",
+    "ta": "யோகம்"
+   },
+   "ezhuthin-pirappu": {
+    "en": "Ezhuthin Pirappu",
+    "ta": "எழுத்தின் பிறப்பு"
+   },
+   "mahabali": {
+    "en": "Mahabali",
+    "ta": "மஹாபலி"
+   },
+   "uravu": {
+    "en": "Uravu",
+    "ta": "உறவு"
+   },
+   "tamil-wiki": {
+    "en": "Tamil Wiki",
+    "ta": "தமிழ் விக்கி"
+   },
+   "apoorva-ragam": {
+    "en": "Apoorva Ragam (story)",
+    "ta": "அபூர்வ ராகம்"
+   },
+   "aval": {
+    "en": "Aval",
+    "ta": "அவள்"
+   },
+   "pancha-bootha-kathaigal": {
+    "en": "Pancha Bootha Kathaigal",
+    "ta": "பஞ்ச பூத கதைகள்"
+   },
+   "amalanadipiran": {
+    "en": "Amalanadipiran",
+    "ta": "அமலனாதிபிரான்"
+   },
+   "gita-bhashyam": {
+    "en": "Gita Bhashyam",
+    "ta": "கீதா பாஷ்யம்"
+   },
+   "suki": {
+    "en": "Suki",
+    "ta": "சுகி"
+   },
+   "108-divyadesa-archamurthi-thirukkolangal": {
+    "en": "108 Divyadesa Archamurthi Thirukkolangal",
+    "ta": "108 திவ்யதேச அர்ச்சாமூர்த்தி திருக்கோலங்கள்"
+   },
+   "kanninun-siruthambu": {
+    "en": "Kanninun Siruthambu",
+    "ta": "கண்ணிநுண் சிறுத்தாம்பு"
+   },
+   "thirukkolur-pen-pillai-rahasyam": {
+    "en": "Thirukkolur Pen Pillai Rahasyam",
+    "ta": "திருக்கோளூர் பெண் பிள்ளை ரகசியம்"
+   },
+   "periya-thiruvandhadhi": {
+    "en": "Periya Thiruvandhadhi",
+    "ta": "பெரிய திருவந்தாதி"
+   },
+   "prema-sagara-leelai": {
+    "en": "Prema Sagara Leelai",
+    "ta": "பிரேம சாகர லீலை"
+   },
+   "perumal-thirumozhi": {
+    "en": "Perumal Thirumozhi",
+    "ta": "பெருமாள் திருமொழி"
+   },
+   "aditya-hrudayam": {
+    "en": "Aditya Hrudayam",
+    "ta": "ஆதித்ய ஹிருதயம்"
+   },
+   "nanmugan-thiruvandhadhi": {
+    "en": "Nanmugan Thiruvandhadhi",
+    "ta": "நான்முகன் திருவந்தாதி"
+   },
+   "maha-bhairavi": {
+    "en": "Maha Bhairavi",
+    "ta": "மகா பைரவி"
+   },
+   "kaisika-mahatmyam": {
+    "en": "Kaisika Mahatmyam",
+    "ta": "கைசிக மாஹாத்மியம்"
+   },
+   "varaha-puranam": {
+    "en": "Varaha Purana",
+    "ta": "வராஹ புராணம்"
+   },
+   "thirumalai": {
+    "en": "Thirumalai",
+    "ta": "திருமாலை"
+   },
+   "tiruppalliyezhuchi": {
+    "en": "Tiruppalliyezhuchi",
+    "ta": "திருப்பள்ளியெழுச்சி"
+   },
+   "adhyatma-ramayanam": {
+    "en": "Adhyatma Ramayanam",
+    "ta": "அத்யாத்ம ராமாயணம்"
+   },
+   "brihadaranyaka-upanishad": {
+    "en": "Brihadaranyaka Upanishad",
+    "ta": "பிரகதாரண்யக உபநிஷத்"
+   },
+   "garuda-purana": {
+    "en": "Garuda Purana",
+    "ta": "கருட புராணம்"
+   },
+   "naan-yaar": {
+    "en": "Naan Yaar (Who Am I?)",
+    "ta": "நான் யார்"
+   },
+   "aitareya-upanishad": {
+    "en": "Aitareya Upanishad",
+    "ta": "ஐதரேய உபநிஷத்"
+   },
+   "yoga-vasistha": {
+    "en": "Yoga Vasistha",
+    "ta": "யோக வாசிஷ்டம்"
+   },
+   "sri-ramakrishna-lila-prasanga": {
+    "en": "Sri Ramakrishna Lila Prasanga",
+    "ta": "ஸ்ரீராமகிருஷ்ண லீலா பிரசங்கம்"
+   },
+   "bible": {
+    "en": "Bible",
+    "ta": "பைபிள்"
+   },
+   "paratvadi-panchakam": {
+    "en": "Paratvadi Panchakam",
+    "ta": "பரத்வாதி பஞ்சகம்"
+   },
+   "moondram-thiruvandadhi": {
+    "en": "Moondram Thiruvandadhi",
+    "ta": "மூன்றாம் திருவந்தாதி"
+   },
+   "tattva-trayam": {
+    "en": "Tattva Trayam",
+    "ta": "தத்வ த்ரயம்"
+   },
+   "srivachana-bhushanam": {
+    "en": "Srivachana Bhushanam",
+    "ta": "ஸ்ரீவசன பூஷணம்"
+   },
+   "veethigal-pragarangal-sannidhigal": {
+    "en": "Veethigal, Pragarangal, Sannidhigal",
+    "ta": "வீதிகள்... பிராகாரங்கள்... சந்நிதிகள்"
+   },
+   "kungumam": {
+    "en": "Kungumam",
+    "ta": "குங்குமம்"
+   },
+   "vishnu-sahasranamam": {
+    "en": "Vishnu Sahasranamam",
+    "ta": "விஷ்ணு சகஸ்ரநாமம்"
+   },
+   "mere-to-giridhar-gopal": {
+    "en": "Mere To Giridhar Gopal",
+    "ta": "மேரே தோ கிரிதர் கோபால்"
+   }
+  }
+ },
+ "posts": {
+  "109605245517181": {
+   "genre": "culture",
+   "type": "note",
+   "summary": "A list of well-known, easily understood Tamil quotations drawn from the Thirukkural, compiled for a friend who wanted a hundred.",
+   "concepts": [
+    "tamil-literature",
+    "language"
+   ],
+   "people": [
+    "thiruvalluvar"
+   ],
+   "places": [],
+   "works": [
+    "thirukkural"
+   ]
+  },
+  "134078776403161": {
+   "genre": "events",
+   "type": "announcement",
+   "summary": "An invitation to Sri Dattatreyan's spiritual discourse on Madurai Meenakshi at Bharatiya Vidya Bhavan, Mylapore.",
+   "concepts": [
+    "events",
+    "devotion",
+    "devi"
+   ],
+   "people": [
+    "dattatreyan",
+    "meenakshi"
+   ],
+   "places": [
+    "chennai",
+    "mylapore"
+   ],
+   "works": []
+  },
+  "199753613169010": {
+   "genre": "reflections",
+   "type": "tribute",
+   "summary": "A birthday greeting praising her friend Kasturi Sumathi's strength, compassion and true friendship.",
+   "concepts": [
+    "friendship",
+    "gratitude",
+    "women"
+   ],
+   "people": [
+    "kasturi-sumathi"
+   ],
+   "places": [],
+   "works": []
+  },
+  "617639634713737": {
+   "genre": "reflections",
+   "type": "essay",
+   "summary": "An essay on laziness as a dullness of mind rooted in fear, illustrated with Kumbhakarna and Karna, with living in the present as the remedy.",
+   "concepts": [
+    "self-reflection"
+   ],
+   "people": [
+    "kumbhakarna",
+    "ravana",
+    "karna",
+    "duryodhana",
+    "andal"
+   ],
+   "places": [],
+   "works": [
+    "bhagavata-purana",
+    "ramayana",
+    "mahabharata"
+   ]
+  },
+  "618446994633001": {
+   "genre": "culture",
+   "type": "note",
+   "summary": "A childhood exchange about her family's temple Tamil leads into a glossary of words used in the Srirangam temple and Sri Vaishnava tradition.",
+   "concepts": [
+    "language",
+    "temples",
+    "devotion",
+    "bhakti-literature",
+    "childhood"
+   ],
+   "people": [
+    "ranganatha",
+    "ramanuja"
+   ],
+   "places": [
+    "srirangam"
+   ],
+   "works": [
+    "nalayira-divya-prabandham"
+   ]
+  },
+  "619163964561304": {
+   "genre": "culture",
+   "type": "note",
+   "summary": "More Sri Vaishnava terms, a guide to the features and shrines of the Srirangam temple, and a schoolgirls' argument over which place is Trichy's capital.",
+   "concepts": [
+    "temples",
+    "language",
+    "devotion",
+    "bhakti-literature",
+    "childhood",
+    "humour"
+   ],
+   "people": [
+    "ranganatha",
+    "andal",
+    "ramanuja",
+    "nammalvar",
+    "manavala-mamunigal"
+   ],
+   "places": [
+    "srirangam",
+    "tiruchirappalli",
+    "uraiyur"
+   ],
+   "works": [
+    "nalayira-divya-prabandham",
+    "ponniyin-selvan",
+    "kambaramayanam"
+   ]
+  },
+  "619948914482809": {
+   "genre": "reflections",
+   "type": "essay",
+   "summary": "An essay on what learning really means, its kinds and obstacles, with examples from the epics and the Bhagavata Purana.",
+   "concepts": [
+    "education",
+    "self-reflection",
+    "teachers"
+   ],
+   "people": [
+    "rama",
+    "vasishtha",
+    "vishvamitra",
+    "ekalavya",
+    "arjuna",
+    "krishna",
+    "parikshit",
+    "dhruva"
+   ],
+   "places": [],
+   "works": [
+    "ramayana",
+    "mahabharata",
+    "bhagavata-purana"
+   ]
+  },
+  "620785147732519": {
+   "genre": "reflections",
+   "type": "essay",
+   "summary": "An essay on compassion as distinct from pity, shown through stories of Shabari, Guhan, Yudhishthira, Karna and Kuchela.",
+   "concepts": [
+    "kindness",
+    "self-reflection",
+    "friendship"
+   ],
+   "people": [
+    "shabari",
+    "rama",
+    "guhan",
+    "yudhishthira",
+    "karna",
+    "krishna",
+    "kuchela",
+    "vallalar"
+   ],
+   "places": [],
+   "works": [
+    "ramayana",
+    "mahabharata"
+   ]
+  },
+  "621618434315857": {
+   "genre": "reflections",
+   "type": "essay",
+   "summary": "An essay on how perspective shapes what people see, using characters from the epics, and how devotion and awareness free us from a narrow view.",
+   "concepts": [
+    "self-reflection",
+    "devotion",
+    "family"
+   ],
+   "people": [
+    "dasharatha",
+    "bharata",
+    "kausalya",
+    "draupadi",
+    "yudhishthira",
+    "arjuna",
+    "krishna",
+    "prahlada"
+   ],
+   "places": [],
+   "works": [
+    "ramayana",
+    "mahabharata",
+    "bhagavad-gita",
+    "bhagavata-purana"
+   ]
+  },
+  "622091844268516": {
+   "genre": "stories",
+   "type": "story",
+   "summary": "The first part of a serial retells how Periyalvar found the infant Andal in his flower garden and lost himself in caring for her.",
+   "concepts": [
+    "devotion",
+    "bhakti-literature",
+    "childhood",
+    "father"
+   ],
+   "people": [
+    "andal",
+    "periyalvar",
+    "krishna",
+    "yashoda"
+   ],
+   "places": [
+    "srivilliputhur"
+   ],
+   "works": []
+  },
+  "622896287521405": {
+   "genre": "stories",
+   "type": "memoir",
+   "summary": "A childhood trip to Srivilliputhur with her grandmother is interwoven with the story of baby Andal and of how Periyalvar was called to the king's court.",
+   "concepts": [
+    "childhood",
+    "memory",
+    "family",
+    "devotion",
+    "bhakti-literature",
+    "father"
+   ],
+   "people": [
+    "andal",
+    "periyalvar",
+    "selvanambi",
+    "vallabhadeva"
+   ],
+   "places": [
+    "srivilliputhur",
+    "madurai"
+   ],
+   "works": []
+  },
+  "623722254105475": {
+   "genre": "stories",
+   "type": "memoir",
+   "summary": "Arrival at a relative's house in Srivilliputhur alternates with Periyalvar winning the debate at court, singing Pallandu, and Bhudevi choosing to be his daughter.",
+   "concepts": [
+    "childhood",
+    "memory",
+    "family",
+    "devotion",
+    "bhakti-literature"
+   ],
+   "people": [
+    "periyalvar",
+    "andal",
+    "vallabhadeva",
+    "selvanambi",
+    "bhudevi"
+   ],
+   "places": [
+    "srivilliputhur"
+   ],
+   "works": [
+    "thiruppallandu"
+   ]
+  },
+  "624543454023355": {
+   "genre": "stories",
+   "type": "memoir",
+   "summary": "A hurried exit to avoid being bound by the temple festival custom is paired with Periyalvar singing of Krishna's feet and limbs as he watches baby Andal.",
+   "concepts": [
+    "childhood",
+    "memory",
+    "devotion",
+    "bhakti-literature",
+    "father"
+   ],
+   "people": [
+    "periyalvar",
+    "andal",
+    "krishna",
+    "yashoda",
+    "vallabhadeva"
+   ],
+   "places": [
+    "srivilliputhur"
+   ],
+   "works": [
+    "bhagavata-purana"
+   ]
+  },
+  "625366413941059": {
+   "genre": "stories",
+   "type": "memoir",
+   "summary": "A memory of eating pongal before going to see Andal sits beside the story of her first months and Periyalvar's songs about her ornaments and clapping.",
+   "concepts": [
+    "childhood",
+    "food",
+    "family",
+    "devotion",
+    "bhakti-literature",
+    "father"
+   ],
+   "people": [
+    "andal",
+    "periyalvar",
+    "krishna"
+   ],
+   "places": [
+    "srivilliputhur"
+   ],
+   "works": [
+    "bhagavad-gita"
+   ]
+  },
+  "626187540525613": {
+   "genre": "stories",
+   "type": "memoir",
+   "summary": "After a child's prayers at Andal's birthplace, Periyalvar tells his children the story of Krishna's birth and his sister who became Durga.",
+   "concepts": [
+    "childhood",
+    "devotion",
+    "storytelling",
+    "family",
+    "father"
+   ],
+   "people": [
+    "andal",
+    "periyalvar",
+    "krishna",
+    "vasudeva",
+    "devaki",
+    "kamsa",
+    "durga"
+   ],
+   "places": [
+    "srivilliputhur"
+   ],
+   "works": []
+  },
+  "627004810443886": {
+   "genre": "stories",
+   "type": "memoir",
+   "summary": "A talk with her grandmother about what to pray for leads to Andal's first steps and Periyalvar's vision of Krishna subduing the serpent Kaliya.",
+   "concepts": [
+    "childhood",
+    "devotion",
+    "bhakti-literature",
+    "family",
+    "father"
+   ],
+   "people": [
+    "andal",
+    "periyalvar",
+    "yashoda",
+    "krishna",
+    "kaliya"
+   ],
+   "places": [
+    "srivilliputhur"
+   ],
+   "works": []
+  },
+  "627888447022189": {
+   "genre": "stories",
+   "type": "memoir",
+   "summary": "A child's wish to learn the Thiruppavai is followed by the legend of how Srivilliputhur was founded and how Andal was bathed with its fragrant herbs.",
+   "concepts": [
+    "childhood",
+    "devotion",
+    "bhakti-literature",
+    "family",
+    "history"
+   ],
+   "people": [
+    "andal",
+    "periyalvar",
+    "villi",
+    "krishna",
+    "yashoda"
+   ],
+   "places": [
+    "srivilliputhur",
+    "srirangam"
+   ],
+   "works": [
+    "thiruppavai"
+   ]
+  },
+  "628729440271423": {
+   "genre": "stories",
+   "type": "story",
+   "summary": "Part 9 of Avalum Naanum pairs a girl's temple visit with her grandmother with little Kothai's first outing with Periyazhvar, which leads into the story of the Varaha avatar.",
+   "concepts": [
+    "grandparents",
+    "childhood",
+    "temples",
+    "devotion",
+    "bhakti-literature",
+    "animals"
+   ],
+   "people": [
+    "andal",
+    "periyalvar",
+    "varaha",
+    "brahma",
+    "hiranyaksha"
+   ],
+   "places": [
+    "srivilliputhur"
+   ],
+   "works": [
+    "bhagavata-purana"
+   ]
+  },
+  "629514953526205": {
+   "genre": "stories",
+   "type": "story",
+   "summary": "Part 10 of Avalum Naanum has a girl puzzling over how one can talk to Andal, followed by the tale of Jaya and Vijaya's curse and Varaha's victory over Hiranyaksha.",
+   "concepts": [
+    "grandparents",
+    "childhood",
+    "devotion",
+    "temples",
+    "bhakti-literature"
+   ],
+   "people": [
+    "andal",
+    "varaha",
+    "hiranyaksha",
+    "vishnu",
+    "brahma",
+    "periyalvar"
+   ],
+   "places": [
+    "srivilliputhur"
+   ],
+   "works": []
+  },
+  "630314410112926": {
+   "genre": "stories",
+   "type": "story",
+   "summary": "Part 11 of Avalum Naanum follows a girl meeting an ailing great-uncle on a visit with her grandmother, while little Kothai wears her first garland in Periyazhvar's flower garden.",
+   "concepts": [
+    "grandparents",
+    "family",
+    "childhood",
+    "nature",
+    "kindness",
+    "devotion"
+   ],
+   "people": [
+    "andal",
+    "periyalvar"
+   ],
+   "places": [
+    "srivilliputhur"
+   ],
+   "works": []
+  },
+  "631334523344248": {
+   "genre": "stories",
+   "type": "story",
+   "summary": "Part 12 of Avalum Naanum moves from a girl's round of visits to elders to Periyazhvar's worries for Kothai and Kapila's teaching to his mother Devahuti on the path to liberation.",
+   "concepts": [
+    "grandparents",
+    "childhood",
+    "devotion",
+    "self-reflection",
+    "family",
+    "bhakti-literature"
+   ],
+   "people": [
+    "andal",
+    "periyalvar",
+    "kapila",
+    "devahuti",
+    "yashoda",
+    "krishna"
+   ],
+   "places": [
+    "srivilliputhur"
+   ],
+   "works": []
+  },
+  "632166333261067": {
+   "genre": "stories",
+   "type": "story",
+   "summary": "Part 13 of Avalum Naanum describes a girl watching Andal's temple procession and King Vallabhadeva asking Periyazhvar how the supreme being can be seen and reached.",
+   "concepts": [
+    "grandparents",
+    "festivals",
+    "temples",
+    "devotion",
+    "bhakti-literature",
+    "childhood"
+   ],
+   "people": [
+    "andal",
+    "periyalvar",
+    "vallabhadeva",
+    "selvanambi"
+   ],
+   "places": [
+    "srivilliputhur",
+    "tirumala"
+   ],
+   "works": []
+  },
+  "633269009817466": {
+   "genre": "stories",
+   "type": "story",
+   "summary": "Part 14 of Avalum Naanum has a grandmother explaining on a bus why one should collect relationships, followed by the gopis' complaints to Yashoda about Krishna's butter thefts.",
+   "concepts": [
+    "grandparents",
+    "family",
+    "childhood",
+    "devotion",
+    "bhakti-literature"
+   ],
+   "people": [
+    "andal",
+    "periyalvar",
+    "krishna",
+    "yashoda"
+   ],
+   "places": [
+    "srivilliputhur"
+   ],
+   "works": []
+  },
+  "634097486401285": {
+   "genre": "stories",
+   "type": "story",
+   "summary": "Part 15 of Avalum Naanum sets a girl's street games beside little Kothai asking for a potter's pot and the tale of Krishna granting liberation to a potter and his pot.",
+   "concepts": [
+    "childhood",
+    "grandparents",
+    "school",
+    "devotion",
+    "bhakti-literature"
+   ],
+   "people": [
+    "andal",
+    "periyalvar",
+    "krishna",
+    "yashoda",
+    "dadhi-pandan"
+   ],
+   "places": [
+    "vrindavan"
+   ],
+   "works": [
+    "hayagriva-stotram"
+   ]
+  },
+  "634964396314594": {
+   "genre": "stories",
+   "type": "story",
+   "summary": "Part 16 of Avalum Naanum shows a girl begging her grandmother not to leave and asking for a favourite story, while Periyazhvar tells the children the story of Dhruva.",
+   "concepts": [
+    "grandparents",
+    "storytelling",
+    "childhood",
+    "devotion",
+    "family",
+    "bhakti-literature"
+   ],
+   "people": [
+    "andal",
+    "periyalvar",
+    "dhruva",
+    "narada",
+    "vishnu"
+   ],
+   "places": [],
+   "works": []
+  },
+  "635750169569350": {
+   "genre": "stories",
+   "type": "story",
+   "summary": "Part 17 of Avalum Naanum recalls a grandmother's everyday sayings after she leaves and begins Periyazhvar's telling of the Kurma avatar and the churning of the ocean.",
+   "concepts": [
+    "grandparents",
+    "memory",
+    "childhood",
+    "storytelling",
+    "devotion",
+    "bhakti-literature"
+   ],
+   "people": [
+    "andal",
+    "periyalvar",
+    "kurma",
+    "durvasa",
+    "indra",
+    "vishnu"
+   ],
+   "places": [],
+   "works": []
+  },
+  "636563079488059": {
+   "genre": "stories",
+   "type": "story",
+   "summary": "Part 18 of Avalum Naanum has a girl receiving an electronic watch from her grandmother, then finishes the churning of the ocean and explains its inner meaning as a search within the mind.",
+   "concepts": [
+    "grandparents",
+    "childhood",
+    "storytelling",
+    "devotion",
+    "self-reflection"
+   ],
+   "people": [
+    "periyalvar",
+    "andal",
+    "kurma",
+    "vishnu",
+    "shiva",
+    "lakshmi"
+   ],
+   "places": [],
+   "works": []
+  },
+  "637432242734476": {
+   "genre": "stories",
+   "type": "story",
+   "summary": "Part 19 of Avalum Naanum tells how a grandmother shields a girl who lost an anklet, and how young Kothai explains Kunti's prayer to Krishna to her doubting brother.",
+   "concepts": [
+    "grandparents",
+    "childhood",
+    "parenting",
+    "kindness",
+    "devotion"
+   ],
+   "people": [
+    "andal",
+    "periyalvar",
+    "kunti",
+    "krishna"
+   ],
+   "places": [],
+   "works": [
+    "kunti-stuti",
+    "mahabharata"
+   ]
+  },
+  "638339279310439": {
+   "genre": "stories",
+   "type": "story",
+   "summary": "Part 20 of Avalum Naanum has a girl heading out to meet her grandmother's aunt, while Periyazhvar answers the king with the story of hungry Krishna and the wives of the sacrificing priests.",
+   "concepts": [
+    "grandparents",
+    "childhood",
+    "devotion",
+    "school",
+    "bhakti-literature"
+   ],
+   "people": [
+    "periyalvar",
+    "vallabhadeva",
+    "andal",
+    "krishna",
+    "balarama"
+   ],
+   "places": [
+    "srivilliputhur",
+    "gokulam"
+   ],
+   "works": []
+  },
+  "639129742564726": {
+   "genre": "stories",
+   "type": "story",
+   "summary": "Part 21 of Avalum Naanum reveals how a grandmother was taught at home by her physician father, and concludes that the priests' wives' selfless love for Krishna surpasses ritual and proud learning.",
+   "concepts": [
+    "grandparents",
+    "family",
+    "memory",
+    "devotion",
+    "self-reflection",
+    "bhakti-literature"
+   ],
+   "people": [
+    "periyalvar",
+    "andal",
+    "krishna",
+    "vallabhadeva",
+    "balarama"
+   ],
+   "places": [
+    "srivilliputhur"
+   ],
+   "works": [
+    "bhagavad-gita"
+   ]
+  },
+  "639905919153775": {
+   "genre": "stories",
+   "type": "story",
+   "summary": "A girl takes apart her prized electronic watch to find the numbers inside, while young Kothai hears from Vishnu Chittar about Radha's parrot and Hanuman's search for Sita.",
+   "concepts": [
+    "childhood",
+    "school",
+    "grandparents",
+    "storytelling",
+    "devotion"
+   ],
+   "people": [
+    "andal",
+    "periyalvar",
+    "radha",
+    "shuka",
+    "hanuman",
+    "sita",
+    "rama",
+    "krishna"
+   ],
+   "places": [
+    "lanka"
+   ],
+   "works": [
+    "bhagavata-purana",
+    "ramayana",
+    "periyalvar-thirumozhi"
+   ]
+  },
+  "640750942402606": {
+   "genre": "stories",
+   "type": "story",
+   "summary": "A child shows her grandmother her box of collected treasures, and Vishnu Chittar tells how Hanuman met Sita and exchanged tokens of recognition with her.",
+   "concepts": [
+    "childhood",
+    "grandparents",
+    "devotion",
+    "bhakti-literature",
+    "storytelling"
+   ],
+   "people": [
+    "periyalvar",
+    "andal",
+    "hanuman",
+    "sita",
+    "rama"
+   ],
+   "places": [
+    "lanka",
+    "chitrakoot"
+   ],
+   "works": [
+    "ramayana",
+    "periyalvar-thirumozhi",
+    "poonthalir"
+   ]
+  },
+  "641438452333855": {
+   "genre": "stories",
+   "type": "story",
+   "summary": "A girl carries the neighbour's baby home to show her grandmother, and Kothai's playmates retell the story of Prahlada and Narasimha.",
+   "concepts": [
+    "children",
+    "grandparents",
+    "childhood",
+    "devotion",
+    "storytelling",
+    "nature"
+   ],
+   "people": [
+    "andal",
+    "prahlada",
+    "narasimha",
+    "hiranyakashipu"
+   ],
+   "places": [],
+   "works": [
+    "periyalvar-thirumozhi"
+   ]
+  },
+  "642331985577835": {
+   "genre": "stories",
+   "type": "story",
+   "summary": "A child wins mango-seed races in the street drain by a clever trick, and Kothai explains the meaning of Prahlada's hymn to Narasimha.",
+   "concepts": [
+    "childhood",
+    "games",
+    "friendship",
+    "humour",
+    "devotion",
+    "surrender",
+    "storytelling"
+   ],
+   "people": [
+    "andal",
+    "prahlada",
+    "narasimha"
+   ],
+   "places": [],
+   "works": [
+    "prahlada-stuti"
+   ]
+  },
+  "643077852169915": {
+   "genre": "stories",
+   "type": "story",
+   "summary": "A girl coaxes her grandmother to take her to the Mariamman temple festival, and Vishnu Chittar begins the story of Rukmini's longing to marry Krishna.",
+   "concepts": [
+    "childhood",
+    "festivals",
+    "grandparents",
+    "marriage",
+    "devotion"
+   ],
+   "people": [
+    "andal",
+    "periyalvar",
+    "rukmini",
+    "krishna",
+    "shishupala",
+    "prahlada"
+   ],
+   "places": [
+    "vidarbha",
+    "dwaraka"
+   ],
+   "works": [
+    "periyalvar-thirumozhi"
+   ]
+  },
+  "643447222132978": {
+   "genre": "events",
+   "type": "tribute",
+   "summary": "A message congratulating Sumathi on completing thirty-six years of dedicated service to the bar council.",
+   "concepts": [
+    "work",
+    "women",
+    "events"
+   ],
+   "people": [
+    "k-sumathi"
+   ],
+   "places": [],
+   "works": []
+  },
+  "643932692084431": {
+   "genre": "stories",
+   "type": "story",
+   "summary": "A child tries to outdo a classmate who boasts of his policeman father's gun, and Vishnu Chittar describes the letter Rukmini sent to Krishna.",
+   "concepts": [
+    "childhood",
+    "school",
+    "humour",
+    "surrender",
+    "marriage"
+   ],
+   "people": [
+    "periyalvar",
+    "andal",
+    "rukmini",
+    "krishna",
+    "shishupala"
+   ],
+   "places": [
+    "vidarbha",
+    "dwaraka"
+   ],
+   "works": []
+  },
+  "644759642001736": {
+   "genre": "stories",
+   "type": "story",
+   "summary": "A girl bargains for permission to go on a school picnic, and Vishnu Chittar finishes the story of how Krishna carried Rukmini away and married her.",
+   "concepts": [
+    "childhood",
+    "school",
+    "grandparents",
+    "marriage",
+    "devotion"
+   ],
+   "people": [
+    "andal",
+    "periyalvar",
+    "rukmini",
+    "krishna",
+    "shishupala"
+   ],
+   "places": [
+    "dwaraka"
+   ],
+   "works": [
+    "periyalvar-thirumozhi"
+   ]
+  },
+  "645590855251948": {
+   "genre": "stories",
+   "type": "story",
+   "summary": "A child faces her mother's anger on report card day, while Kothai resolves to keep a vow for Krishna and hears how the Vamana story begins.",
+   "concepts": [
+    "school",
+    "childhood",
+    "grandparents",
+    "devotion",
+    "nonbu"
+   ],
+   "people": [
+    "andal",
+    "vamana",
+    "mahabali",
+    "krishna"
+   ],
+   "places": [
+    "srivilliputhur",
+    "narmada"
+   ],
+   "works": []
+  },
+  "646457525165281": {
+   "genre": "stories",
+   "type": "story",
+   "summary": "A girl pleads with her grandmother not to leave for her village, and the tale of Vamana and Mahabali teaches Kothai and her friends about surrender.",
+   "concepts": [
+    "grandparents",
+    "childhood",
+    "family",
+    "devotion",
+    "surrender",
+    "nonbu"
+   ],
+   "people": [
+    "andal",
+    "vamana",
+    "mahabali"
+   ],
+   "places": [],
+   "works": [
+    "thiruppallandu"
+   ]
+  },
+  "647302128414154": {
+   "genre": "stories",
+   "type": "story",
+   "summary": "A girl tells how she saw off an earring thief at school, and Kothai begins her Margazhi vow, explaining the first Thiruppavai verse to her friends.",
+   "concepts": [
+    "childhood",
+    "school",
+    "grandparents",
+    "nonbu",
+    "bhakti-literature",
+    "surrender"
+   ],
+   "people": [
+    "andal",
+    "periyalvar",
+    "krishna",
+    "yashoda"
+   ],
+   "places": [],
+   "works": [
+    "thiruppavai"
+   ]
+  },
+  "648075341670166": {
+   "genre": "stories",
+   "type": "story",
+   "summary": "A child resents being made to copy the teacher's dove instead of drawing her favourite birds, and Kothai explains the rules of her vow from the second Thiruppavai verse.",
+   "concepts": [
+    "school",
+    "childhood",
+    "art",
+    "nonbu",
+    "devotion",
+    "bhakti-literature"
+   ],
+   "people": [
+    "andal",
+    "krishna"
+   ],
+   "places": [],
+   "works": [
+    "thiruppavai"
+   ]
+  },
+  "648867734924260": {
+   "genre": "stories",
+   "type": "story",
+   "summary": "After quarrelling with her brother a girl visits the temple and its elephant with her grandmother, and Kothai explains the third Thiruppavai verse praying for rain and plenty.",
+   "concepts": [
+    "family",
+    "grandparents",
+    "temples",
+    "animals",
+    "nonbu",
+    "bhakti-literature",
+    "devotion"
+   ],
+   "people": [
+    "andal",
+    "vamana",
+    "mahabali"
+   ],
+   "places": [],
+   "works": [
+    "thiruppavai"
+   ]
+  },
+  "650455081432192": {
+   "genre": "stories",
+   "type": "story",
+   "summary": "A girl admits she broke up a game because she was losing, and Kothai explains the fourth Thiruppavai verse, which calls on the rain god while seeing Krishna in the clouds.",
+   "concepts": [
+    "childhood",
+    "games",
+    "friendship",
+    "nature",
+    "nonbu",
+    "bhakti-literature"
+   ],
+   "people": [
+    "andal",
+    "krishna",
+    "varuna"
+   ],
+   "places": [],
+   "works": [
+    "thiruppavai"
+   ]
+  },
+  "651248158019551": {
+   "genre": "stories",
+   "type": "story",
+   "summary": "A schoolgirl counters a classmate's new fridge with her own ice game at her grandmother's house, and Kothai explains the fifth Thiruppavai verse on Krishna as Damodaran.",
+   "concepts": [
+    "childhood",
+    "school",
+    "grandparents",
+    "bhakti-literature",
+    "devotion"
+   ],
+   "people": [
+    "andal",
+    "periyalvar",
+    "krishna",
+    "yashoda"
+   ],
+   "places": [
+    "madurai",
+    "mathura",
+    "yamuna"
+   ],
+   "works": [
+    "thiruppavai"
+   ]
+  },
+  "651991227945244": {
+   "genre": "stories",
+   "type": "story",
+   "summary": "A child chatters about tickets and future jobs on a town bus ride, and Kothai explains how the sixth Thiruppavai verse wakes sleeping souls with a teacher's guidance.",
+   "concepts": [
+    "childhood",
+    "grandparents",
+    "travel",
+    "nonbu",
+    "bhakti-literature",
+    "devotion"
+   ],
+   "people": [
+    "andal",
+    "periyalvar",
+    "krishna"
+   ],
+   "places": [
+    "srirangam"
+   ],
+   "works": [
+    "thiruppavai"
+   ]
+  },
+  "652764184534615": {
+   "genre": "stories",
+   "type": "story",
+   "summary": "Street friends lose their sundal money to a little errand boy, and Kothai explains the seventh Thiruppavai verse about waking an enlightened devotee.",
+   "concepts": [
+    "childhood",
+    "friendship",
+    "food",
+    "humour",
+    "bhakti-literature",
+    "devotion"
+   ],
+   "people": [
+    "andal",
+    "krishna"
+   ],
+   "places": [
+    "srivilliputhur",
+    "vrindavan"
+   ],
+   "works": [
+    "thiruppavai"
+   ]
+  },
+  "653802037764163": {
+   "genre": "stories",
+   "type": "story",
+   "summary": "A child longs to eat from her grandmother's basin, and Andal explains the eighth Thiruppavai verse to her friends.",
+   "concepts": [
+    "childhood",
+    "grandparents",
+    "food",
+    "devotion",
+    "bhakti-literature"
+   ],
+   "people": [
+    "andal",
+    "periyalvar",
+    "krishna"
+   ],
+   "places": [
+    "srivilliputhur"
+   ],
+   "works": [
+    "thiruppavai",
+    "bhagavata-purana"
+   ]
+  },
+  "654338901043810": {
+   "genre": "stories",
+   "type": "story",
+   "summary": "A talkative child is told to write her questions in a notebook, and Andal answers Selvanambi's doubts through the ninth Thiruppavai verse.",
+   "concepts": [
+    "childhood",
+    "grandparents",
+    "school",
+    "writing",
+    "devotion",
+    "guru",
+    "bhakti-literature"
+   ],
+   "people": [
+    "andal",
+    "periyalvar",
+    "selvanambi",
+    "krishna"
+   ],
+   "places": [
+    "srivilliputhur"
+   ],
+   "works": [
+    "thiruppavai"
+   ]
+  },
+  "655129774298056": {
+   "genre": "stories",
+   "type": "story",
+   "summary": "A child bargains to stay back for a school drama, and Andal answers questions on grace and the guru through the tenth Thiruppavai verse.",
+   "concepts": [
+    "childhood",
+    "grandparents",
+    "school",
+    "art",
+    "guru",
+    "bhakti-literature"
+   ],
+   "people": [
+    "andal",
+    "krishna",
+    "rama",
+    "kumbhakarna"
+   ],
+   "places": [
+    "srivilliputhur"
+   ],
+   "works": [
+    "thiruppavai",
+    "ramayana"
+   ]
+  },
+  "655882780889422": {
+   "genre": "stories",
+   "type": "story",
+   "summary": "A child protests against oiled, tightly braided hair, and Andal explains the marks of a true guru through the eleventh Thiruppavai verse.",
+   "concepts": [
+    "childhood",
+    "grandparents",
+    "family",
+    "guru",
+    "devotion",
+    "bhakti-literature"
+   ],
+   "people": [
+    "andal",
+    "krishna"
+   ],
+   "places": [
+    "srivilliputhur"
+   ],
+   "works": [
+    "thiruppavai"
+   ]
+  },
+  "656651270812573": {
+   "genre": "stories",
+   "type": "story",
+   "summary": "A child gets her grandmother to buy her first ink pen, and Andal sings of a buffalo's overflowing milk in the twelfth Thiruppavai verse.",
+   "concepts": [
+    "childhood",
+    "grandparents",
+    "school",
+    "kindness",
+    "animals",
+    "guru",
+    "bhakti-literature"
+   ],
+   "people": [
+    "andal",
+    "krishna",
+    "rama"
+   ],
+   "places": [
+    "srivilliputhur"
+   ],
+   "works": [
+    "thiruppavai"
+   ]
+  },
+  "657466507397716": {
+   "genre": "stories",
+   "type": "story",
+   "summary": "A child pleads with her grandmother not to go to Madurai, and Andal explains the thirteenth Thiruppavai verse, including the story of Bakasura.",
+   "concepts": [
+    "childhood",
+    "grandparents",
+    "family",
+    "devotion",
+    "guru",
+    "bhakti-literature"
+   ],
+   "people": [
+    "andal",
+    "krishna",
+    "rama"
+   ],
+   "places": [
+    "srivilliputhur",
+    "madurai"
+   ],
+   "works": [
+    "thiruppavai"
+   ]
+  },
+  "658270380650662": {
+   "genre": "stories",
+   "type": "story",
+   "summary": "A child cries for a picture storybook and wakes to find magazines beside her, followed by Andal's explanation of the fourteenth Thiruppavai verse.",
+   "concepts": [
+    "childhood",
+    "grandparents",
+    "reading",
+    "books",
+    "guru",
+    "devotion",
+    "bhakti-literature"
+   ],
+   "people": [
+    "andal",
+    "krishna"
+   ],
+   "places": [
+    "srivilliputhur"
+   ],
+   "works": [
+    "thiruppavai",
+    "gokulam",
+    "ambulimama"
+   ]
+  },
+  "659119787232388": {
+   "genre": "stories",
+   "type": "story",
+   "summary": "A child quizzes her grandmother about friends, and Andal and her companions act out the dialogue of the fifteenth Thiruppavai verse.",
+   "concepts": [
+    "childhood",
+    "grandparents",
+    "friendship",
+    "devotion",
+    "guru",
+    "bhakti-literature"
+   ],
+   "people": [
+    "andal",
+    "krishna"
+   ],
+   "places": [
+    "srivilliputhur"
+   ],
+   "works": [
+    "thiruppavai"
+   ]
+  },
+  "660045347139832": {
+   "genre": "stories",
+   "type": "story",
+   "summary": "An aunt's visit from Delhi brings gifts the grandmother had quietly arranged, and Andal leads her friends to Nandagopan's door in the sixteenth Thiruppavai verse.",
+   "concepts": [
+    "childhood",
+    "grandparents",
+    "family",
+    "devotion",
+    "temples",
+    "guru",
+    "bhakti-literature"
+   ],
+   "people": [
+    "andal",
+    "krishna",
+    "nandagopan"
+   ],
+   "places": [
+    "srivilliputhur",
+    "delhi"
+   ],
+   "works": [
+    "thiruppavai"
+   ]
+  },
+  "660811343729899": {
+   "genre": "stories",
+   "type": "story",
+   "summary": "A grandmother's scolding of her household helper turns out to be care for her, and Andal wakes Krishna's family in the seventeenth Thiruppavai verse.",
+   "concepts": [
+    "childhood",
+    "grandparents",
+    "kindness",
+    "food",
+    "guru",
+    "devotion",
+    "bhakti-literature"
+   ],
+   "people": [
+    "andal",
+    "nandagopan",
+    "yashoda",
+    "balarama",
+    "krishna"
+   ],
+   "places": [
+    "srivilliputhur"
+   ],
+   "works": [
+    "thiruppavai"
+   ]
+  },
+  "661591386985228": {
+   "genre": "stories",
+   "type": "story",
+   "summary": "A child afraid of exams weighs other careers with her grandmother, and Andal explains Nappinnai's intercession in the eighteenth Thiruppavai verse.",
+   "concepts": [
+    "childhood",
+    "grandparents",
+    "school",
+    "education",
+    "devotion",
+    "bhakti-literature"
+   ],
+   "people": [
+    "andal",
+    "nappinnai",
+    "krishna"
+   ],
+   "places": [
+    "srivilliputhur"
+   ],
+   "works": [
+    "thiruppavai"
+   ]
+  },
+  "662443250233375": {
+   "genre": "stories",
+   "type": "story",
+   "summary": "A child's quarrel with a friend reaches her grandmother, and Andal explains the symbols of the nineteenth Thiruppavai verse.",
+   "concepts": [
+    "childhood",
+    "grandparents",
+    "friendship",
+    "devotion",
+    "bhakti-literature"
+   ],
+   "people": [
+    "andal",
+    "periyalvar",
+    "nappinnai",
+    "krishna"
+   ],
+   "places": [
+    "srivilliputhur"
+   ],
+   "works": [
+    "thiruppavai",
+    "bhagavad-gita"
+   ]
+  },
+  "663277750149925": {
+   "genre": "stories",
+   "type": "story",
+   "summary": "A child asks God what she should become, and Andal's mother worries about her daughter as Andal explains the twentieth Thiruppavai verse.",
+   "concepts": [
+    "childhood",
+    "grandparents",
+    "school",
+    "devotion",
+    "mother",
+    "bhakti-literature"
+   ],
+   "people": [
+    "andal",
+    "periyalvar",
+    "nappinnai",
+    "krishna"
+   ],
+   "places": [
+    "srivilliputhur"
+   ],
+   "works": [
+    "thiruppavai"
+   ]
+  },
+  "664927776651589": {
+   "genre": "stories",
+   "type": "story",
+   "summary": "A child wants to grow tall quickly to win the queen's part in a school play, and Andal explains the twenty-first Thiruppavai verse.",
+   "concepts": [
+    "childhood",
+    "grandparents",
+    "school",
+    "art",
+    "guru",
+    "devotion",
+    "bhakti-literature"
+   ],
+   "people": [
+    "andal",
+    "krishna"
+   ],
+   "places": [
+    "srivilliputhur"
+   ],
+   "works": [
+    "thiruppavai"
+   ]
+  },
+  "665924636551903": {
+   "genre": "stories",
+   "type": "story",
+   "summary": "A child's fear of frightening figures at the door meets her grandmother's calm, and Andal explains surrender through the twenty-second Thiruppavai verse.",
+   "concepts": [
+    "childhood",
+    "grandparents",
+    "devotion",
+    "temples",
+    "bhakti-literature"
+   ],
+   "people": [
+    "andal",
+    "krishna",
+    "vallabhadeva"
+   ],
+   "places": [
+    "srivilliputhur"
+   ],
+   "works": [
+    "thiruppavai"
+   ]
+  },
+  "666623453148688": {
+   "genre": "stories",
+   "type": "story",
+   "summary": "A bored little girl coaxes her grandmother into opening a locked room, while Kothai explains to her friends the Thiruppavai verse that calls Krishna to rise like a lion.",
+   "concepts": [
+    "childhood",
+    "family",
+    "devotion",
+    "bhakti-literature",
+    "friendship"
+   ],
+   "people": [
+    "andal",
+    "krishna"
+   ],
+   "places": [
+    "srivilliputhur"
+   ],
+   "works": [
+    "thiruppavai",
+    "kathopanishad"
+   ]
+  },
+  "667451396399227": {
+   "genre": "stories",
+   "type": "story",
+   "summary": "A schoolgirl who cannot focus on one task is told by her grandmother to pray about it, and Kothai and her friends praise the Lord's feet and heroic deeds.",
+   "concepts": [
+    "childhood",
+    "family",
+    "school",
+    "devotion",
+    "bhakti-literature"
+   ],
+   "people": [
+    "andal",
+    "periyalvar",
+    "krishna"
+   ],
+   "places": [],
+   "works": [
+    "thiruppavai"
+   ]
+  },
+  "668270869650613": {
+   "genre": "stories",
+   "type": "story",
+   "summary": "A child is sure Hanuman himself has come to the street in a procession, while Kothai explains why Krishna grew up hidden from Kamsa and what her friends should ask of him.",
+   "concepts": [
+    "childhood",
+    "family",
+    "devotion",
+    "bhakti-literature",
+    "humour"
+   ],
+   "people": [
+    "andal",
+    "hanuman",
+    "kamsa",
+    "krishna"
+   ],
+   "places": [],
+   "works": [
+    "thiruppavai"
+   ]
+  },
+  "669942859483414": {
+   "genre": "stories",
+   "type": "story",
+   "summary": "A child wants spectacles like her cousin's, and Kothai explains the meaning of the conch, drum, lamp, flag and canopy that the girls ask for in their vow.",
+   "concepts": [
+    "childhood",
+    "family",
+    "devotion",
+    "bhakti-literature",
+    "humour"
+   ],
+   "people": [
+    "andal",
+    "krishna"
+   ],
+   "places": [],
+   "works": [
+    "thiruppavai"
+   ]
+  },
+  "670749549402745": {
+   "genre": "stories",
+   "type": "story",
+   "summary": "A child goes with her grandmother to watch the temple chariot, and Kothai and her friends celebrate the end of their vow with ornaments, new clothes and milk rice shared together.",
+   "concepts": [
+    "childhood",
+    "family",
+    "festivals",
+    "temples",
+    "devotion",
+    "bhakti-literature",
+    "food"
+   ],
+   "people": [
+    "andal",
+    "periyalvar"
+   ],
+   "places": [],
+   "works": [
+    "thiruppavai"
+   ]
+  },
+  "672406065903760": {
+   "genre": "stories",
+   "type": "story",
+   "summary": "A child excitedly tries to get her grandmother to her school sports day, and Kothai teaches that admitting one has no merit of one's own is the first step of surrender.",
+   "concepts": [
+    "childhood",
+    "family",
+    "school",
+    "devotion",
+    "bhakti-literature"
+   ],
+   "people": [
+    "andal",
+    "krishna"
+   ],
+   "places": [
+    "srivilliputhur"
+   ],
+   "works": [
+    "thiruppavai"
+   ]
+  },
+  "674052145739152": {
+   "genre": "stories",
+   "type": "story",
+   "summary": "A girl is questioned about why a neighbour's little boy is crying over a broken tooth, and Kothai explains the Thiruppavai verse on serving Krishna through every birth.",
+   "concepts": [
+    "childhood",
+    "family",
+    "friendship",
+    "devotion",
+    "bhakti-literature",
+    "humour"
+   ],
+   "people": [
+    "andal"
+   ],
+   "places": [],
+   "works": [
+    "thiruppavai"
+   ]
+  },
+  "675129548964745": {
+   "genre": "stories",
+   "type": "story",
+   "summary": "A child lost at an exhibition insists it is her grandmother who has gone missing, and Kothai concludes the thirty verses of Thiruppavai with her friends.",
+   "concepts": [
+    "childhood",
+    "family",
+    "devotion",
+    "bhakti-literature",
+    "humour"
+   ],
+   "people": [
+    "andal"
+   ],
+   "places": [
+    "srivilliputhur"
+   ],
+   "works": [
+    "thiruppavai"
+   ]
+  },
+  "677557182055315": {
+   "genre": "stories",
+   "type": "story",
+   "summary": "A girl writes to her grandmother about life in a new city with an unfamiliar language, and Kothai tells King Vallabhadeva that meditation is one's own nature rather than an effort.",
+   "concepts": [
+    "childhood",
+    "family",
+    "language",
+    "school",
+    "devotion",
+    "bhakti-literature",
+    "self-reflection"
+   ],
+   "people": [
+    "andal",
+    "periyalvar",
+    "vallabhadeva"
+   ],
+   "places": [
+    "srivilliputhur"
+   ],
+   "works": [
+    "periyalvar-thirumozhi"
+   ]
+  },
+  "679318955212471": {
+   "genre": "stories",
+   "type": "story",
+   "summary": "A child confesses to racing her friends for bus fare to buy a comic book, and Periyalwar urges the weary Selva Nambi to call on God while he is still well.",
+   "concepts": [
+    "childhood",
+    "family",
+    "books",
+    "devotion",
+    "bhakti-literature",
+    "health"
+   ],
+   "people": [
+    "periyalvar",
+    "selvanambi",
+    "andal"
+   ],
+   "places": [
+    "srivilliputhur"
+   ],
+   "works": [
+    "periyalvar-thirumozhi"
+   ]
+  },
+  "681006771710356": {
+   "genre": "stories",
+   "type": "story",
+   "summary": "A child describes her mischievous plan to make neighbours befriend one another, and Kothai assures her mother that doing everyday work as an offering is devotion enough.",
+   "concepts": [
+    "childhood",
+    "family",
+    "friendship",
+    "mother",
+    "devotion",
+    "bhakti-literature",
+    "humour"
+   ],
+   "people": [
+    "andal",
+    "periyalvar"
+   ],
+   "places": [],
+   "works": [
+    "periyalvar-thirumozhi"
+   ]
+  },
+  "681968221614211": {
+   "genre": "stories",
+   "type": "story",
+   "summary": "A child tells her grandmother why she loves her Balvihar class but not her music class, and Periyalwar answers his son's worry about Kothai's deepening absorption in Krishna.",
+   "concepts": [
+    "childhood",
+    "family",
+    "education",
+    "music",
+    "devotion",
+    "father",
+    "bhakti-literature"
+   ],
+   "people": [
+    "periyalvar",
+    "andal"
+   ],
+   "places": [],
+   "works": [
+    "periyalvar-thirumozhi",
+    "bhagavata-purana"
+   ]
+  },
+  "683928458084854": {
+   "genre": "stories",
+   "type": "story",
+   "summary": "A tenth-standard girl describes attendance pranks in her crowded government school, and Kothai begins a new vow praying to Manmatha to unite her with the Lord of Venkatam.",
+   "concepts": [
+    "childhood",
+    "school",
+    "teachers",
+    "humour",
+    "devotion",
+    "bhakti-literature"
+   ],
+   "people": [
+    "andal",
+    "manmatha"
+   ],
+   "places": [
+    "srivilliputhur"
+   ],
+   "works": [
+    "nachiyar-tirumozhi"
+   ]
+  },
+  "686533224491044": {
+   "genre": "stories",
+   "type": "story",
+   "summary": "A girl explains the fashion for tuition classes to her grandmother, and Kothai interprets the verses asking Krishna not to destroy the girls' little sand houses.",
+   "concepts": [
+    "childhood",
+    "family",
+    "education",
+    "school",
+    "devotion",
+    "bhakti-literature"
+   ],
+   "people": [
+    "andal",
+    "krishna"
+   ],
+   "places": [],
+   "works": [
+    "nachiyar-tirumozhi"
+   ]
+  },
+  "688152387662461": {
+   "genre": "stories",
+   "type": "story",
+   "summary": "A girl insists on a particular bicycle and describes numbers as people, while Kothai explains Krishna's taking of the gopis' clothes as the removal of ego before surrender.",
+   "concepts": [
+    "childhood",
+    "family",
+    "school",
+    "devotion",
+    "bhakti-literature"
+   ],
+   "people": [
+    "andal",
+    "draupadi",
+    "krishna"
+   ],
+   "places": [],
+   "works": [
+    "nachiyar-tirumozhi"
+   ]
+  },
+  "689846277493072": {
+   "genre": "stories",
+   "type": "story",
+   "summary": "A girl tells of a tuition-centre dog that attends maths class, and Kothai draws omen circles in the sand while longing for the Lord of Thirumaliruncholai.",
+   "concepts": [
+    "childhood",
+    "family",
+    "education",
+    "animals",
+    "devotion",
+    "bhakti-literature",
+    "humour"
+   ],
+   "people": [
+    "andal"
+   ],
+   "places": [
+    "thirumaliruncholai",
+    "tirumala",
+    "tirukannapuram"
+   ],
+   "works": [
+    "nachiyar-tirumozhi"
+   ]
+  },
+  "691539707323729": {
+   "genre": "stories",
+   "type": "story",
+   "summary": "A child explains how she barters her Deepavali crackers, and Kothai asks a cuckoo to call the Lord of Venkatam, likening the bird to a spiritual teacher.",
+   "concepts": [
+    "childhood",
+    "family",
+    "festivals",
+    "devotion",
+    "bhakti-literature",
+    "nature",
+    "humour"
+   ],
+   "people": [
+    "andal"
+   ],
+   "places": [
+    "tirumala"
+   ],
+   "works": [
+    "nachiyar-tirumozhi"
+   ]
+  },
+  "693235267154173": {
+   "genre": "stories",
+   "type": "story",
+   "summary": "A girl defends a clever fib to her grandmother after her brother complains, and Andal begins telling her friends of her dream wedding with Krishna.",
+   "concepts": [
+    "childhood",
+    "family",
+    "school",
+    "humour",
+    "marriage",
+    "devotion"
+   ],
+   "people": [
+    "andal",
+    "krishna"
+   ],
+   "places": [
+    "srivilliputhur"
+   ],
+   "works": [
+    "nachiyar-tirumozhi"
+   ]
+  },
+  "694049363739430": {
+   "genre": "stories",
+   "type": "story",
+   "summary": "A girl explains how she was punished in computer class, and Andal unfolds more of her wedding dream and its spiritual meaning.",
+   "concepts": [
+    "childhood",
+    "school",
+    "family",
+    "humour",
+    "marriage",
+    "devotion"
+   ],
+   "people": [
+    "andal",
+    "krishna"
+   ],
+   "places": [],
+   "works": [
+    "nachiyar-tirumozhi"
+   ]
+  },
+  "697515723392794": {
+   "genre": "stories",
+   "type": "story",
+   "summary": "A girl reveals that she eats a share of her friends' lunches instead of carrying her own, and Andal describes Krishna taking her hand in her dream.",
+   "concepts": [
+    "childhood",
+    "school",
+    "food",
+    "friendship",
+    "marriage",
+    "devotion"
+   ],
+   "people": [
+    "andal",
+    "krishna",
+    "periyalvar"
+   ],
+   "places": [],
+   "works": [
+    "nachiyar-tirumozhi",
+    "mayabazaar"
+   ]
+  },
+  "699441876533512": {
+   "genre": "stories",
+   "type": "story",
+   "summary": "A schoolgirl's playful fortune-telling earns her a following, while Andal explains the rituals of her dream wedding as the soul's surrender to God.",
+   "concepts": [
+    "childhood",
+    "school",
+    "humour",
+    "friendship",
+    "marriage",
+    "devotion"
+   ],
+   "people": [
+    "andal",
+    "krishna",
+    "periyalvar"
+   ],
+   "places": [],
+   "works": [
+    "nachiyar-tirumozhi"
+   ]
+  },
+  "700442493100117": {
+   "genre": "books",
+   "type": "tribute",
+   "summary": "A tribute to the writer La. Sa. Ramamirtham, whose inward, musical prose the author credits as the seed of her own reading and writing.",
+   "concepts": [
+    "tamil-literature",
+    "writing",
+    "books",
+    "reading",
+    "language",
+    "storytelling",
+    "devi"
+   ],
+   "people": [
+    "la-sa-ramamirtham",
+    "saptharishi-la-sa-ra"
+   ],
+   "places": [],
+   "works": [
+    "putra",
+    "paarkadal",
+    "abitha",
+    "sindha-nadhi"
+   ]
+  },
+  "700744423069924": {
+   "genre": "stories",
+   "type": "story",
+   "summary": "A girl tells her grandmother that her bicycle knows all her secrets, and Periyalvar shares with his son his worry over Andal's consuming love for Krishna.",
+   "concepts": [
+    "childhood",
+    "family",
+    "humour",
+    "father",
+    "devotion",
+    "bhakti-literature"
+   ],
+   "people": [
+    "andal",
+    "periyalvar",
+    "raman-andals-brother",
+    "krishna"
+   ],
+   "places": [
+    "srivilliputhur"
+   ],
+   "works": [
+    "periyalvar-thirumozhi"
+   ]
+  },
+  "701430959667937": {
+   "genre": "books",
+   "type": "essay",
+   "summary": "An appreciation of the spirituality and poetic prose in La. Sa. Ramamirtham's stories, with a wish to see his spiritual stories collected in one volume.",
+   "concepts": [
+    "tamil-literature",
+    "books",
+    "writing",
+    "language",
+    "devotion",
+    "family",
+    "devi"
+   ],
+   "people": [
+    "la-sa-ramamirtham"
+   ],
+   "places": [],
+   "works": [
+    "paarkadal",
+    "janani",
+    "valappagam",
+    "devathaiyin-kanavan",
+    "kamali",
+    "vidai-pera-nil"
+   ]
+  },
+  "701894939621539": {
+   "genre": "other",
+   "type": "essay",
+   "summary": "A plain-language explainer on artificial intelligence and current technology trends, ending with a plea to use AI responsibly because of its energy cost.",
+   "concepts": [
+    "technology",
+    "science",
+    "society",
+    "nature"
+   ],
+   "people": [],
+   "places": [],
+   "works": []
+  },
+  "704185619392471": {
+   "genre": "stories",
+   "type": "story",
+   "summary": "A girl grieves over her lost childhood treasures, and Andal tells her mother what Krishna's white conch means to the soul.",
+   "concepts": [
+    "childhood",
+    "memory",
+    "family",
+    "mother",
+    "devotion",
+    "bhakti-literature"
+   ],
+   "people": [
+    "andal",
+    "krishna"
+   ],
+   "places": [],
+   "works": [
+    "nachiyar-tirumozhi"
+   ]
+  },
+  "706738165803883": {
+   "genre": "stories",
+   "type": "story",
+   "summary": "A girl describes her unusual, story-loving tuition teacher, and Andal explains to her mother why the conch in Krishna's hand is blessed.",
+   "concepts": [
+    "teachers",
+    "school",
+    "childhood",
+    "humour",
+    "devotion",
+    "bhakti-literature"
+   ],
+   "people": [
+    "andal",
+    "krishna"
+   ],
+   "places": [],
+   "works": [
+    "thiruppavai",
+    "nachiyar-tirumozhi"
+   ]
+  },
+  "707916755686024": {
+   "genre": "books",
+   "type": "essay",
+   "summary": "A storyteller traces Tamil literature from classical tradition to postmodernism and argues that today's stories should still carry humanity and hope.",
+   "concepts": [
+    "tamil-literature",
+    "language",
+    "writing",
+    "storytelling",
+    "poetry",
+    "history",
+    "society"
+   ],
+   "people": [
+    "bharathiyar",
+    "pudhumaipithan"
+   ],
+   "places": [],
+   "works": []
+  },
+  "711092008701832": {
+   "genre": "stories",
+   "type": "story",
+   "summary": "A girl receives a letter from friends in Sweden whom she met on a train, and Periyalvar tells Andal how Krishna rescued his teacher's son, leading her to Ranganatha of Srirangam.",
+   "concepts": [
+    "childhood",
+    "friendship",
+    "travel",
+    "father",
+    "devotion",
+    "temples"
+   ],
+   "people": [
+    "andal",
+    "periyalvar",
+    "krishna",
+    "balarama",
+    "sandipani",
+    "ranganatha"
+   ],
+   "places": [
+    "srirangam",
+    "sweden",
+    "delhi",
+    "taj-mahal"
+   ],
+   "works": [
+    "periyalvar-thirumozhi"
+   ]
+  },
+  "715078514969848": {
+   "genre": "stories",
+   "type": "story",
+   "summary": "A girl teaches her younger cousin a mischievous way to answer hurtful remarks, and Andal wears the temple garland and vows butter and sweet rice to the Lord of Azhagar Hills.",
+   "concepts": [
+    "childhood",
+    "humour",
+    "family",
+    "devotion",
+    "marriage",
+    "bhakti-literature"
+   ],
+   "people": [
+    "andal",
+    "periyalvar",
+    "krishna"
+   ],
+   "places": [
+    "thirumaliruncholai"
+   ],
+   "works": [
+    "nachiyar-tirumozhi"
+   ]
+  },
+  "715908444886855": {
+   "genre": "stories",
+   "type": "story",
+   "summary": "A girl writes about wanting to be a scientist, and Andal's brother is troubled to find her wearing the garland meant for the deity.",
+   "concepts": [
+    "childhood",
+    "school",
+    "science",
+    "work",
+    "devotion",
+    "bhakti-literature"
+   ],
+   "people": [
+    "andal",
+    "raman-andals-brother",
+    "krishna"
+   ],
+   "places": [],
+   "works": [
+    "nachiyar-tirumozhi"
+   ]
+  },
+  "719777004499999": {
+   "genre": "stories",
+   "type": "story",
+   "summary": "A girl daydreams about an easy and fun college life, while Andal's parents worry as her longing for Krishna deepens and Periyalvar finds a strand of hair in the garland.",
+   "concepts": [
+    "education",
+    "childhood",
+    "family",
+    "devotion",
+    "father",
+    "bhakti-literature"
+   ],
+   "people": [
+    "andal",
+    "periyalvar",
+    "krishna"
+   ],
+   "places": [],
+   "works": [
+    "nachiyar-tirumozhi"
+   ]
+  },
+  "721149641029402": {
+   "genre": "events",
+   "type": "announcement",
+   "summary": "An announcement that she will receive the Tamil Storyteller Award at the Paavai awards function in Namakkal on November 29, with an invitation to attend.",
+   "concepts": [
+    "awards",
+    "events",
+    "storytelling",
+    "gratitude"
+   ],
+   "people": [
+    "nv-natarajan",
+    "mangai-natarajan"
+   ],
+   "places": [
+    "namakkal"
+   ],
+   "works": []
+  },
+  "722893317521701": {
+   "genre": "stories",
+   "type": "story",
+   "summary": "A girl surprises her grandmother by tutoring a junior in physics, and Periyalvar comes to see that the garland worn by Andal is the one the Lord desires.",
+   "concepts": [
+    "childhood",
+    "teachers",
+    "education",
+    "devotion",
+    "temples",
+    "bhakti-literature"
+   ],
+   "people": [
+    "andal",
+    "periyalvar",
+    "krishna"
+   ],
+   "places": [
+    "srivilliputhur"
+   ],
+   "works": [
+    "periyalvar-thirumozhi"
+   ]
+  },
+  "724113410733025": {
+   "genre": "events",
+   "type": "note",
+   "summary": "A short report on a day spent with 350 students discussing how a Personal Learning Portfolio can showcase their skills.",
+   "concepts": [
+    "education",
+    "events",
+    "school"
+   ],
+   "people": [],
+   "places": [
+    "tiruchirappalli"
+   ],
+   "works": []
+  },
+  "725348813942818": {
+   "genre": "events",
+   "type": "note",
+   "summary": "An emotional note of thanks after receiving the Tamil Storyteller Award at the Paavai institutions' function, dedicated to her listeners, family and the Tamil language.",
+   "concepts": [
+    "awards",
+    "gratitude",
+    "storytelling",
+    "events",
+    "family"
+   ],
+   "people": [],
+   "places": [],
+   "works": []
+  },
+  "726837310460635": {
+   "genre": "culture",
+   "type": "memoir",
+   "summary": "She recounts how a boy handing her temple prasadam felt like Ranganatha's approval of her book Aranganodu Pozhudhugal.",
+   "concepts": [
+    "devotion",
+    "temples",
+    "writing",
+    "books"
+   ],
+   "people": [
+    "ranganatha"
+   ],
+   "places": [],
+   "works": [
+    "aranganodu-pozhuthugal"
+   ]
+  },
+  "727281297082903": {
+   "genre": "stories",
+   "type": "story",
+   "summary": "A girl explains how hard her father's job transfers make changing schools, and Andal grows impatient to reach Krishna as Periyalvar speaks of the Lord's avatars.",
+   "concepts": [
+    "childhood",
+    "school",
+    "friendship",
+    "work",
+    "devotion",
+    "bhakti-literature"
+   ],
+   "people": [
+    "andal",
+    "periyalvar",
+    "krishna"
+   ],
+   "places": [
+    "srivilliputhur"
+   ],
+   "works": [
+    "periyalvar-thirumozhi",
+    "nachiyar-tirumozhi"
+   ]
+  },
+  "727974443680255": {
+   "genre": "stories",
+   "type": "story",
+   "summary": "A girl secretly applies to study physics instead of her father's choice, and Andal searches longingly for Krishna while her father explains her state to her brother.",
+   "concepts": [
+    "education",
+    "family",
+    "humour",
+    "devotion",
+    "bhakti-literature"
+   ],
+   "people": [
+    "andal",
+    "periyalvar",
+    "raman-andals-brother",
+    "krishna"
+   ],
+   "places": [
+    "tiruchirappalli"
+   ],
+   "works": [
+    "nachiyar-tirumozhi"
+   ]
+  },
+  "729409056870127": {
+   "genre": "stories",
+   "type": "story",
+   "summary": "A girl about to start college talks with her grandmother about friends and new clothes, and a king's dream sets Andal's family preparing to go to Srirangam.",
+   "concepts": [
+    "friendship",
+    "family",
+    "childhood",
+    "devotion",
+    "marriage",
+    "mother",
+    "temples"
+   ],
+   "people": [
+    "andal",
+    "periyalvar",
+    "vallabhadeva",
+    "raman-andals-brother",
+    "ranganatha"
+   ],
+   "places": [
+    "srivilliputhur",
+    "srirangam"
+   ],
+   "works": []
+  },
+  "730822900062076": {
+   "genre": "stories",
+   "type": "story",
+   "summary": "A girl's temple visit to Srirangam with her grandmother leads into a retelling of Andal's journey there to unite with Ranganatha.",
+   "concepts": [
+    "family",
+    "childhood",
+    "devotion",
+    "temples",
+    "bhakti-literature"
+   ],
+   "people": [
+    "andal",
+    "periyalvar",
+    "ramandar",
+    "vallabhadeva",
+    "ranganatha"
+   ],
+   "places": [
+    "srirangam",
+    "srivilliputhur"
+   ],
+   "works": [
+    "thiruppavai",
+    "nachiyar-tirumozhi",
+    "avalum-naanum"
+   ]
+  },
+  "731428076668225": {
+   "genre": "events",
+   "type": "review",
+   "summary": "An appreciation of the Isai Nayaki event and Advocate Sumathi's talk on forgotten women musicians such as Ponnuthai and Veena Dhanammal.",
+   "concepts": [
+    "music",
+    "women",
+    "history",
+    "events",
+    "art"
+   ],
+   "people": [
+    "k-sumathi",
+    "veena-dhanammal",
+    "madurai-ponnuthai",
+    "tn-rajarathinam-pillai"
+   ],
+   "places": [],
+   "works": []
+  },
+  "731801309964235": {
+   "genre": "events",
+   "type": "note",
+   "summary": "Thanks to Girija Raghavan for a Ladies Special magazine feature on the author's storytelling journey.",
+   "concepts": [
+    "storytelling",
+    "gratitude",
+    "awards"
+   ],
+   "people": [
+    "girija-raghavan"
+   ],
+   "places": [],
+   "works": [
+    "ladies-special"
+   ]
+  },
+  "732277123249987": {
+   "genre": "books",
+   "type": "announcement",
+   "summary": "Introduces her book Aranganodu Pozhuthugal, with Narendra Babu's folk-art illustrations, and announces its launch in Chennai.",
+   "concepts": [
+    "books",
+    "writing",
+    "childhood",
+    "memory",
+    "devotion",
+    "art"
+   ],
+   "people": [
+    "narendra-babu",
+    "ranganatha"
+   ],
+   "places": [
+    "srirangam",
+    "chennai"
+   ],
+   "works": [
+    "aranganodu-pozhuthugal"
+   ]
+  },
+  "732636763214023": {
+   "genre": "events",
+   "type": "review",
+   "summary": "A review of Meeran Mydeen's talk on women in the Sufi music tradition, compared with the bridal devotion of Andal.",
+   "concepts": [
+    "music",
+    "women",
+    "devotion",
+    "poetry",
+    "bhakti-literature",
+    "history"
+   ],
+   "people": [
+    "meeran-mydeen",
+    "andal",
+    "rabia-basri",
+    "syed-asiya-ummal",
+    "kachchi-pillai-ammal",
+    "rasool-beevi"
+   ],
+   "places": [],
+   "works": []
+  },
+  "733063246504708": {
+   "genre": "events",
+   "type": "announcement",
+   "summary": "An invitation to the launch of Aranganodu Pozhuthugal at Kaviko Mandram, Mylapore, on 21 December.",
+   "concepts": [
+    "events",
+    "books",
+    "writing",
+    "music"
+   ],
+   "people": [
+    "gayathri-girish"
+   ],
+   "places": [
+    "chennai",
+    "mylapore",
+    "srirangam"
+   ],
+   "works": [
+    "aranganodu-pozhuthugal"
+   ]
+  },
+  "740657742411925": {
+   "genre": "events",
+   "type": "announcement",
+   "summary": "A launch-day invitation describing how her love for Srirangam gave rise to the book Aranganodu Pozhuthugal.",
+   "concepts": [
+    "events",
+    "books",
+    "devotion",
+    "temples",
+    "bhakti-literature"
+   ],
+   "people": [
+    "ranganatha"
+   ],
+   "places": [
+    "srirangam",
+    "chennai"
+   ],
+   "works": [
+    "aranganodu-pozhuthugal"
+   ]
+  },
+  "741599672317732": {
+   "genre": "events",
+   "type": "note",
+   "summary": "Thanks Raviprakash for his detailed write-up of the book launch.",
+   "concepts": [
+    "gratitude",
+    "books",
+    "events"
+   ],
+   "people": [
+    "raviprakash"
+   ],
+   "places": [],
+   "works": [
+    "aranganodu-pozhuthugal"
+   ]
+  },
+  "749021438242222": {
+   "genre": "stories",
+   "type": "story",
+   "summary": "Part 1 of a serial: during a festival visit to Srirangam the narrator imagines Ramanuja securing liberation for Sottai Nambi from Ranganatha.",
+   "concepts": [
+    "devotion",
+    "temples",
+    "festivals",
+    "teachers",
+    "bhakti-literature"
+   ],
+   "people": [
+    "ramanuja",
+    "sottai-nambi",
+    "alavandar",
+    "ranganatha"
+   ],
+   "places": [
+    "srirangam"
+   ],
+   "works": []
+  },
+  "749663154844717": {
+   "genre": "events",
+   "type": "announcement",
+   "summary": "Announces that she will be honoured with an award at a Vaishnava conference held for the Thirunangur Garuda Sevai festival.",
+   "concepts": [
+    "awards",
+    "events",
+    "devotion",
+    "festivals",
+    "temples"
+   ],
+   "people": [
+    "sendalangara-jeeyar"
+   ],
+   "places": [
+    "thirunangur",
+    "sirkazhi"
+   ],
+   "works": []
+  },
+  "749775571500142": {
+   "genre": "stories",
+   "type": "story",
+   "summary": "Part 2: the wealthy Koorathazhwan gives up everything, even a golden bowl, and leaves Kooram for Srirangam with his wife.",
+   "concepts": [
+    "devotion",
+    "teachers",
+    "marriage",
+    "bhakti-literature",
+    "history"
+   ],
+   "people": [
+    "koorathazhwan",
+    "koorathandal",
+    "tirukkachi-nambi",
+    "ramanuja",
+    "varadaraja-perumal",
+    "j-krishnamurti"
+   ],
+   "places": [
+    "kooram",
+    "kanchipuram",
+    "srirangam"
+   ],
+   "works": []
+  },
+  "750443091433390": {
+   "genre": "stories",
+   "type": "story",
+   "summary": "Part 3: Koorathazhwan joins Ramanuja and wins over the temple keeper Koil Nambi, opening the way to reform Srirangam temple's administration.",
+   "concepts": [
+    "devotion",
+    "teachers",
+    "temples",
+    "history",
+    "kindness"
+   ],
+   "people": [
+    "ramanuja",
+    "koorathazhwan",
+    "koorathandal",
+    "koil-nambi",
+    "ranganatha",
+    "j-krishnamurti"
+   ],
+   "places": [
+    "srirangam"
+   ],
+   "works": []
+  },
+  "751164484694584": {
+   "genre": "stories",
+   "type": "story",
+   "summary": "Part 4: Koorathazhwan fasts for a month to become worthy of receiving a sacred teaching from Ramanuja.",
+   "concepts": [
+    "devotion",
+    "teachers",
+    "bhakti-literature",
+    "marriage"
+   ],
+   "people": [
+    "ramanuja",
+    "koorathazhwan",
+    "koorathandal",
+    "thirukkoshtiyur-nambi",
+    "j-krishnamurti"
+   ],
+   "places": [
+    "srirangam"
+   ],
+   "works": []
+  },
+  "751178171359882": {
+   "genre": "books",
+   "type": "note",
+   "summary": "Thanks writer Era Murukan for his high praise of Aranganodu Pozhuthugal.",
+   "concepts": [
+    "books",
+    "gratitude",
+    "writing"
+   ],
+   "people": [
+    "era-murugan"
+   ],
+   "places": [],
+   "works": [
+    "aranganodu-pozhuthugal"
+   ]
+  },
+  "751901264620906": {
+   "genre": "stories",
+   "type": "story",
+   "summary": "Part 5: Ramanuja travels to Kashmir with Koorathazhwan and composes the Sri Bhashya commentary.",
+   "concepts": [
+    "devotion",
+    "teachers",
+    "history",
+    "travel",
+    "bhakti-literature"
+   ],
+   "people": [
+    "ramanuja",
+    "koorathazhwan",
+    "alavandar",
+    "bodhayana",
+    "saraswathi",
+    "j-krishnamurti"
+   ],
+   "places": [
+    "srirangam",
+    "kashmir"
+   ],
+   "works": [
+    "sri-bhashyam",
+    "brahma-sutra",
+    "bodhayana-vritti",
+    "thiruvaimozhi"
+   ]
+  },
+  "752664431211256": {
+   "genre": "culture",
+   "type": "memoir",
+   "summary": "A narrator recalls weeping at the Srirangam festival that enacts Nammazhwar reaching the Lord's feet, woven with Madhurakavi's parting from him.",
+   "concepts": [
+    "devotion",
+    "festivals",
+    "temples",
+    "bhakti-literature",
+    "memory"
+   ],
+   "people": [
+    "nammalvar",
+    "madhurakavi-azhwar",
+    "ranganatha"
+   ],
+   "places": [
+    "srirangam"
+   ],
+   "works": []
+  },
+  "752830547861311": {
+   "genre": "books",
+   "type": "note",
+   "summary": "Thanks M. Pe. Srinivasan for reading and praising her book.",
+   "concepts": [
+    "books",
+    "gratitude",
+    "storytelling"
+   ],
+   "people": [
+    "ma-pe-srinivasan"
+   ],
+   "places": [],
+   "works": [
+    "aranganodu-pozhuthugal"
+   ]
+  },
+  "753458654465167": {
+   "genre": "stories",
+   "type": "story",
+   "summary": "Part 6: Ranganatha sends food to a hungry Koorathazhwan, his sons are born, and he composes a hymn on Krishna's superhuman deeds.",
+   "concepts": [
+    "devotion",
+    "teachers",
+    "bhakti-literature",
+    "marriage"
+   ],
+   "people": [
+    "koorathazhwan",
+    "koorathandal",
+    "ramanuja",
+    "ranganatha",
+    "parasara-bhattar",
+    "krishna",
+    "j-krishnamurti"
+   ],
+   "places": [
+    "srirangam"
+   ],
+   "works": [
+    "athimanusha-stavam"
+   ]
+  },
+  "754280947716271": {
+   "genre": "stories",
+   "type": "story",
+   "summary": "Part 7: Koorathazhwan goes to the Chola court disguised as Ramanuja and blinds himself rather than give up his faith.",
+   "concepts": [
+    "devotion",
+    "teachers",
+    "history"
+   ],
+   "people": [
+    "koorathazhwan",
+    "ramanuja",
+    "periya-nambi",
+    "krimikanta-chola",
+    "j-krishnamurti"
+   ],
+   "places": [
+    "srirangam"
+   ],
+   "works": []
+  },
+  "755000534310979": {
+   "genre": "stories",
+   "type": "story",
+   "summary": "Part 8: the blinded Koorathazhwan, led by his wife, composes hymns at Azhagar Koyil and Kanchipuram and is granted sight.",
+   "concepts": [
+    "devotion",
+    "teachers",
+    "marriage",
+    "temples",
+    "bhakti-literature"
+   ],
+   "people": [
+    "koorathazhwan",
+    "koorathandal",
+    "ramanuja",
+    "periya-nambi",
+    "varadaraja-perumal",
+    "azhagar",
+    "j-krishnamurti"
+   ],
+   "places": [
+    "thirumaliruncholai",
+    "srirangam",
+    "kanchipuram"
+   ],
+   "works": [
+    "sundarabahu-stavam",
+    "varadaraja-stavam"
+   ]
+  },
+  "755864370891262": {
+   "genre": "books",
+   "type": "announcement",
+   "summary": "Lists her books on sale at the Virutcham stall of the book fair and mentions that Avalum Naanum is coming soon.",
+   "concepts": [
+    "books",
+    "writing",
+    "events"
+   ],
+   "people": [
+    "yogi-ramsuratkumar"
+   ],
+   "places": [
+    "chennai"
+   ],
+   "works": [
+    "aranganodu-pozhuthugal",
+    "ctrl-alt-create",
+    "adhi-sakthikku-aayiram-namangal",
+    "yogi-ramsuratkumar-saritham",
+    "avalum-naanum"
+   ]
+  },
+  "756521977492168": {
+   "genre": "stories",
+   "type": "story",
+   "summary": "Part 9: Koorathazhwan asks to reach the Lord's abode before his teacher and departs with Ramanuja at his side.",
+   "concepts": [
+    "devotion",
+    "teachers",
+    "temples",
+    "bhakti-literature"
+   ],
+   "people": [
+    "koorathazhwan",
+    "ramanuja",
+    "periya-nambi",
+    "thirukkoshtiyur-nambi",
+    "mudaliyandan",
+    "ranganatha",
+    "j-krishnamurti"
+   ],
+   "places": [
+    "srirangam",
+    "thirukkoshtiyur"
+   ],
+   "works": [
+    "vaikunta-stavam"
+   ]
+  },
+  "757234734087559": {
+   "genre": "stories",
+   "type": "story",
+   "summary": "Part 1 of a children's serial: a UKG girl waits after school for a ride home and chats with the watchman.",
+   "concepts": [
+    "children",
+    "childhood",
+    "school",
+    "family"
+   ],
+   "people": [],
+   "places": [
+    "madurai"
+   ],
+   "works": []
+  },
+  "758035087340857": {
+   "genre": "stories",
+   "type": "story",
+   "summary": "Part 2 of the children's serial: the girl gets a toy dog that begins talking to her at night and becomes her friend.",
+   "concepts": [
+    "children",
+    "childhood",
+    "family",
+    "friendship",
+    "storytelling"
+   ],
+   "people": [],
+   "places": [],
+   "works": []
+  },
+  "758711187273247": {
+   "genre": "stories",
+   "type": "story",
+   "summary": "Part 10: Mudaliyandan humbly serves as a household helper at his teacher's bidding and later runs the Srirangam temple as an act of service.",
+   "concepts": [
+    "devotion",
+    "teachers",
+    "temples",
+    "history",
+    "art"
+   ],
+   "people": [
+    "mudaliyandan",
+    "ramanuja",
+    "athuzhai",
+    "j-krishnamurti"
+   ],
+   "places": [
+    "srirangam"
+   ],
+   "works": []
+  },
+  "759369870540712": {
+   "genre": "stories",
+   "type": "story",
+   "summary": "Part 3 of the children's serial: the girl and her talking toy dog question colouring inside the lines and dodge homework.",
+   "concepts": [
+    "children",
+    "school",
+    "education",
+    "friendship",
+    "humour"
+   ],
+   "people": [],
+   "places": [],
+   "works": []
+  },
+  "760302443780788": {
+   "genre": "stories",
+   "type": "story",
+   "summary": "Part 4 of the Suki story, in which a little girl washes her toys, shares milk with her talking toy dog and draws a flying house at school.",
+   "concepts": [
+    "childhood",
+    "games",
+    "imagination",
+    "school",
+    "humour"
+   ],
+   "people": [
+    "tabby"
+   ],
+   "places": [],
+   "works": []
+  },
+  "761013677042998": {
+   "genre": "events",
+   "type": "announcement",
+   "summary": "An announcement that her book Avalum Naanum, inspired by Andal, is ready for readers, with thanks to those who helped make it.",
+   "concepts": [
+    "books",
+    "writing",
+    "devotion",
+    "bhakti-literature",
+    "gratitude"
+   ],
+   "people": [
+    "andal",
+    "periyalvar",
+    "ranganatha",
+    "the-gnanasundaram",
+    "jeeva-karikalan",
+    "narendra-babu"
+   ],
+   "places": [],
+   "works": [
+    "avalum-naanum",
+    "aranganodu-pozhuthugal"
+   ]
+  },
+  "762291766915189": {
+   "genre": "stories",
+   "type": "story",
+   "summary": "Part 11 of the Ramanuja serial, in which water touched by his disciple Mudaliyandan's feet humbles a village that had argued against surrender.",
+   "concepts": [
+    "devotion",
+    "teachers",
+    "surrender",
+    "humility",
+    "vaishnavism"
+   ],
+   "people": [
+    "ramanuja",
+    "mudaliyandan",
+    "j-krishnamurti"
+   ],
+   "places": [
+    "melkote",
+    "srirangam",
+    "chola-nadu"
+   ],
+   "works": [
+    "annaiyaai-aththanaai"
+   ]
+  },
+  "765556163255416": {
+   "genre": "stories",
+   "type": "story",
+   "summary": "Part 5 of the Suki story, about a day of classroom escapes, a quarrel over sweets and a counting song in maths class.",
+   "concepts": [
+    "childhood",
+    "school",
+    "teachers",
+    "friendship",
+    "humour"
+   ],
+   "people": [
+    "tabby"
+   ],
+   "places": [],
+   "works": []
+  },
+  "767397589737940": {
+   "genre": "reflections",
+   "type": "tribute",
+   "summary": "A tribute mourning the Tamil and Vaishnava scholar The. Gnanasundaram, who encouraged her writing and wrote a foreword for her book.",
+   "concepts": [
+    "grief",
+    "gratitude",
+    "tamil-literature",
+    "teachers",
+    "vaishnavism"
+   ],
+   "people": [
+    "the-gnanasundaram",
+    "k-sumathi"
+   ],
+   "places": [],
+   "works": [
+    "aranganodu-pozhuthugal",
+    "avalum-naanum",
+    "kambaramayanam",
+    "nalayira-divya-prabandham"
+   ]
+  },
+  "769970059480693": {
+   "genre": "stories",
+   "type": "story",
+   "summary": "Part 12 of the Ramanuja serial, in which his disciples praise the teacher and Mudaliyandan's devotion before the villagers as the journey west continues.",
+   "concepts": [
+    "devotion",
+    "teachers",
+    "surrender",
+    "vaishnavism",
+    "history"
+   ],
+   "people": [
+    "ramanuja",
+    "mudaliyandan"
+   ],
+   "places": [
+    "srirangam",
+    "melkote"
+   ],
+   "works": [
+    "annaiyaai-aththanaai"
+   ]
+  },
+  "770605842750448": {
+   "genre": "stories",
+   "type": "story",
+   "summary": "Part 6 of the Suki story, in which the girl dodges her milk and tries to turn her tongue red with henna leaves.",
+   "concepts": [
+    "childhood",
+    "humour",
+    "food",
+    "mother",
+    "imagination"
+   ],
+   "people": [
+    "tabby"
+   ],
+   "places": [],
+   "works": []
+  },
+  "771510879326611": {
+   "genre": "stories",
+   "type": "story",
+   "summary": "Part 13 of the Ramanuja serial, telling how the devotee Kongu Piratti recognised her disguised teacher by his feet and brought her husband to him.",
+   "concepts": [
+    "devotion",
+    "teachers",
+    "women",
+    "surrender",
+    "vaishnavism"
+   ],
+   "people": [
+    "ramanuja",
+    "kongu-piratti",
+    "kongil-achan",
+    "mudaliyandan"
+   ],
+   "places": [
+    "srirangam"
+   ],
+   "works": [
+    "annaiyaai-aththanaai"
+   ]
+  },
+  "772580449219654": {
+   "genre": "stories",
+   "type": "story",
+   "summary": "Part 7 of the Suki story, in which a reluctant schoolgirl grows excited on learning that the flag will be hoisted and sweets handed out.",
+   "concepts": [
+    "childhood",
+    "school",
+    "mother",
+    "festivals",
+    "humour"
+   ],
+   "people": [
+    "tabby"
+   ],
+   "places": [],
+   "works": []
+  },
+  "774819222329110": {
+   "genre": "stories",
+   "type": "story",
+   "summary": "Part 8 of the Suki story, about her first Independence Day flag hoisting and the four sweets she collects to share.",
+   "concepts": [
+    "childhood",
+    "school",
+    "festivals",
+    "friendship",
+    "humour"
+   ],
+   "people": [
+    "tabby"
+   ],
+   "places": [],
+   "works": [
+    "jana-gana-mana"
+   ]
+  },
+  "775458332265199": {
+   "genre": "events",
+   "type": "announcement",
+   "summary": "An invitation to the Coimbatore function releasing Avalum Naanum and introducing Aranganodu Pozhuthugal.",
+   "concepts": [
+    "events",
+    "books",
+    "writing",
+    "gratitude"
+   ],
+   "people": [
+    "the-gnanasundaram",
+    "sri-krishna-sweets-krishnan",
+    "k-sumathi",
+    "ma-pe-srinivasan",
+    "nanjil-nadan",
+    "marabin-maindan-muthiah"
+   ],
+   "places": [
+    "coimbatore"
+   ],
+   "works": [
+    "avalum-naanum",
+    "aranganodu-pozhuthugal"
+   ]
+  },
+  "776531375491228": {
+   "genre": "stories",
+   "type": "story",
+   "summary": "Part 14 of the Ramanuja serial, in which Govinda warns him of his jealous teacher's plot to kill him and he escapes into the forest.",
+   "concepts": [
+    "devotion",
+    "teachers",
+    "history",
+    "vaishnavism",
+    "family"
+   ],
+   "people": [
+    "ramanuja",
+    "yadava-prakasa",
+    "embar"
+   ],
+   "places": [
+    "vindhya-mountains",
+    "kanchipuram",
+    "kashi"
+   ],
+   "works": [
+    "annaiyaai-aththanaai",
+    "chandogya-upanishad"
+   ]
+  },
+  "780974965046869": {
+   "genre": "stories",
+   "type": "story",
+   "summary": "Part 9 of the Suki story, in which the girl holds her own flag hoisting at home with a handkerchief, sweet wrappers and her toy dog as chief guest.",
+   "concepts": [
+    "childhood",
+    "imagination",
+    "festivals",
+    "games",
+    "humour"
+   ],
+   "people": [
+    "tabby"
+   ],
+   "places": [],
+   "works": [
+    "jana-gana-mana"
+   ]
+  },
+  "782508641560168": {
+   "genre": "stories",
+   "type": "story",
+   "summary": "Part 15 of the Ramanuja serial, in which Govinda finds a lingam in the Ganga, turns to Shiva worship at Kalahasti and Ramanuja sends for him.",
+   "concepts": [
+    "devotion",
+    "temples",
+    "family",
+    "vaishnavism"
+   ],
+   "people": [
+    "embar",
+    "yadava-prakasa",
+    "ramanuja",
+    "periya-thirumalai-nambi",
+    "j-krishnamurti",
+    "shiva"
+   ],
+   "places": [
+    "kashi",
+    "srikalahasti",
+    "kanchipuram"
+   ],
+   "works": [
+    "annaiyaai-aththanaai"
+   ]
+  },
+  "783536204790745": {
+   "genre": "stories",
+   "type": "story",
+   "summary": "Part 10 of the Suki story, in which her wish to sing on the radio leaves her father's audio cassette unspooled.",
+   "concepts": [
+    "childhood",
+    "music",
+    "technology",
+    "games",
+    "mother",
+    "humour"
+   ],
+   "people": [
+    "tabby",
+    "ilaiyaraaja",
+    "s-p-balasubrahmanyam",
+    "s-janaki"
+   ],
+   "places": [],
+   "works": []
+  },
+  "784901787987520": {
+   "genre": "events",
+   "type": "announcement",
+   "summary": "News of an annual Kambaramayanam essay competition announced by advocate Sumathi in memory of her teacher The. Gnanasundaram.",
+   "concepts": [
+    "awards",
+    "tamil-literature",
+    "teachers",
+    "events"
+   ],
+   "people": [
+    "k-sumathi",
+    "the-gnanasundaram"
+   ],
+   "places": [
+    "chennai"
+   ],
+   "works": [
+    "kambaramayanam",
+    "ramayana"
+   ]
+  },
+  "784989041312128": {
+   "genre": "books",
+   "type": "note",
+   "summary": "An account of her visit to the senior writer Era. Murugan, who praised her work and agreed to write a foreword for her next book.",
+   "concepts": [
+    "books",
+    "writing",
+    "gratitude",
+    "tamil-literature"
+   ],
+   "people": [
+    "era-murugan",
+    "nampillai"
+   ],
+   "places": [
+    "chennai"
+   ],
+   "works": [
+    "aranganodu-pozhuthugal",
+    "avalum-naanum",
+    "under-the-tree",
+    "achutham-kesavam"
+   ]
+  },
+  "785949557882743": {
+   "genre": "stories",
+   "type": "story",
+   "summary": "Part 16 of the Ramanuja serial, in which Thirumalai Nambi wins Govinda back from Shiva worship and he is reunited with Ramanuja as Embar.",
+   "concepts": [
+    "devotion",
+    "teachers",
+    "surrender",
+    "vaishnavism",
+    "bhakti-literature"
+   ],
+   "people": [
+    "embar",
+    "periya-thirumalai-nambi",
+    "ramanuja",
+    "shiva"
+   ],
+   "places": [
+    "srikalahasti",
+    "srirangam"
+   ],
+   "works": [
+    "annaiyaai-aththanaai",
+    "nalayira-divya-prabandham"
+   ]
+  },
+  "789146627563036": {
+   "genre": "events",
+   "type": "announcement",
+   "summary": "A shared invitation to an online Virutcham meeting where speakers discuss her book Aranganodu Pozhuthugal.",
+   "concepts": [
+    "events",
+    "books",
+    "storytelling"
+   ],
+   "people": [
+    "saptharishi-la-sa-ra",
+    "krishna-writer",
+    "azhagiyasingar"
+   ],
+   "places": [],
+   "works": [
+    "aranganodu-pozhuthugal"
+   ]
+  },
+  "789880484156317": {
+   "genre": "events",
+   "type": "note",
+   "summary": "A thank-you note describing Saptharishi's appreciative talk on Aranganodu Pozhuthugal at the Navina Virutcham book discussion.",
+   "concepts": [
+    "books",
+    "writing",
+    "temples",
+    "gratitude",
+    "events"
+   ],
+   "people": [
+    "saptharishi-la-sa-ra",
+    "la-sa-ramamirtham",
+    "ranganatha"
+   ],
+   "places": [
+    "srirangam"
+   ],
+   "works": [
+    "aranganodu-pozhuthugal"
+   ]
+  },
+  "790254877452211": {
+   "genre": "stories",
+   "type": "story",
+   "summary": "Part 11 of the Suki story, in which her toys are put out of reach and her toy dog tells her how they feel about her rough play.",
+   "concepts": [
+    "childhood",
+    "games",
+    "parenting",
+    "imagination",
+    "humour"
+   ],
+   "people": [
+    "tabby"
+   ],
+   "places": [],
+   "works": []
+  },
+  "791296567348042": {
+   "genre": "events",
+   "type": "note",
+   "summary": "Her thanks to her friend Krishna for his talk on Aranganodu Pozhuthugal at an online Navina Virutcham meeting.",
+   "concepts": [
+    "books",
+    "writing",
+    "friendship",
+    "gratitude",
+    "devotion"
+   ],
+   "people": [
+    "krishna-writer",
+    "vedanta-desikan",
+    "hanuman",
+    "vibhishana",
+    "ranganatha"
+   ],
+   "places": [
+    "srirangam"
+   ],
+   "works": [
+    "aranganodu-pozhuthugal",
+    "abhiti-stavam"
+   ]
+  },
+  "791845650626467": {
+   "genre": "stories",
+   "type": "story",
+   "summary": "Part 17 of the Ramanuja serial, recounting Embar's extraordinary devotion to his teachers and how he came to take up monastic life.",
+   "concepts": [
+    "devotion",
+    "teachers",
+    "marriage",
+    "humility",
+    "vaishnavism"
+   ],
+   "people": [
+    "embar",
+    "ramanuja",
+    "periya-thirumalai-nambi"
+   ],
+   "places": [
+    "srirangam",
+    "tirumala",
+    "kanchipuram"
+   ],
+   "works": [
+    "annaiyaai-aththanaai"
+   ]
+  },
+  "792367847240914": {
+   "genre": "other",
+   "type": "note",
+   "summary": "A birthday wish praising a keen reader's patience and forgiveness and hoping the year ahead takes her far.",
+   "concepts": [
+    "reading",
+    "books",
+    "kindness"
+   ],
+   "people": [],
+   "places": [],
+   "works": []
+  },
+  "793408370470195": {
+   "genre": "stories",
+   "type": "story",
+   "summary": "Part 12 of the Suki story, in which she insists on joining the older boys' street cricket and makes her own rules.",
+   "concepts": [
+    "childhood",
+    "games",
+    "friendship",
+    "humour"
+   ],
+   "people": [
+    "tabby"
+   ],
+   "places": [],
+   "works": [
+    "hum-log"
+   ]
+  },
+  "795275356950163": {
+   "genre": "stories",
+   "type": "memoir",
+   "summary": "A college-day memory of walking to the Srirangam temple for the Panguni Uthiram Serthi festival, imagining Ramanuja there and getting the writer Sujatha's autograph.",
+   "concepts": [
+    "temples",
+    "festivals",
+    "devotion",
+    "memory"
+   ],
+   "people": [
+    "sujatha",
+    "ramanuja",
+    "ranganatha",
+    "lakshmi"
+   ],
+   "places": [
+    "srirangam",
+    "kanchipuram"
+   ],
+   "works": []
+  },
+  "798596036618095": {
+   "genre": "stories",
+   "type": "story",
+   "summary": "In part 13 of the Suki series, a little girl worries that a grey dove outside her classroom has not bathed, until her maths teacher explains its natural colour.",
+   "concepts": [
+    "children",
+    "childhood",
+    "school",
+    "animals",
+    "nature",
+    "teachers",
+    "humour"
+   ],
+   "people": [],
+   "places": [],
+   "works": []
+  },
+  "799390473205318": {
+   "genre": "stories",
+   "type": "story",
+   "summary": "Part 18 of the devotional serial tells how Embar gives the sacred Dvayam mantra to Koorathazhwan's newborn sons and later teaches Parasara Bhattar the marks of a Sri Vaishnava.",
+   "concepts": [
+    "devotion",
+    "guru",
+    "children",
+    "bhakti-literature"
+   ],
+   "people": [
+    "ramanuja",
+    "embar",
+    "koorathazhwan",
+    "parasara-bhattar",
+    "ranganatha"
+   ],
+   "places": [
+    "srirangam"
+   ],
+   "works": []
+  },
+  "800162553128110": {
+   "genre": "stories",
+   "type": "story",
+   "summary": "Part 19 tells how the boy Parasara Bhattar humbles a proud scholar with a handful of sand and amazes his father with his grasp of a lesson.",
+   "concepts": [
+    "devotion",
+    "education",
+    "childhood",
+    "guru"
+   ],
+   "people": [
+    "parasara-bhattar",
+    "sarvajna-bhattar",
+    "koorathazhwan",
+    "ramanuja",
+    "ranganatha"
+   ],
+   "places": [
+    "srirangam"
+   ],
+   "works": []
+  },
+  "801024676375231": {
+   "genre": "stories",
+   "type": "story",
+   "summary": "Part 20 shows young Bhattar questioning a Thiruvaimozhi verse as his father teaches him, and then running into the sanctum to see the divine couple as his parents.",
+   "concepts": [
+    "devotion",
+    "bhakti-literature",
+    "education",
+    "father",
+    "temples"
+   ],
+   "people": [
+    "parasara-bhattar",
+    "koorathazhwan",
+    "nammalvar",
+    "ranganatha",
+    "lakshmi"
+   ],
+   "places": [
+    "srirangam"
+   ],
+   "works": [
+    "thiruvaimozhi"
+   ]
+  },
+  "803892352755130": {
+   "genre": "stories",
+   "type": "story",
+   "summary": "Part 21 narrates how Parasara Bhattar's marriage to Pundarikakshar's two daughters is arranged and blessed by Ranganatha.",
+   "concepts": [
+    "marriage",
+    "devotion",
+    "family",
+    "guru"
+   ],
+   "people": [
+    "ramanuja",
+    "koorathazhwan",
+    "parasara-bhattar",
+    "pundarikakshar",
+    "ranganatha"
+   ],
+   "places": [
+    "srirangam",
+    "thiruvellarai"
+   ],
+   "works": []
+  },
+  "807742452370120": {
+   "genre": "stories",
+   "type": "story",
+   "summary": "Part 22 has Bhattar explaining why love can matter more than ritual rules in worship, and why Nammalvar grieved even while seeing the Lord before him.",
+   "concepts": [
+    "devotion",
+    "bhakti-literature",
+    "guru",
+    "food"
+   ],
+   "people": [
+    "parasara-bhattar",
+    "somasiyandan",
+    "vedavyasa-bhattar",
+    "nammalvar",
+    "ranganatha"
+   ],
+   "places": [
+    "srirangam",
+    "thirumaliruncholai"
+   ],
+   "works": [
+    "thiruvaimozhi"
+   ]
+  },
+  "809362728874759": {
+   "genre": "stories",
+   "type": "story",
+   "summary": "Part 23 tells how Bhattar's mother guides him to seek purification from a humble devotee of any caste, and how she later honours her own son as a teacher.",
+   "concepts": [
+    "devotion",
+    "mother",
+    "guru",
+    "temples"
+   ],
+   "people": [
+    "parasara-bhattar",
+    "koorathandal",
+    "ranganatha",
+    "nammalvar"
+   ],
+   "places": [
+    "srirangam"
+   ],
+   "works": [
+    "thiruvaimozhi"
+   ]
+  },
+  "811865175291181": {
+   "genre": "stories",
+   "type": "story",
+   "summary": "Part 24 shows Koorathazhwan teaching his sons the meaning of the sacred mantra without delay, and Bhattar explaining Nammalvar's longing before the deity Azhagar.",
+   "concepts": [
+    "devotion",
+    "bhakti-literature",
+    "father",
+    "guru",
+    "education"
+   ],
+   "people": [
+    "koorathazhwan",
+    "parasara-bhattar",
+    "vedavyasa-bhattar",
+    "embar",
+    "nammalvar"
+   ],
+   "places": [
+    "srirangam",
+    "thirumaliruncholai"
+   ],
+   "works": [
+    "thiruvaimozhi"
+   ]
+  },
+  "814543741689991": {
+   "genre": "stories",
+   "type": "story",
+   "summary": "Part 25 recounts Bhattar's journey to Melkote, where he wins a philosophical debate with Madhavacharya, who becomes his disciple Nanjeeyar.",
+   "concepts": [
+    "devotion",
+    "bhakti-literature",
+    "guru",
+    "temples"
+   ],
+   "people": [
+    "parasara-bhattar",
+    "nanjeeyar",
+    "ramanuja",
+    "ranganatha"
+   ],
+   "places": [
+    "melkote",
+    "srirangam"
+   ],
+   "works": [
+    "thirunedunthandagam"
+   ]
+  },
+  "816794558131576": {
+   "genre": "events",
+   "type": "announcement",
+   "summary": "An announcement that her short story Nizhalgalin Nadanam has been published in Kungumam magazine.",
+   "concepts": [
+    "writing",
+    "tamil-literature",
+    "gratitude"
+   ],
+   "people": [
+    "sivaraman"
+   ],
+   "places": [],
+   "works": [
+    "nizhalgalin-nadanam"
+   ]
+  },
+  "821041897706842": {
+   "genre": "stories",
+   "type": "story",
+   "summary": "Part 26 tells how the Advaita scholar Yajnamurti debates Ramanuja for many days, surrenders to him and is renamed Arulala Perumal Emberumanar.",
+   "concepts": [
+    "devotion",
+    "guru",
+    "surrender",
+    "temples"
+   ],
+   "people": [
+    "ramanuja",
+    "arulala-perumal-emberumanar",
+    "varadaraja-perumal",
+    "ranganatha"
+   ],
+   "places": [
+    "srirangam",
+    "kashi"
+   ],
+   "works": []
+  },
+  "821891690955196": {
+   "genre": "stories",
+   "type": "story",
+   "summary": "Part 27 describes how Arulala Perumal Emberumanar pulls down his own monastery so that nothing of his will overshadow his teacher Ramanuja's name.",
+   "concepts": [
+    "devotion",
+    "guru",
+    "surrender",
+    "bhakti-literature"
+   ],
+   "people": [
+    "arulala-perumal-emberumanar",
+    "ramanuja"
+   ],
+   "places": [
+    "srirangam"
+   ],
+   "works": [
+    "gnana-saram",
+    "prameya-saram"
+   ]
+  },
+  "822587800885585": {
+   "genre": "events",
+   "type": "announcement",
+   "summary": "A note thanking the editor of Ladies Special for the warm reception and support given to her monthly story series.",
+   "concepts": [
+    "writing",
+    "storytelling",
+    "gratitude"
+   ],
+   "people": [
+    "girija-raghavan"
+   ],
+   "places": [],
+   "works": [
+    "paatti-oru-kathai-sollu"
+   ]
+  },
+  "823745680769797": {
+   "genre": "stories",
+   "type": "story",
+   "summary": "In part 14 of the Suki series, the little girl is so taken with a red post box that she wants one at home and writes a letter to the post box itself.",
+   "concepts": [
+    "children",
+    "childhood",
+    "writing",
+    "humour",
+    "family"
+   ],
+   "people": [],
+   "places": [],
+   "works": []
+  },
+  "826706973807001": {
+   "genre": "stories",
+   "type": "story",
+   "summary": "Part 28 follows Kidambi Achan's devotion, from Koorathazhwan's emotion over a verse to Ramanuja naming Parasara Bhattar as leader of the tradition.",
+   "concepts": [
+    "devotion",
+    "guru",
+    "bhakti-literature",
+    "surrender"
+   ],
+   "people": [
+    "ramanuja",
+    "kidambi-achan",
+    "koorathazhwan",
+    "parasara-bhattar",
+    "nammalvar",
+    "azhagar"
+   ],
+   "places": [
+    "srirangam",
+    "thirumaliruncholai"
+   ],
+   "works": [
+    "thiruvaimozhi",
+    "stotra-ratnam"
+   ]
+  },
+  "827716907039341": {
+   "genre": "books",
+   "type": "announcement",
+   "summary": "A thank-you to writer Era. Murugan and others for her book Avalum Naanum part 2, sharing his foreword that reviews its blend of childhood memories and Andal's life.",
+   "concepts": [
+    "books",
+    "writing",
+    "gratitude",
+    "childhood",
+    "grandparents",
+    "bhakti-literature"
+   ],
+   "people": [
+    "era-murugan",
+    "andal",
+    "periyalvar",
+    "narendra-babu",
+    "k-sumathi",
+    "sujatha"
+   ],
+   "places": [
+    "srirangam",
+    "srivilliputhur"
+   ],
+   "works": [
+    "avalum-naanum",
+    "thiruppavai"
+   ]
+  },
+  "829050216906010": {
+   "genre": "stories",
+   "type": "story",
+   "summary": "Part 29 tells how Somasiyandan, longing for Ramanuja, tries to have his image made and is called back to Srirangam through a dream.",
+   "concepts": [
+    "devotion",
+    "guru",
+    "surrender",
+    "bhakti-literature"
+   ],
+   "people": [
+    "somasiyandan",
+    "ramanuja"
+   ],
+   "places": [
+    "srirangam"
+   ],
+   "works": []
+  },
+  "831410010003364": {
+   "genre": "stories",
+   "type": "story",
+   "summary": "In part 15 of the Suki series, the little girl tries to make sense of her father's new film camera and a neighbour's binoculars.",
+   "concepts": [
+    "children",
+    "childhood",
+    "family",
+    "technology",
+    "humour"
+   ],
+   "people": [],
+   "places": [],
+   "works": []
+  },
+  "833902643087434": {
+   "genre": "stories",
+   "type": "story",
+   "summary": "Part 30 has Ramanuja listing the obstacles that hold back one who has surrendered to God, and saying that refuge at the teacher's feet removes them all.",
+   "concepts": [
+    "devotion",
+    "guru",
+    "surrender",
+    "self-reflection"
+   ],
+   "people": [
+    "ramanuja",
+    "vangipurathu-nambi"
+   ],
+   "places": [],
+   "works": []
+  },
+  "838668892610809": {
+   "genre": "other",
+   "type": "note",
+   "summary": "A short thank-you for the birthday wishes she received.",
+   "concepts": [
+    "gratitude",
+    "friendship",
+    "society"
+   ],
+   "people": [],
+   "places": [],
+   "works": []
+  },
+  "838761279268237": {
+   "genre": "culture",
+   "type": "essay",
+   "summary": "An essay linking the three sacred images of Ramanuja at Srirangam, Sriperumbudur and Melkote to the three secret mantras of Sri Vaishnavism.",
+   "concepts": [
+    "devotion",
+    "temples",
+    "guru",
+    "surrender",
+    "bhakti-literature"
+   ],
+   "people": [
+    "ramanuja",
+    "kandadai-annan",
+    "manavala-mamunigal",
+    "thiruvarangathu-amudhanar"
+   ],
+   "places": [
+    "srirangam",
+    "sriperumbudur",
+    "melkote"
+   ],
+   "works": [
+    "yathiraja-vimsati",
+    "ramanuja-nootrandadhi"
+   ]
+  },
+  "843065345504497": {
+   "genre": "stories",
+   "type": "story",
+   "summary": "In a children's story, little Suki wants a pet and her mother shows her that the crows, sparrows, squirrels and ants around their home can be cared for too.",
+   "concepts": [
+    "children",
+    "parenting",
+    "animals",
+    "nature",
+    "kindness",
+    "mother"
+   ],
+   "people": [],
+   "places": [],
+   "works": []
+  },
+  "843830855427946": {
+   "genre": "stories",
+   "type": "story",
+   "summary": "An episode from Ramanujar's life in which he admits his lapse towards Vangipurathu Nambi, and Nambi is later taught to praise the Lord in the Tamil verses ordinary people know.",
+   "concepts": [
+    "devotion",
+    "guru",
+    "bhakti-literature",
+    "temples",
+    "language"
+   ],
+   "people": [
+    "ramanuja",
+    "vangipurathu-nambi",
+    "mudaliyandan",
+    "koorathazhwan",
+    "thirumangai-azhwar",
+    "periyalvar",
+    "andal",
+    "krishna"
+   ],
+   "places": [
+    "srirangam"
+   ],
+   "works": [
+    "periya-thirumozhi",
+    "thiruppallandu"
+   ]
+  },
+  "845497808594584": {
+   "genre": "stories",
+   "type": "story",
+   "summary": "Little Suki struggles with homework and exam preparation and wonders why she has to move up to a bigger class at all.",
+   "concepts": [
+    "children",
+    "school",
+    "education",
+    "parenting",
+    "mother"
+   ],
+   "people": [],
+   "places": [],
+   "works": []
+  },
+  "849617638182601": {
+   "genre": "stories",
+   "type": "story",
+   "summary": "Ramanujar entrusts Pillan with writing the first commentary on Thiruvaimozhi, Pillan humbles a learned disciple, and Ramanujar names his successor before passing away.",
+   "concepts": [
+    "devotion",
+    "guru",
+    "bhakti-literature",
+    "tamil-literature",
+    "grief",
+    "history"
+   ],
+   "people": [
+    "ramanuja",
+    "thirukkurugai-piran-pillan",
+    "somasiyandan",
+    "parasara-bhattar",
+    "nammalvar"
+   ],
+   "places": [
+    "srirangam",
+    "sirupputhur"
+   ],
+   "works": [
+    "thiruvaimozhi",
+    "arayirappadi",
+    "sri-bhashyam",
+    "vishnu-puranam"
+   ]
+  },
+  "851407591336939": {
+   "genre": "stories",
+   "type": "story",
+   "summary": "Little Suki decides not to answer any questions so she can stay in her familiar classroom, until her teacher gently changes her mind.",
+   "concepts": [
+    "children",
+    "school",
+    "education",
+    "teachers",
+    "friendship"
+   ],
+   "people": [
+    "glory-teacher"
+   ],
+   "places": [],
+   "works": []
+  },
+  "851927014618330": {
+   "genre": "books",
+   "type": "essay",
+   "summary": "The first part of a series on her reading life, looking at the inner-mind style and spiritual symbolism in La. Sa. Ramamirtham's stories.",
+   "concepts": [
+    "books",
+    "reading",
+    "tamil-literature",
+    "writing",
+    "self-reflection",
+    "devi"
+   ],
+   "people": [
+    "la-sa-ramamirtham"
+   ],
+   "places": [],
+   "works": [
+    "kottu-melam",
+    "janani",
+    "putru"
+   ]
+  },
+  "853140737830291": {
+   "genre": "books",
+   "type": "essay",
+   "summary": "The second part on La. Sa. Ramamirtham reads stories in which his language makes abstract ideas such as time, ego and nature's sacrifice visible.",
+   "concepts": [
+    "books",
+    "tamil-literature",
+    "writing",
+    "language",
+    "nature"
+   ],
+   "people": [
+    "la-sa-ramamirtham",
+    "shiva",
+    "shakti"
+   ],
+   "places": [],
+   "works": [
+    "yogam",
+    "ezhuthin-pirappu",
+    "mahabali",
+    "uravu"
+   ]
+  },
+  "865658643245167": {
+   "genre": "events",
+   "type": "announcement",
+   "summary": "She shares her joy at being featured on the Tamil Wiki site and thanks Jeyamohan, his team and the writer Ramya.",
+   "concepts": [
+    "gratitude",
+    "tamil-literature",
+    "writing",
+    "awards"
+   ],
+   "people": [
+    "jeyamohan"
+   ],
+   "places": [],
+   "works": [
+    "tamil-wiki"
+   ]
+  },
+  "867356413075390": {
+   "genre": "books",
+   "type": "essay",
+   "summary": "The third part on La. Sa. Ramamirtham discusses his modernist prose, his powerful women characters and the story Aval.",
+   "concepts": [
+    "books",
+    "tamil-literature",
+    "writing",
+    "language",
+    "women",
+    "devi",
+    "family"
+   ],
+   "people": [
+    "la-sa-ramamirtham",
+    "virginia-woolf",
+    "william-faulkner"
+   ],
+   "places": [],
+   "works": [
+    "apoorva-ragam",
+    "aval",
+    "pancha-bootha-kathaigal"
+   ]
+  },
+  "879787488498949": {
+   "genre": "stories",
+   "type": "story",
+   "summary": "Anecdotes about Vaduga Nambi, a disciple of Ramanujar whose devotion to his teacher came before even his devotion to God.",
+   "concepts": [
+    "devotion",
+    "guru",
+    "bhakti-literature",
+    "temples",
+    "history"
+   ],
+   "people": [
+    "ramanuja",
+    "vaduga-nambi",
+    "mudaliyandan",
+    "ranganatha",
+    "nammalvar",
+    "madhurakavi-azhwar",
+    "thiruppanazhwar"
+   ],
+   "places": [
+    "srirangam",
+    "saligramam-mithilapuri",
+    "thiruvananthapuram",
+    "thirukkurungudi"
+   ],
+   "works": [
+    "amalanadipiran",
+    "sri-bhashyam",
+    "gita-bhashyam"
+   ]
+  },
+  "886919534452411": {
+   "genre": "stories",
+   "type": "story",
+   "summary": "She introduces her English book on the ecological crisis, and in its first chapter a boy with asthma learns from his grandfather about the five Sangam landscapes.",
+   "concepts": [
+    "nature",
+    "sustainability",
+    "health",
+    "tamil-literature",
+    "writing",
+    "family"
+   ],
+   "people": [
+    "rangasamy-thatha"
+   ],
+   "places": [
+    "chennai",
+    "coimbatore",
+    "western-ghats"
+   ],
+   "works": []
+  },
+  "887389484405416": {
+   "genre": "stories",
+   "type": "story",
+   "summary": "The second chapter of her book, in which a city boy discovers millets and the traditional spice box and what they mean for health and history.",
+   "concepts": [
+    "food",
+    "health",
+    "tradition",
+    "sustainability",
+    "history",
+    "family"
+   ],
+   "people": [
+    "rangasamy-thatha"
+   ],
+   "places": [
+    "chennai"
+   ],
+   "works": []
+  },
+  "888221200988911": {
+   "genre": "stories",
+   "type": "story",
+   "summary": "The third chapter of her book shows a village festival, its sprouting pots and sacred groves as ways of testing seeds and protecting nature.",
+   "concepts": [
+    "festivals",
+    "nature",
+    "sustainability",
+    "tradition",
+    "temples"
+   ],
+   "people": [
+    "rangasamy-thatha"
+   ],
+   "places": [
+    "chennai"
+   ],
+   "works": []
+  },
+  "889409050870126": {
+   "genre": "stories",
+   "type": "story",
+   "summary": "The fourth chapter of her book explains the old linked lake system, village ponds and temple tanks as ways of conserving water.",
+   "concepts": [
+    "nature",
+    "sustainability",
+    "history",
+    "temples",
+    "society"
+   ],
+   "people": [
+    "rangasamy-thatha",
+    "uncle-sundar"
+   ],
+   "places": [
+    "chennai"
+   ],
+   "works": []
+  },
+  "890313980779633": {
+   "genre": "events",
+   "type": "announcement",
+   "summary": "An invitation to her talk on reading as a search for wisdom at the Arivuchudar book festival in Tambaram.",
+   "concepts": [
+    "events",
+    "reading",
+    "books"
+   ],
+   "people": [],
+   "places": [
+    "tambaram"
+   ],
+   "works": []
+  },
+  "890831657394532": {
+   "genre": "stories",
+   "type": "story",
+   "summary": "The fifth chapter of her book shows how a traditional courtyard house stays cool without electricity, in contrast to concrete city homes and air conditioners.",
+   "concepts": [
+    "sustainability",
+    "science",
+    "tradition",
+    "nature",
+    "family"
+   ],
+   "people": [
+    "rangasamy-thatha",
+    "uncle-sundar"
+   ],
+   "places": [
+    "chennai",
+    "coimbatore"
+   ],
+   "works": []
+  },
+  "891533890657642": {
+   "genre": "stories",
+   "type": "story",
+   "summary": "The story of how Ramanujar turned Dhanur Dasar's love for his wife's eyes towards God and showed that the couple's devotion mattered more than caste.",
+   "concepts": [
+    "devotion",
+    "guru",
+    "marriage",
+    "society",
+    "kindness",
+    "temples"
+   ],
+   "people": [
+    "ramanuja",
+    "pillai-urangavilli-dasar",
+    "ponnachiyar",
+    "ranganatha",
+    "thiruppanazhwar"
+   ],
+   "places": [
+    "uraiyur",
+    "srirangam"
+   ],
+   "works": []
+  },
+  "891659720645059": {
+   "genre": "books",
+   "type": "note",
+   "summary": "Her preface to Suki, her first book for children, about the wonder of childhood that led her to write it.",
+   "concepts": [
+    "books",
+    "writing",
+    "children",
+    "childhood",
+    "imagination",
+    "gratitude"
+   ],
+   "people": [
+    "ramesh-vaidya",
+    "ramji",
+    "gayathri-publisher"
+   ],
+   "places": [],
+   "works": [
+    "suki"
+   ]
+  },
+  "893762560434775": {
+   "genre": "stories",
+   "type": "story",
+   "summary": "Chapter 6 of an English story serial, in which an old farmer teaches the city boy Vikram about living soil, native seeds and temple seed stores.",
+   "concepts": [
+    "nature",
+    "sustainability",
+    "science",
+    "history",
+    "temples",
+    "storytelling"
+   ],
+   "people": [
+    "palanisamy-thatha"
+   ],
+   "places": [
+    "chennai"
+   ],
+   "works": []
+  },
+  "895001303644234": {
+   "genre": "events",
+   "type": "announcement",
+   "summary": "An invitation to the Triplicane launch of a picture book of the deities of the 108 Divya Desams, where she is to speak.",
+   "concepts": [
+    "events",
+    "books",
+    "temples",
+    "devotion",
+    "storytelling"
+   ],
+   "people": [],
+   "places": [
+    "triplicane",
+    "chennai"
+   ],
+   "works": [
+    "108-divyadesa-archamurthi-thirukkolangal"
+   ]
+  },
+  "898942326583465": {
+   "genre": "stories",
+   "type": "story",
+   "summary": "Chapter 7 of the Vikram serial, in which a meal on a banana leaf teaches him the difference between circular living and throwaway plastic.",
+   "concepts": [
+    "sustainability",
+    "food",
+    "nature",
+    "grandparents",
+    "family",
+    "storytelling"
+   ],
+   "people": [],
+   "places": [
+    "chennai"
+   ],
+   "works": []
+  },
+  "904854842658880": {
+   "genre": "stories",
+   "type": "story",
+   "summary": "Chapter 8 of the Vikram serial, in which a plastic-free village market and its yellow cloth bags inspire him to act at home in Chennai.",
+   "concepts": [
+    "sustainability",
+    "nature",
+    "health",
+    "society",
+    "grandparents",
+    "storytelling"
+   ],
+   "people": [
+    "velu"
+   ],
+   "places": [
+    "coimbatore",
+    "chennai"
+   ],
+   "works": []
+  },
+  "905874459223585": {
+   "genre": "stories",
+   "type": "story",
+   "summary": "Part 35 of the Annaiyaai Aththanaai serial, in which Pillai Urangavilli Dasar's devotion wins Koorathazhwan's praise and he offers to take a cowherd boy's beating.",
+   "concepts": [
+    "devotion",
+    "kindness",
+    "bhakti-literature",
+    "vaishnavism",
+    "humility"
+   ],
+   "people": [
+    "pillai-urangavilli-dasar",
+    "koorathazhwan",
+    "krishna"
+   ],
+   "places": [
+    "srirangam"
+   ],
+   "works": [
+    "annaiyaai-aththanaai",
+    "thiruvaimozhi"
+   ]
+  },
+  "907411555736542": {
+   "genre": "stories",
+   "type": "story",
+   "summary": "Chapter 9 of the Vikram serial, in which soapnuts and home-made bio-enzyme cleaners show him how to wash without poisoning water.",
+   "concepts": [
+    "sustainability",
+    "nature",
+    "science",
+    "health",
+    "storytelling"
+   ],
+   "people": [
+    "velu"
+   ],
+   "places": [
+    "chennai",
+    "adyar-river"
+   ],
+   "works": []
+  },
+  "922558557555175": {
+   "genre": "stories",
+   "type": "story",
+   "summary": "Part 36 of the Annaiyaai Aththanaai serial, on how Engalazhwan got his name and taught Varadan, later Nadadur Ammal, to give up the word 'I'.",
+   "concepts": [
+    "devotion",
+    "teachers",
+    "humility",
+    "vaishnavism",
+    "surrender"
+   ],
+   "people": [
+    "engalazhwan",
+    "nadadur-ammal",
+    "ramanuja",
+    "nadadur-azhwan",
+    "thirukkurugai-piran-pillan",
+    "koorathazhwan"
+   ],
+   "places": [
+    "srirangam",
+    "thiruvellarai"
+   ],
+   "works": [
+    "annaiyaai-aththanaai",
+    "sri-bhashyam"
+   ]
+  },
+  "923429764134721": {
+   "genre": "stories",
+   "type": "story",
+   "summary": "Part 37 of the Annaiyaai Aththanaai serial, telling of the deity asking Engalazhwan for jamun fruit in a dream and his teaching on four pairs of spiritual knowledge.",
+   "concepts": [
+    "devotion",
+    "teachers",
+    "vaishnavism",
+    "surrender",
+    "humility"
+   ],
+   "people": [
+    "engalazhwan",
+    "nanjeeyar",
+    "ammangi-ammal",
+    "krishna"
+   ],
+   "places": [
+    "thiruvellarai"
+   ],
+   "works": [
+    "annaiyaai-aththanaai"
+   ]
+  },
+  "925012723976425": {
+   "genre": "stories",
+   "type": "story",
+   "summary": "The concluding part of the Annaiyaai Aththanaai serial, on surrender and the true teacher, with Ramanuja accepting a sand offering from children at play.",
+   "concepts": [
+    "devotion",
+    "teachers",
+    "surrender",
+    "vaishnavism",
+    "humility",
+    "children"
+   ],
+   "people": [
+    "engalazhwan",
+    "nadadur-ammal",
+    "ramanuja",
+    "nammalvar"
+   ],
+   "places": [
+    "thiruvellarai",
+    "srirangam"
+   ],
+   "works": [
+    "annaiyaai-aththanaai",
+    "bhagavad-gita",
+    "thiruvaimozhi"
+   ]
+  },
+  "925480443929653": {
+   "genre": "books",
+   "type": "review",
+   "summary": "She shares writer Suba Balakrishnan's warm review of her book Aranganodu Pozhuthugal.",
+   "concepts": [
+    "books",
+    "reading",
+    "devotion",
+    "temples",
+    "humour"
+   ],
+   "people": [
+    "suba-balakrishnan",
+    "ranganatha"
+   ],
+   "places": [
+    "srirangam"
+   ],
+   "works": [
+    "aranganodu-pozhuthugal"
+   ]
+  },
+  "926029030541461": {
+   "genre": "books",
+   "type": "note",
+   "summary": "Her preface and dedication for Annaiyaai Aththanaai, explaining why she told Ramanuja's greatness through the experiences of his disciples.",
+   "concepts": [
+    "books",
+    "writing",
+    "devotion",
+    "teachers",
+    "vaishnavism"
+   ],
+   "people": [
+    "ramanuja",
+    "madhurakavi-azhwar",
+    "nammalvar",
+    "azhagiyasingar-jeeyar"
+   ],
+   "places": [
+    "srirangam"
+   ],
+   "works": [
+    "annaiyaai-aththanaai",
+    "kanninun-siruthambu"
+   ]
+  },
+  "926887470455617": {
+   "genre": "culture",
+   "type": "story",
+   "summary": "The preface and first part of her Thirukkolur Pen Pillai serial, with the legend of the town and a woman who meets Ramanuja as she is leaving it.",
+   "concepts": [
+    "devotion",
+    "vaishnavism",
+    "temples",
+    "teachers",
+    "books",
+    "women"
+   ],
+   "people": [
+    "thirukkolur-pen-pillai",
+    "ramanuja",
+    "kubera",
+    "parvati",
+    "the-gnanasundaram",
+    "nammalvar",
+    "madhurakavi-azhwar"
+   ],
+   "places": [
+    "thirukkolur",
+    "tamiraparani"
+   ],
+   "works": [
+    "thirukkolur-pen-pillai-rahasyam",
+    "aranganodu-pozhuthugal"
+   ]
+  },
+  "927761523701545": {
+   "genre": "culture",
+   "type": "story",
+   "summary": "Part 2 of the Thirukkolur Pen Pillai serial, in which the woman says she lacks the faith of Akrura, who went to bring Krishna to Mathura.",
+   "concepts": [
+    "devotion",
+    "humility",
+    "vaishnavism",
+    "women",
+    "temples"
+   ],
+   "people": [
+    "thirukkolur-pen-pillai",
+    "akrura",
+    "ramanuja",
+    "krishna",
+    "kamsa",
+    "balarama",
+    "ananthazhwan"
+   ],
+   "places": [
+    "thirukkolur",
+    "mathura",
+    "gokulam",
+    "yamuna"
+   ],
+   "works": [
+    "thirukkolur-pen-pillai-rahasyam"
+   ]
+  },
+  "928632760281088": {
+   "genre": "culture",
+   "type": "story",
+   "summary": "Part 3 of the Thirukkolur Pen Pillai serial, on how Vidura welcomed Krishna and gave up both ego and attachment.",
+   "concepts": [
+    "devotion",
+    "surrender",
+    "humility",
+    "vaishnavism"
+   ],
+   "people": [
+    "thirukkolur-pen-pillai",
+    "vidura",
+    "ramanuja",
+    "krishna",
+    "duryodhana",
+    "ranganatha"
+   ],
+   "places": [
+    "thirukkolur",
+    "tamiraparani",
+    "hastinapura",
+    "srirangam"
+   ],
+   "works": [
+    "thirukkolur-pen-pillai-rahasyam",
+    "mahabharata"
+   ]
+  },
+  "929367890207575": {
+   "genre": "culture",
+   "type": "story",
+   "summary": "Part 4 of the Thirukkolur Pen Pillai serial, on the sage's wife and Chintayanti, who gave up their bodies in longing for Krishna.",
+   "concepts": [
+    "devotion",
+    "surrender",
+    "women",
+    "vaishnavism",
+    "bhakti-literature"
+   ],
+   "people": [
+    "thirukkolur-pen-pillai",
+    "yajna-patni",
+    "chintayanti",
+    "krishna",
+    "ramanuja",
+    "andal"
+   ],
+   "places": [
+    "thirukkolur",
+    "yamuna"
+   ],
+   "works": [
+    "thirukkolur-pen-pillai-rahasyam",
+    "nachiyar-tirumozhi"
+   ]
+  },
+  "930174806793550": {
+   "genre": "culture",
+   "type": "essay",
+   "summary": "Part 5 of the Thirukkolur Pen Pillai series tells how Sita rebuked Ravana through a blade of grass, and reads the ten-faced demon as the unruly senses.",
+   "concepts": [
+    "devotion",
+    "vaishnavism",
+    "surrender",
+    "humility",
+    "women"
+   ],
+   "people": [
+    "thirukkolur-pen-pillai",
+    "sita",
+    "ravana",
+    "ramanuja",
+    "rama",
+    "andal"
+   ],
+   "places": [
+    "thirukkolur",
+    "lanka"
+   ],
+   "works": [
+    "thirukkolur-pen-pillai-rahasyam",
+    "ramayana"
+   ]
+  },
+  "930756066735424": {
+   "genre": "events",
+   "type": "announcement",
+   "summary": "Ramya announces her new children's novella Suki and invites families to buy it, read it aloud and share memories across generations.",
+   "concepts": [
+    "books",
+    "children",
+    "storytelling",
+    "family",
+    "memory"
+   ],
+   "people": [],
+   "places": [],
+   "works": [
+    "suki"
+   ]
+  },
+  "930971470047217": {
+   "genre": "culture",
+   "type": "essay",
+   "summary": "Part 6 of the series recounts how King Thondaiman's devotion led the Lord of Tirumala to revive a brahmin's family who had died through the king's neglect.",
+   "concepts": [
+    "devotion",
+    "vaishnavism",
+    "temples",
+    "surrender",
+    "humility"
+   ],
+   "people": [
+    "thirukkolur-pen-pillai",
+    "thondaiman",
+    "venkateswara",
+    "ramanuja",
+    "thirumangai-azhwar"
+   ],
+   "places": [
+    "tirumala",
+    "thirukkolur"
+   ],
+   "works": [
+    "thirukkolur-pen-pillai-rahasyam",
+    "periya-thirumozhi"
+   ]
+  },
+  "931868876624143": {
+   "genre": "culture",
+   "type": "essay",
+   "summary": "Part 7 of the series tells of Ghantakarna, who offered Krishna a corpse as a feast in innocent devotion, and reads it as surrendering one's ego to God.",
+   "concepts": [
+    "devotion",
+    "surrender",
+    "humility",
+    "vaishnavism"
+   ],
+   "people": [
+    "thirukkolur-pen-pillai",
+    "ghantakarna",
+    "krishna",
+    "shiva",
+    "ramanuja",
+    "thirumangai-azhwar"
+   ],
+   "places": [
+    "thirukkolur"
+   ],
+   "works": [
+    "thirukkolur-pen-pillai-rahasyam",
+    "periya-thirumozhi"
+   ]
+  },
+  "933542816456749": {
+   "genre": "culture",
+   "type": "essay",
+   "summary": "Part 8 of the series celebrates motherly devotion to God through the stories of Anasuya and Nadadur Ammal.",
+   "concepts": [
+    "devotion",
+    "mother",
+    "vaishnavism",
+    "women",
+    "surrender"
+   ],
+   "people": [
+    "thirukkolur-pen-pillai",
+    "anasuya",
+    "sita",
+    "atri",
+    "rama",
+    "dattatreya",
+    "nadadur-ammal",
+    "ramanuja"
+   ],
+   "places": [
+    "thirukkolur",
+    "tamiraparani",
+    "kanchipuram"
+   ],
+   "works": [
+    "thirukkolur-pen-pillai-rahasyam",
+    "ramayana"
+   ]
+  },
+  "934945486316482": {
+   "genre": "culture",
+   "type": "essay",
+   "summary": "Part 9 of the series narrates how Dhruva, denied his father's lap, sought God as the eternal father and became the pole star.",
+   "concepts": [
+    "devotion",
+    "father",
+    "mother",
+    "surrender",
+    "vaishnavism",
+    "humility"
+   ],
+   "people": [
+    "thirukkolur-pen-pillai",
+    "dhruva",
+    "suniti",
+    "narada",
+    "ramanuja"
+   ],
+   "places": [
+    "thirukkolur"
+   ],
+   "works": [
+    "thirukkolur-pen-pillai-rahasyam"
+   ]
+  },
+  "935521442925553": {
+   "genre": "culture",
+   "type": "essay",
+   "summary": "Part 10 of the series tells how the robber Kshatrabandhu was purified and saved by constantly chanting the name Govinda.",
+   "concepts": [
+    "devotion",
+    "vaishnavism",
+    "surrender",
+    "teachers",
+    "bhakti-literature"
+   ],
+   "people": [
+    "thirukkolur-pen-pillai",
+    "kshatrabandhu",
+    "thondaradippodi-azhwar",
+    "ajamila",
+    "dhruva"
+   ],
+   "places": [
+    "thirukkolur"
+   ],
+   "works": [
+    "thirukkolur-pen-pillai-rahasyam"
+   ]
+  },
+  "935816866229344": {
+   "genre": "culture",
+   "type": "essay",
+   "summary": "Part 11 of the series recounts Ahalya's release from her curse by the dust of Rama's feet and likens that dust to a guru's grace.",
+   "concepts": [
+    "devotion",
+    "vaishnavism",
+    "teachers",
+    "surrender",
+    "women"
+   ],
+   "people": [
+    "thirukkolur-pen-pillai",
+    "ahalya",
+    "rama",
+    "gautama",
+    "ramanuja"
+   ],
+   "places": [
+    "thirukkolur"
+   ],
+   "works": [
+    "thirukkolur-pen-pillai-rahasyam",
+    "ramayana"
+   ]
+  },
+  "936424206168610": {
+   "genre": "culture",
+   "type": "essay",
+   "summary": "Part 12 of the series tells the life of Andal, who ripened into wisdom as a child and attained the Lord of Srirangam.",
+   "concepts": [
+    "devotion",
+    "bhakti-literature",
+    "surrender",
+    "vaishnavism",
+    "women",
+    "temples"
+   ],
+   "people": [
+    "thirukkolur-pen-pillai",
+    "andal",
+    "periyalvar",
+    "varaha",
+    "ranganatha",
+    "ramanuja"
+   ],
+   "places": [
+    "srivilliputhur",
+    "srirangam",
+    "thirukkolur"
+   ],
+   "works": [
+    "thirukkolur-pen-pillai-rahasyam",
+    "thiruppavai"
+   ]
+  },
+  "937352466075784": {
+   "genre": "culture",
+   "type": "essay",
+   "summary": "Part 13 of the series describes how Periyalvar won a debate in the Pandya court and then sang Pallandu to protect God as one would a child.",
+   "concepts": [
+    "devotion",
+    "bhakti-literature",
+    "vaishnavism",
+    "temples",
+    "surrender"
+   ],
+   "people": [
+    "thirukkolur-pen-pillai",
+    "periyalvar",
+    "vallabhadeva",
+    "ramanuja"
+   ],
+   "places": [
+    "madurai",
+    "srivilliputhur",
+    "thirukkolur"
+   ],
+   "works": [
+    "thirukkolur-pen-pillai-rahasyam",
+    "thiruppallandu"
+   ]
+  },
+  "937752579369106": {
+   "genre": "reflections",
+   "type": "essay",
+   "summary": "An appeal to stop making frivolous AI pictures and videos because the data centres behind them use large amounts of fresh water and energy.",
+   "concepts": [
+    "technology",
+    "nature",
+    "science",
+    "society"
+   ],
+   "people": [],
+   "places": [],
+   "works": []
+  },
+  "938850919259272": {
+   "genre": "culture",
+   "type": "essay",
+   "summary": "Part 14 of the series tells how Thirumazhisai Azhwar, after studying many faiths, was led by Pey Azhwar to surrender to Narayana.",
+   "concepts": [
+    "devotion",
+    "bhakti-literature",
+    "vaishnavism",
+    "surrender",
+    "teachers"
+   ],
+   "people": [
+    "thirukkolur-pen-pillai",
+    "thirumazhisai-azhwar",
+    "peyazhwar"
+   ],
+   "places": [
+    "thirumazhisai",
+    "thirukkolur"
+   ],
+   "works": [
+    "thirukkolur-pen-pillai-rahasyam"
+   ]
+  },
+  "939944895816541": {
+   "genre": "culture",
+   "type": "essay",
+   "summary": "Part 15 of the series explains through Nammalvar how the infinite God makes himself small to dwell in the devotee's heart and in temple idols.",
+   "concepts": [
+    "devotion",
+    "bhakti-literature",
+    "vaishnavism",
+    "teachers",
+    "temples",
+    "surrender"
+   ],
+   "people": [
+    "thirukkolur-pen-pillai",
+    "nammalvar",
+    "madhurakavi-azhwar",
+    "ramanuja"
+   ],
+   "places": [
+    "thirukkurugur",
+    "thirukkolur"
+   ],
+   "works": [
+    "thirukkolur-pen-pillai-rahasyam",
+    "periya-thiruvandhadhi"
+   ]
+  },
+  "940855032392194": {
+   "genre": "culture",
+   "type": "essay",
+   "summary": "Part 16 of the series describes Kulasekara Azhwar's longing to be born as anything at all, even a doorstep, so long as he could stay near the Lord of Tirumala.",
+   "concepts": [
+    "devotion",
+    "bhakti-literature",
+    "temples",
+    "surrender",
+    "vaishnavism",
+    "humility"
+   ],
+   "people": [
+    "thirukkolur-pen-pillai",
+    "kulasekara-alvar",
+    "ananthazhwan",
+    "venkateswara",
+    "ramanuja"
+   ],
+   "places": [
+    "tirumala",
+    "thirukkolur"
+   ],
+   "works": [
+    "thirukkolur-pen-pillai-rahasyam"
+   ]
+  },
+  "941760382301659": {
+   "genre": "culture",
+   "type": "essay",
+   "summary": "Part 17 of the series reflects on Krishna as truth itself, recalling how he revived the stillborn Parikshit by the power of that truth.",
+   "concepts": [
+    "devotion",
+    "vaishnavism",
+    "surrender",
+    "humility"
+   ],
+   "people": [
+    "thirukkolur-pen-pillai",
+    "krishna",
+    "ramanuja",
+    "parikshit"
+   ],
+   "places": [
+    "tamiraparani",
+    "thirukkolur"
+   ],
+   "works": [
+    "thirukkolur-pen-pillai-rahasyam",
+    "bhagavad-gita",
+    "mahabharata"
+   ]
+  },
+  "942619562215741": {
+   "genre": "culture",
+   "type": "essay",
+   "summary": "Part 18 of the series tells how the cursed Kabandha, and others after him, showed Rama the way to find Sita.",
+   "concepts": [
+    "devotion",
+    "surrender",
+    "vaishnavism",
+    "humility"
+   ],
+   "people": [
+    "thirukkolur-pen-pillai",
+    "kabandha",
+    "rama",
+    "sita",
+    "jatayu",
+    "sugriva",
+    "sampati"
+   ],
+   "places": [
+    "thirukkolur",
+    "tamiraparani",
+    "lanka"
+   ],
+   "works": [
+    "thirukkolur-pen-pillai-rahasyam",
+    "ramayana"
+   ]
+  },
+  "943481862129511": {
+   "genre": "culture",
+   "type": "essay",
+   "summary": "Part 19 of the series recalls how Trijata comforted the captive Sita with her dream and confidences, and gives the episode a yogic reading.",
+   "concepts": [
+    "devotion",
+    "women",
+    "surrender",
+    "vaishnavism"
+   ],
+   "people": [
+    "thirukkolur-pen-pillai",
+    "trijata",
+    "sita",
+    "ravana",
+    "sarama",
+    "rama"
+   ],
+   "places": [
+    "lanka",
+    "thirukkolur"
+   ],
+   "works": [
+    "thirukkolur-pen-pillai-rahasyam",
+    "ramayana"
+   ]
+  },
+  "944299815381049": {
+   "genre": "culture",
+   "type": "essay",
+   "summary": "Part 20 of the series shows how Mandodari, like Tara, recognised Rama as the Supreme God and said so openly over Ravana's body.",
+   "concepts": [
+    "devotion",
+    "women",
+    "surrender",
+    "vaishnavism"
+   ],
+   "people": [
+    "thirukkolur-pen-pillai",
+    "mandodari",
+    "ravana",
+    "rama",
+    "tara",
+    "sita"
+   ],
+   "places": [
+    "lanka",
+    "thirukkolur"
+   ],
+   "works": [
+    "thirukkolur-pen-pillai-rahasyam",
+    "ramayana"
+   ]
+  },
+  "945415975269433": {
+   "genre": "culture",
+   "type": "essay",
+   "summary": "Part 21 of the series recounts Vishvamitra's declaration to Dasharatha that he knew Rama's true divine nature, and lists other sages who knew it too.",
+   "concepts": [
+    "devotion",
+    "vaishnavism",
+    "teachers",
+    "humility"
+   ],
+   "people": [
+    "thirukkolur-pen-pillai",
+    "vishvamitra",
+    "rama",
+    "dasharatha",
+    "vasishtha"
+   ],
+   "places": [
+    "ayodhya",
+    "thirukkolur"
+   ],
+   "works": [
+    "thirukkolur-pen-pillai-rahasyam",
+    "ramayana"
+   ]
+  },
+  "946292378515126": {
+   "genre": "culture",
+   "type": "essay",
+   "summary": "Part 22 of the series tells how Madhurakavi Azhwar took his teacher Nammalvar as his only God.",
+   "concepts": [
+    "devotion",
+    "teachers",
+    "bhakti-literature",
+    "vaishnavism",
+    "surrender"
+   ],
+   "people": [
+    "thirukkolur-pen-pillai",
+    "madhurakavi-azhwar",
+    "nammalvar",
+    "ramanuja"
+   ],
+   "places": [
+    "thirukkolur",
+    "thirukkurugur",
+    "ayodhya",
+    "madurai",
+    "tamiraparani"
+   ],
+   "works": [
+    "thirukkolur-pen-pillai-rahasyam",
+    "thiruvaimozhi"
+   ]
+  },
+  "947099835101047": {
+   "genre": "culture",
+   "type": "essay",
+   "summary": "Part 23 of the Thirukkolur woman series reflects on Devaki's fortune in bearing God as her son and how a teacher's instruction lets any soul hold him in the heart.",
+   "concepts": [
+    "devotion",
+    "mother",
+    "surrender",
+    "teachers",
+    "bhakti-literature"
+   ],
+   "people": [
+    "devaki",
+    "krishna",
+    "vasudeva",
+    "yashoda",
+    "kamsa",
+    "kulasekara-alvar",
+    "nammalvar",
+    "madhurakavi-azhwar"
+   ],
+   "places": [
+    "thirukkolur",
+    "mathura",
+    "gokulam"
+   ],
+   "works": [
+    "thirukkolur-pen-pillai-rahasyam",
+    "thiruvaimozhi"
+   ]
+  },
+  "947984051679292": {
+   "genre": "culture",
+   "type": "essay",
+   "summary": "Part 24 of the series tells how Vasudeva, out of anxious love, asked the newborn Krishna to hide his discus and carried him across the Yamuna to Gokulam.",
+   "concepts": [
+    "devotion",
+    "father",
+    "surrender",
+    "teachers",
+    "bhakti-literature"
+   ],
+   "people": [
+    "vasudeva",
+    "krishna",
+    "devaki",
+    "ramanuja",
+    "kamsa",
+    "yashoda",
+    "andal",
+    "periyalvar"
+   ],
+   "places": [
+    "thirukkolur",
+    "mathura",
+    "gokulam",
+    "yamuna"
+   ],
+   "works": [
+    "thirukkolur-pen-pillai-rahasyam",
+    "thiruppavai"
+   ]
+  },
+  "948884068255957": {
+   "genre": "culture",
+   "type": "essay",
+   "summary": "Part 25 of the series celebrates Yashoda's motherly love in raising the cowherd Krishna and reads milk, curd, butter and ghee as stages of the soul's ripening.",
+   "concepts": [
+    "devotion",
+    "mother",
+    "childhood",
+    "teachers",
+    "bhakti-literature"
+   ],
+   "people": [
+    "yashoda",
+    "krishna",
+    "vasudeva",
+    "periyalvar",
+    "madhurakavi-azhwar"
+   ],
+   "places": [
+    "thirukkolur",
+    "gokulam"
+   ],
+   "works": [
+    "thirukkolur-pen-pillai-rahasyam",
+    "kanninun-siruthambu"
+   ]
+  },
+  "949681468176217": {
+   "genre": "culture",
+   "type": "essay",
+   "summary": "Part 26 of the series uses the little squirrels that helped build Rama's bridge to show that even the smallest service to God counts.",
+   "concepts": [
+    "devotion",
+    "service",
+    "surrender",
+    "animals"
+   ],
+   "people": [
+    "rama",
+    "hanuman",
+    "sita",
+    "ravana"
+   ],
+   "places": [
+    "thirukkolur",
+    "lanka"
+   ],
+   "works": [
+    "thirukkolur-pen-pillai-rahasyam",
+    "bhagavad-gita",
+    "ramayana"
+   ]
+  },
+  "950831174727913": {
+   "genre": "stories",
+   "type": "story",
+   "summary": "A short story imagining the ageing gopikas and Radha journeying to meet Krishna again before the Kurukshetra war, and the pain of their second parting.",
+   "concepts": [
+    "devotion",
+    "storytelling",
+    "grief",
+    "friendship"
+   ],
+   "people": [
+    "krishna",
+    "radha",
+    "rukmini",
+    "draupadi",
+    "bhishma",
+    "uddhava",
+    "vasudeva",
+    "yashoda"
+   ],
+   "places": [
+    "kurukshetra",
+    "vrindavan",
+    "dwaraka",
+    "yamuna"
+   ],
+   "works": [
+    "prema-sagara-leelai",
+    "bhagavata-purana"
+   ]
+  },
+  "951786884632342": {
+   "genre": "culture",
+   "type": "essay",
+   "summary": "Part 27 of the series retells Kuchela's gift of a handful of parched rice to his old friend Krishna and the wealth that followed.",
+   "concepts": [
+    "devotion",
+    "friendship",
+    "surrender",
+    "food",
+    "bhakti-literature"
+   ],
+   "people": [
+    "kuchela",
+    "krishna",
+    "rukmini",
+    "sandipani",
+    "kulasekara-alvar"
+   ],
+   "places": [
+    "thirukkolur",
+    "dwaraka"
+   ],
+   "works": [
+    "thirukkolur-pen-pillai-rahasyam",
+    "perumal-thirumozhi",
+    "bhagavad-gita"
+   ]
+  },
+  "952756651202032": {
+   "genre": "culture",
+   "type": "essay",
+   "summary": "Part 28 of the series recounts Agastya giving divine weapons to Rama and reads them as the body, mind and senses that should be offered to God.",
+   "concepts": [
+    "devotion",
+    "surrender",
+    "service",
+    "self-reflection"
+   ],
+   "people": [
+    "agastya",
+    "rama",
+    "lakshmana",
+    "sita"
+   ],
+   "places": [
+    "thirukkolur",
+    "panchavati"
+   ],
+   "works": [
+    "thirukkolur-pen-pillai-rahasyam",
+    "aditya-hrudayam",
+    "ramayana"
+   ]
+  },
+  "953924477751916": {
+   "genre": "culture",
+   "type": "essay",
+   "summary": "Part 29 of the series shows how Sanjaya was admitted into the intimate world of Krishna and the Pandavas and witnessed the Gita and the cosmic form.",
+   "concepts": [
+    "devotion",
+    "friendship",
+    "teachers",
+    "surrender"
+   ],
+   "people": [
+    "sanjaya",
+    "krishna",
+    "arjuna",
+    "dhritarashtra",
+    "duryodhana",
+    "draupadi",
+    "vyasa",
+    "ramanuja"
+   ],
+   "places": [
+    "thirukkolur",
+    "kurukshetra",
+    "hastinapura"
+   ],
+   "works": [
+    "thirukkolur-pen-pillai-rahasyam",
+    "bhagavad-gita",
+    "mahabharata"
+   ]
+  },
+  "955402497604114": {
+   "genre": "culture",
+   "type": "essay",
+   "summary": "Part 30 of the series presents King Janaka as the model of karma yoga, doing his duties without ego or attachment.",
+   "concepts": [
+    "devotion",
+    "surrender",
+    "work",
+    "teachers",
+    "bhakti-literature"
+   ],
+   "people": [
+    "janaka",
+    "sita",
+    "rama",
+    "krishna",
+    "yajnavalkya",
+    "nammalvar",
+    "ramanuja"
+   ],
+   "places": [
+    "thirukkolur",
+    "mithila"
+   ],
+   "works": [
+    "thirukkolur-pen-pillai-rahasyam",
+    "bhagavad-gita",
+    "thiruvaimozhi",
+    "ramayana"
+   ]
+  },
+  "956697930807904": {
+   "genre": "culture",
+   "type": "essay",
+   "summary": "Part 31 of the series narrates Thirumangai Alvar's journey from warrior chief to highway robber for charity to saint, after he bit the Lord's foot to pull off a ring.",
+   "concepts": [
+    "devotion",
+    "bhakti-literature",
+    "marriage",
+    "surrender",
+    "temples",
+    "food"
+   ],
+   "people": [
+    "thirumangai-azhwar",
+    "kumudavalli",
+    "vishnu",
+    "nammalvar",
+    "periyalvar",
+    "andal"
+   ],
+   "places": [
+    "thirukkolur",
+    "thirunaraiyur",
+    "kanchipuram",
+    "thirunindravur",
+    "mamallapuram"
+   ],
+   "works": [
+    "thirukkolur-pen-pillai-rahasyam"
+   ]
+  },
+  "957382217406142": {
+   "genre": "culture",
+   "type": "essay",
+   "summary": "Part 32 of the series describes the many forms in which Adisesha serves Vishnu as umbrella, throne, bed and more.",
+   "concepts": [
+    "devotion",
+    "service",
+    "surrender",
+    "bhakti-literature",
+    "temples"
+   ],
+   "people": [
+    "adisesha",
+    "vishnu",
+    "ramanuja",
+    "poigai-alvar",
+    "alavandar"
+   ],
+   "places": [
+    "thirukkolur"
+   ],
+   "works": [
+    "thirukkolur-pen-pillai-rahasyam",
+    "vishnu-puranam",
+    "nanmugan-thiruvandhadhi",
+    "stotra-ratnam"
+   ]
+  },
+  "958576433953387": {
+   "genre": "stories",
+   "type": "story",
+   "summary": "A short story in which Krishna takes the fierce form of Maha Kali to protect Radha when her husband and his family follow her to catch them.",
+   "concepts": [
+    "storytelling",
+    "devi",
+    "devotion",
+    "women"
+   ],
+   "people": [
+    "radha",
+    "krishna",
+    "kali"
+   ],
+   "places": [
+    "vrindavan",
+    "yamuna"
+   ],
+   "works": [
+    "maha-bhairavi"
+   ]
+  },
+  "959604997183864": {
+   "genre": "culture",
+   "type": "essay",
+   "summary": "Part 33 of the series tells the story of Garuda and how he serves Vishnu as vehicle, flag and companion.",
+   "concepts": [
+    "devotion",
+    "service",
+    "surrender",
+    "bhakti-literature",
+    "temples",
+    "mother"
+   ],
+   "people": [
+    "garuda",
+    "vishnu",
+    "hanuman",
+    "alavandar",
+    "andal",
+    "adisesha",
+    "rama"
+   ],
+   "places": [
+    "thirukkolur"
+   ],
+   "works": [
+    "thirukkolur-pen-pillai-rahasyam",
+    "stotra-ratnam"
+   ]
+  },
+  "960736890404008": {
+   "genre": "culture",
+   "type": "essay",
+   "summary": "Part 34 of the series retells how the singer-devotee Nampaduvan kept his vow to return to a demon and freed him with the merit of one song.",
+   "concepts": [
+    "devotion",
+    "music",
+    "festivals",
+    "surrender",
+    "kindness",
+    "temples"
+   ],
+   "people": [
+    "nampaduvan",
+    "vishnu"
+   ],
+   "places": [
+    "thirukkolur",
+    "thirukkurungudi"
+   ],
+   "works": [
+    "thirukkolur-pen-pillai-rahasyam",
+    "kaisika-mahatmyam",
+    "varaha-puranam"
+   ]
+  },
+  "961592613651769": {
+   "genre": "culture",
+   "type": "essay",
+   "summary": "Part 35 of the series recounts how the first three Alvars met in a narrow passageway on a rainy night and saw the Lord.",
+   "concepts": [
+    "devotion",
+    "bhakti-literature",
+    "poetry",
+    "surrender",
+    "temples"
+   ],
+   "people": [
+    "poigai-alvar",
+    "bhoothathalvar",
+    "peyazhwar",
+    "vishnu"
+   ],
+   "places": [
+    "thirukkolur",
+    "thirukkovilur",
+    "kanchipuram",
+    "mamallapuram"
+   ],
+   "works": [
+    "thirukkolur-pen-pillai-rahasyam"
+   ]
+  },
+  "963272070150490": {
+   "genre": "culture",
+   "type": "essay",
+   "summary": "Part 36 of the Thirukkolur woman's sayings asks whether she has been blessed like Valmiki, who sheltered Sita and raised Rama's two sons.",
+   "concepts": [
+    "devotion",
+    "bhakti-literature",
+    "family",
+    "gratitude"
+   ],
+   "people": [
+    "valmiki",
+    "sita",
+    "rama",
+    "narada"
+   ],
+   "places": [
+    "thirukkolur",
+    "ayodhya"
+   ],
+   "works": [
+    "thirukkolur-pen-pillai-rahasyam",
+    "ramayana",
+    "perumal-thirumozhi"
+   ]
+  },
+  "965059746638389": {
+   "genre": "culture",
+   "type": "essay",
+   "summary": "Part 37 of the series tells how Thondaradippodi Alwar offered Ranganatha two garlands, one of flowers and one of verses.",
+   "concepts": [
+    "devotion",
+    "bhakti-literature",
+    "temples",
+    "poetry",
+    "self-reflection"
+   ],
+   "people": [
+    "thondaradippodi-azhwar",
+    "draupadi"
+   ],
+   "places": [
+    "thirukkolur",
+    "srirangam"
+   ],
+   "works": [
+    "thirukkolur-pen-pillai-rahasyam",
+    "thirumalai",
+    "tiruppalliyezhuchi"
+   ]
+  },
+  "965881689889528": {
+   "genre": "culture",
+   "type": "essay",
+   "summary": "Part 38 of the series recounts how Tirukkachi Nambi fanned and conversed with Varadaraja Perumal, yet learned that a guru's guidance is the path to liberation.",
+   "concepts": [
+    "devotion",
+    "bhakti-literature",
+    "temples",
+    "teachers"
+   ],
+   "people": [
+    "tirukkachi-nambi",
+    "ramanuja",
+    "alavandar",
+    "periya-nambi"
+   ],
+   "places": [
+    "thirukkolur",
+    "kanchipuram",
+    "srirangam",
+    "tirumala",
+    "poonamallee"
+   ],
+   "works": [
+    "thirukkolur-pen-pillai-rahasyam"
+   ]
+  },
+  "967318426412521": {
+   "genre": "stories",
+   "type": "story",
+   "summary": "A short story in which Subhadra, grieving her son's death in the war, confronts her brother Krishna, who vows to protect her unborn grandson.",
+   "concepts": [
+    "grief",
+    "mother",
+    "family",
+    "women"
+   ],
+   "people": [
+    "krishna",
+    "subhadra",
+    "arjuna",
+    "draupadi"
+   ],
+   "places": [
+    "kurukshetra"
+   ],
+   "works": [
+    "bhagavad-gita",
+    "mahabharata"
+   ]
+  },
+  "968408149636882": {
+   "genre": "reflections",
+   "type": "memoir",
+   "summary": "A childhood episode with her grandmother, followed by a remembrance of the grandmother on the anniversary of her passing.",
+   "concepts": [
+    "family",
+    "childhood",
+    "memory",
+    "grief",
+    "gratitude"
+   ],
+   "people": [],
+   "places": [],
+   "works": []
+  },
+  "968834156260948": {
+   "genre": "culture",
+   "type": "essay",
+   "summary": "Part 39 of the series tells how Thiruppan Alwar was carried into the Srirangam sanctum on a sage's shoulders and merged with the deity.",
+   "concepts": [
+    "devotion",
+    "bhakti-literature",
+    "temples",
+    "music",
+    "society"
+   ],
+   "people": [
+    "thiruppanazhwar",
+    "loka-saranga-muni"
+   ],
+   "places": [
+    "thirukkolur",
+    "srirangam",
+    "uraiyur"
+   ],
+   "works": [
+    "thirukkolur-pen-pillai-rahasyam",
+    "amalanadipiran",
+    "nalayira-divya-prabandham"
+   ]
+  },
+  "969896846154679": {
+   "genre": "stories",
+   "type": "story",
+   "summary": "A short story in which a shaven, unadorned Krishna tells Uddhava why he will move his people to Dwaraka and act without attachment to praise or blame.",
+   "concepts": [
+    "spirituality",
+    "work",
+    "society",
+    "self-reflection"
+   ],
+   "people": [
+    "krishna",
+    "uddhava",
+    "balarama",
+    "jarasandha",
+    "kamsa",
+    "rukmini"
+   ],
+   "places": [
+    "mathura",
+    "dwaraka",
+    "vrindavan",
+    "yamuna"
+   ],
+   "works": []
+  },
+  "971019656042398": {
+   "genre": "culture",
+   "type": "essay",
+   "summary": "Part 40 of the series praises Vasishtha, who understood the divine purpose and persuaded Dasharatha to send Rama with Vishvamitra.",
+   "concepts": [
+    "devotion",
+    "teachers",
+    "bhakti-literature"
+   ],
+   "people": [
+    "vasishtha",
+    "vishvamitra",
+    "dasharatha",
+    "rama"
+   ],
+   "places": [
+    "thirukkolur",
+    "ayodhya"
+   ],
+   "works": [
+    "thirukkolur-pen-pillai-rahasyam",
+    "adhyatma-ramayanam",
+    "ramayana"
+   ]
+  },
+  "973018135842550": {
+   "genre": "stories",
+   "type": "story",
+   "summary": "A short story in which the river Yamuna recalls Krishna's childhood deeds to a kadamba tree while longing for his return.",
+   "concepts": [
+    "devotion",
+    "nature",
+    "memory",
+    "storytelling"
+   ],
+   "people": [
+    "krishna",
+    "yashoda",
+    "putana",
+    "kaliya"
+   ],
+   "places": [
+    "vrindavan",
+    "yamuna",
+    "mathura"
+   ],
+   "works": []
+  },
+  "975343055610058": {
+   "genre": "culture",
+   "type": "essay",
+   "summary": "Part 1 of a series on the soul's journey, explaining what happens to breath, mind and body as a person dies.",
+   "concepts": [
+    "death",
+    "spirituality",
+    "health",
+    "self-reflection"
+   ],
+   "people": [
+    "thiruvalluvar",
+    "ramana-maharshi",
+    "nammalvar",
+    "yama",
+    "chitragupta",
+    "patanjali"
+   ],
+   "places": [],
+   "works": [
+    "thirukkural",
+    "kathopanishad",
+    "brihadaranyaka-upanishad",
+    "thiruvaimozhi",
+    "garuda-purana",
+    "naan-yaar"
+   ]
+  },
+  "976207848856912": {
+   "genre": "culture",
+   "type": "essay",
+   "summary": "Part 2 of the series explains the reasons behind funeral and ancestral rites and how karma, heaven and hell are understood.",
+   "concepts": [
+    "death",
+    "tradition",
+    "spirituality",
+    "family"
+   ],
+   "people": [
+    "ramana-maharshi",
+    "kanchi-mahaperiyava"
+   ],
+   "places": [],
+   "works": [
+    "garuda-purana",
+    "brihadaranyaka-upanishad",
+    "aitareya-upanishad",
+    "bhagavata-purana",
+    "yoga-vasistha",
+    "bhagavad-gita"
+   ]
+  },
+  "977279158749781": {
+   "genre": "culture",
+   "type": "story",
+   "summary": "Part 3 of the series retells the Katha Upanishad story of the boy Nachiketa, who asks Yama what happens after death.",
+   "concepts": [
+    "death",
+    "spirituality",
+    "self-reflection",
+    "storytelling"
+   ],
+   "people": [
+    "yama"
+   ],
+   "places": [],
+   "works": [
+    "kathopanishad"
+   ]
+  },
+  "978197851991245": {
+   "genre": "culture",
+   "type": "essay",
+   "summary": "Part 4 of the series discusses karma, ego-death and how realised masters guide their disciples through life and at death, with anecdotes.",
+   "concepts": [
+    "death",
+    "spirituality",
+    "teachers",
+    "devotion"
+   ],
+   "people": [
+    "ramana-maharshi",
+    "ramakrishna-paramahamsa",
+    "swami-vivekananda",
+    "j-krishnamurti",
+    "kanchi-mahaperiyava",
+    "sadhu-om",
+    "swami-saradananda",
+    "yogi-ramsuratkumar"
+   ],
+   "places": [
+    "dakshineswar",
+    "kashi",
+    "kanchipuram",
+    "ramanasramam"
+   ],
+   "works": [
+    "naan-yaar",
+    "sri-ramakrishna-lila-prasanga",
+    "bible"
+   ]
+  },
+  "979268885217475": {
+   "genre": "culture",
+   "type": "essay",
+   "summary": "Part 5 of a series on the soul's journey, explaining how surrender and the death of ego free a person from the fear of death, with a story from Nadadur Ammal's youth.",
+   "concepts": [
+    "death",
+    "spirituality",
+    "surrender",
+    "vaishnavism",
+    "humility",
+    "bhakti-literature"
+   ],
+   "people": [
+    "nadadur-ammal",
+    "engalazhwan",
+    "nammalvar",
+    "pillai-lokacharya",
+    "peyazhwar",
+    "vishnu"
+   ],
+   "places": [
+    "kanchipuram",
+    "srirangam"
+   ],
+   "works": [
+    "paratvadi-panchakam",
+    "thiruvaimozhi",
+    "moondram-thiruvandadhi",
+    "tattva-trayam",
+    "srivachana-bhushanam"
+   ]
+  },
+  "980343398443357": {
+   "genre": "culture",
+   "type": "essay",
+   "summary": "Part 6 of the soul's journey series, explaining verse by verse Nammalvar's description of the joyful welcome a freed soul receives on the way to Vaikuntam.",
+   "concepts": [
+    "death",
+    "spirituality",
+    "bhakti-literature",
+    "vaishnavism",
+    "surrender"
+   ],
+   "people": [
+    "nammalvar",
+    "vishnu"
+   ],
+   "places": [
+    "kumbakonam",
+    "srirangam"
+   ],
+   "works": [
+    "thiruvaimozhi"
+   ]
+  },
+  "981109295033434": {
+   "genre": "culture",
+   "type": "essay",
+   "summary": "The closing part of the soul's journey series, on Nammalvar's last verses crying out for union with God and on how all desire ends only there.",
+   "concepts": [
+    "spirituality",
+    "death",
+    "bhakti-literature",
+    "surrender",
+    "devotion"
+   ],
+   "people": [
+    "nammalvar",
+    "vishnu",
+    "nadadur-ammal"
+   ],
+   "places": [],
+   "works": [
+    "thiruvaimozhi"
+   ]
+  },
+  "982213764922987": {
+   "genre": "culture",
+   "type": "essay",
+   "summary": "Part 41 of the Thirukkolur Pen Pillai series, telling how Kongu Piratti received Ramanuja's sandals and worshipped them until her guru arrived at her door years later.",
+   "concepts": [
+    "devotion",
+    "surrender",
+    "guru",
+    "vaishnavism",
+    "women"
+   ],
+   "people": [
+    "thirukkolur-pen-pillai",
+    "ramanuja",
+    "kongu-piratti"
+   ],
+   "places": [
+    "srirangam",
+    "kollegal",
+    "thirukkolur"
+   ],
+   "works": [
+    "thirukkolur-pen-pillai-rahasyam"
+   ]
+  },
+  "984578261353204": {
+   "genre": "culture",
+   "type": "essay",
+   "summary": "Part 42 of the series, about the poor potter Kurava Nambi whose clay flowers pleased the Lord of Tirumala more than a king's golden ones.",
+   "concepts": [
+    "devotion",
+    "surrender",
+    "humility",
+    "temples",
+    "vaishnavism"
+   ],
+   "people": [
+    "thirukkolur-pen-pillai",
+    "ramanuja",
+    "kurava-nambi",
+    "thondaiman"
+   ],
+   "places": [
+    "tirumala",
+    "puri",
+    "thirukkolur"
+   ],
+   "works": [
+    "thirukkolur-pen-pillai-rahasyam"
+   ]
+  },
+  "984690241342006": {
+   "genre": "events",
+   "type": "announcement",
+   "summary": "Ramya announces her new spiritual series about temples in Kungumam magazine and thanks its editor and publisher.",
+   "concepts": [
+    "writing",
+    "temples",
+    "gratitude",
+    "devotion"
+   ],
+   "people": [
+    "ilango-krishnan",
+    "rm-r-ramesh"
+   ],
+   "places": [
+    "srirangam"
+   ],
+   "works": [
+    "veethigal-pragarangal-sannidhigal",
+    "kungumam"
+   ]
+  },
+  "987379141073116": {
+   "genre": "culture",
+   "type": "essay",
+   "summary": "Part 43 of the series, retelling how Vishnu rushed to save the elephant Gajendra from a crocodile, showing that surrender has no conditions.",
+   "concepts": [
+    "surrender",
+    "devotion",
+    "vaishnavism",
+    "animals",
+    "bhakti-literature"
+   ],
+   "people": [
+    "thirukkolur-pen-pillai",
+    "gajendra",
+    "vishnu",
+    "ramanuja",
+    "nammalvar"
+   ],
+   "places": [],
+   "works": [
+    "thirukkolur-pen-pillai-rahasyam",
+    "vishnu-sahasranamam"
+   ]
+  },
+  "992002920610738": {
+   "genre": "culture",
+   "type": "essay",
+   "summary": "Part 44 of the series, about the hunchbacked woman of Mathura who anointed Krishna with sandal paste and was made straight and beautiful.",
+   "concepts": [
+    "devotion",
+    "surrender",
+    "bhakti-literature",
+    "service"
+   ],
+   "people": [
+    "thirukkolur-pen-pillai",
+    "kubja",
+    "krishna",
+    "balarama",
+    "periyalvar"
+   ],
+   "places": [
+    "mathura",
+    "thirukkolur"
+   ],
+   "works": [
+    "thirukkolur-pen-pillai-rahasyam",
+    "periyalvar-thirumozhi"
+   ]
+  },
+  "997366086741088": {
+   "genre": "culture",
+   "type": "essay",
+   "summary": "Part 45 of the series, about the poor flower seller of Mathura who gave Krishna his garlands and asked only for unfailing devotion.",
+   "concepts": [
+    "devotion",
+    "surrender",
+    "humility",
+    "kindness"
+   ],
+   "people": [
+    "thirukkolur-pen-pillai",
+    "sudama-malakarar",
+    "krishna",
+    "balarama",
+    "periyalvar",
+    "thondaradippodi-azhwar"
+   ],
+   "places": [
+    "mathura"
+   ],
+   "works": [
+    "thirukkolur-pen-pillai-rahasyam"
+   ]
+  },
+  "1000682486409448": {
+   "genre": "stories",
+   "type": "story",
+   "summary": "A short story in which the four horses of Arjuna's chariot witness Krishna's teaching and cosmic form on the battlefield.",
+   "concepts": [
+    "animals",
+    "work",
+    "death"
+   ],
+   "people": [
+    "krishna",
+    "arjuna"
+   ],
+   "places": [
+    "kurukshetra"
+   ],
+   "works": [
+    "mahabharata"
+   ]
+  },
+  "1001645206313176": {
+   "genre": "culture",
+   "type": "essay",
+   "summary": "Part 46 of the series, on Lakshmana's constant service to Rama as a model of devoted surrender.",
+   "concepts": [
+    "surrender",
+    "service",
+    "devotion",
+    "family"
+   ],
+   "people": [
+    "thirukkolur-pen-pillai",
+    "lakshmana",
+    "rama",
+    "ramanuja"
+   ],
+   "places": [
+    "ayodhya"
+   ],
+   "works": [
+    "thirukkolur-pen-pillai-rahasyam",
+    "ramayana"
+   ]
+  },
+  "1003615316116165": {
+   "genre": "stories",
+   "type": "story",
+   "summary": "A story in which Bhishma, hurt by Krishna's coldness, learns on his bed of arrows how his own vows and silence led to the great war.",
+   "concepts": [
+    "work",
+    "self-reflection",
+    "humility"
+   ],
+   "people": [
+    "bhishma",
+    "krishna",
+    "vidura",
+    "duryodhana",
+    "arjuna",
+    "amba"
+   ],
+   "places": [
+    "hastinapura",
+    "kurukshetra"
+   ],
+   "works": [
+    "mahabharata"
+   ]
+  },
+  "1009522258858804": {
+   "genre": "stories",
+   "type": "story",
+   "summary": "A story in which Uddhava asks Krishna about his two mothers and finds Yashoda in Vrindavan raising every child of the village as Krishna.",
+   "concepts": [
+    "mother",
+    "childhood",
+    "family",
+    "memory"
+   ],
+   "people": [
+    "krishna",
+    "uddhava",
+    "yashoda",
+    "devaki",
+    "nandagopan"
+   ],
+   "places": [
+    "dwaraka",
+    "vrindavan",
+    "mathura"
+   ],
+   "works": []
+  },
+  "1010201058790924": {
+   "genre": "books",
+   "type": "tribute",
+   "summary": "Ramya pays tribute to the late Era. Murugan, a senior writer who warmly encouraged her and praised her books.",
+   "concepts": [
+    "writing",
+    "books",
+    "grief",
+    "gratitude",
+    "memory"
+   ],
+   "people": [
+    "era-murugan",
+    "andal"
+   ],
+   "places": [],
+   "works": [
+    "aranganodu-pozhuthugal",
+    "avalum-naanum"
+   ]
+  },
+  "1014215065056190": {
+   "genre": "stories",
+   "type": "story",
+   "summary": "A story about a child bride who glimpses Krishna holding up Govardhana hill just before she dies, and is born again as Meera.",
+   "concepts": [
+    "devotion",
+    "marriage",
+    "women",
+    "childhood"
+   ],
+   "people": [
+    "meera",
+    "krishna"
+   ],
+   "places": [
+    "vrindavan",
+    "mewar"
+   ],
+   "works": [
+    "mere-to-giridhar-gopal"
+   ]
+  },
+  "1022242487586781": {
+   "genre": "reflections",
+   "type": "tribute",
+   "summary": "A birthday tribute to Sumathi, a writer who has championed Ramya's work more than anyone else.",
+   "concepts": [
+    "friendship",
+    "gratitude",
+    "writing",
+    "women"
+   ],
+   "people": [
+    "k-sumathi"
+   ],
+   "places": [],
+   "works": []
+  },
+  "1025123753965321": {
+   "genre": "culture",
+   "type": "essay",
+   "summary": "Part 47 of the series, contrasting Lakshmana's active service with Bharata's quiet surrender in ruling Ayodhya on behalf of Rama's sandals.",
+   "concepts": [
+    "surrender",
+    "service",
+    "devotion",
+    "family"
+   ],
+   "people": [
+    "thirukkolur-pen-pillai",
+    "bharata",
+    "rama",
+    "lakshmana",
+    "periyalvar"
+   ],
+   "places": [
+    "ayodhya",
+    "srirangam"
+   ],
+   "works": [
+    "thirukkolur-pen-pillai-rahasyam",
+    "periyalvar-thirumozhi",
+    "ramayana"
+   ]
+  },
+  "1029232790221084": {
+   "genre": "culture",
+   "type": "essay",
+   "summary": "Part 48 of the Thirukkolur Pen Pillai series retells Guhan's love for Rama and his ferrying him across the Ganges, likening him to the acharyas who unite souls with God.",
+   "concepts": [
+    "devotion",
+    "vaishnavism",
+    "friendship",
+    "humility",
+    "teachers"
+   ],
+   "people": [
+    "thirukkolur-pen-pillai",
+    "guhan",
+    "rama",
+    "lakshmana",
+    "bharata",
+    "ramanuja"
+   ],
+   "places": [
+    "thirukkolur",
+    "ganges",
+    "sringiverapura"
+   ],
+   "works": [
+    "thirukkolur-pen-pillai-rahasyam",
+    "ramayana"
+   ]
+  },
+  "1036745339469829": {
+   "genre": "stories",
+   "type": "story",
+   "summary": "A story in which a mysterious new gopi joins Krishna's autumn full-moon Rasa dance, stirring the other gopis' possessiveness, and turns out to be Shiva in disguise.",
+   "concepts": [
+    "devotion",
+    "art",
+    "music",
+    "humility"
+   ],
+   "people": [
+    "krishna",
+    "shiva"
+   ],
+   "places": [
+    "vrindavan",
+    "yamuna"
+   ],
+   "works": []
+  },
+  "1040424799101883": {
+   "genre": "culture",
+   "type": "essay",
+   "summary": "Part 49 of the series recounts Jatayu's fight with Ravana to save Sita and reads it as sharpened intellect defending the soul against the unruly senses.",
+   "concepts": [
+    "devotion",
+    "vaishnavism",
+    "self-reflection",
+    "humility",
+    "animals"
+   ],
+   "people": [
+    "thirukkolur-pen-pillai",
+    "jatayu",
+    "sampati",
+    "rama",
+    "sita",
+    "ravana",
+    "dasharatha",
+    "ramanuja"
+   ],
+   "places": [
+    "thirukkolur",
+    "panchavati",
+    "lanka"
+   ],
+   "works": [
+    "thirukkolur-pen-pillai-rahasyam",
+    "ramayana"
+   ]
+  },
+  "1048149938329369": {
+   "genre": "culture",
+   "type": "essay",
+   "summary": "Part 50 of the series tells of Vibhishana's surrender to Rama and reflects that true surrender quietly frees a soul from fear.",
+   "concepts": [
+    "devotion",
+    "surrender",
+    "vaishnavism",
+    "humility",
+    "teachers"
+   ],
+   "people": [
+    "thirukkolur-pen-pillai",
+    "vibhishana",
+    "rama",
+    "ravana",
+    "hanuman",
+    "sugriva",
+    "periyalvar",
+    "ramanuja"
+   ],
+   "places": [
+    "thirukkolur",
+    "lanka"
+   ],
+   "works": [
+    "thirukkolur-pen-pillai-rahasyam",
+    "ramayana"
+   ]
+  },
+  "1051627224648307": {
+   "genre": "culture",
+   "type": "essay",
+   "summary": "Part 51 of the series tells how Shabari, trusting her teacher's word, waited from youth to old age to welcome Rama with sweet fruits.",
+   "concepts": [
+    "devotion",
+    "teachers",
+    "women",
+    "health",
+    "humility"
+   ],
+   "people": [
+    "thirukkolur-pen-pillai",
+    "shabari",
+    "matanga",
+    "rama",
+    "lakshmana",
+    "thiruppanazhwar"
+   ],
+   "places": [
+    "thirukkolur",
+    "rishyamukha",
+    "pampa"
+   ],
+   "works": [
+    "thirukkolur-pen-pillai-rahasyam",
+    "ramayana"
+   ]
+  },
+  "1067785726365790": {
+   "genre": "events",
+   "type": "announcement",
+   "summary": "Ramya invites readers to her book Annaiyaai Aththanaai, published by Zero Degree, about the grace and spiritual path of the acharyas with reflections from J. Krishnamurti.",
+   "concepts": [
+    "books",
+    "writing",
+    "teachers",
+    "devotion",
+    "vaishnavism"
+   ],
+   "people": [
+    "j-krishnamurti"
+   ],
+   "places": [],
+   "works": [
+    "annaiyaai-aththanaai"
+   ]
+  }
+ }
+}

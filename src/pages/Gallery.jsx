@@ -1,9 +1,11 @@
-import { useEffect, useState } from 'react';
-import { Link } from 'react-router-dom';
+import { useEffect, useRef, useState } from 'react';
+import { Link, useSearchParams } from 'react-router-dom';
+import Pager from '../components/Pager.jsx';
 import PageHero from '../components/PageHero.jsx';
 import { GalleryItem } from '../components/Lightbox.jsx';
 import usePageMeta from '../hooks/usePageMeta.js';
-import { content } from '../lib/api.js';
+import { archive, loadCatalogue } from '../lib/archive.js';
+import { picturePage, pageCount } from '../data/archive.js';
 import { formatDate } from './Blog.jsx';
 
 const IMAGES = [
@@ -21,18 +23,32 @@ const IMAGES = [
 
 const PAGE_SIZE = 24;
 
-// Pictures of published posts only (drafts never reach the public list), newest post first.
-const postPictures = (posts) =>
-  posts.flatMap((p) => (p.images || (p.cover ? [p.cover] : [])).map((src, i) => ({ key: `${p.slug}:${i}`, src, post: p })));
-
 export default function Gallery() {
-  const [pictures, setPictures] = useState([]);
-  const [count, setCount] = useState(PAGE_SIZE);
+  const [params, setParams] = useSearchParams();
+  const page = Number(params.get('page')) || 1;
+  const [catalogue, setCatalogue] = useState(null);
+  const [view, setView] = useState(null);
+  const top = useRef(null);
 
   useEffect(() => {
     // The portraits above stand on their own, so a failure here just leaves this section out.
-    content.posts().then((posts) => setPictures(postPictures(posts))).catch(() => {});
+    loadCatalogue().then(setCatalogue).catch(() => {});
   }, []);
+
+  // Pictures of published posts only (drafts never reach either list), one page at a time.
+  useEffect(() => {
+    if (!catalogue) return undefined;
+    let live = true;
+    picturePage({ ...catalogue, page, size: PAGE_SIZE, loadMonth: archive.month })
+      .then((v) => live && setView(v))
+      .catch(() => {});
+    return () => { live = false; };
+  }, [catalogue, page]);
+
+  const turn = (n) => {
+    setParams(n === 1 ? {} : { page: n }, { replace: true });
+    top.current?.scrollIntoView({ behavior: 'smooth' });
+  };
 
   usePageMeta({
     title: 'Gallery — Ramya Vasudevan',
@@ -59,8 +75,8 @@ export default function Gallery() {
         </div>
       </section>
 
-      {pictures.length > 0 && (
-        <section className="section shell">
+      {view?.total > 0 && (
+        <section className="section shell" ref={top}>
           <div className="section-head">
             <div>
               <p className="section-kicker">From the blog</p>
@@ -68,10 +84,11 @@ export default function Gallery() {
             </div>
           </div>
           <div className="gallery-grid post-pictures">
-            {pictures.slice(0, count).map(({ key, src, post }) => (
+            {view.items.map(({ key, src, thumb, post }) => (
               <GalleryItem
                 key={key}
-                src={src}
+                src={thumb}
+                full={src}
                 alt={`Picture from “${post.title}”`}
                 caption={`${post.title} · ${formatDate(post.date)}`}
                 label={post.title}
@@ -80,11 +97,7 @@ export default function Gallery() {
               />
             ))}
           </div>
-          {pictures.length > count && (
-            <div className="actions">
-              <button type="button" className="button" onClick={() => setCount((c) => c + PAGE_SIZE)}>Show more pictures</button>
-            </div>
-          )}
+          <Pager page={view.page} pages={pageCount(view.total, PAGE_SIZE)} onPage={turn} label="Pages of pictures" />
         </section>
       )}
     </>

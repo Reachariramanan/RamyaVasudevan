@@ -6,6 +6,7 @@ import path from 'node:path';
 import { route, send, allow, siteOrigin, HttpError } from '../_lib/http.js';
 import { getIndex, readPublished } from '../_lib/store.js';
 import { isLive, isValidSlug } from '../_lib/posts.js';
+import { isArchiveSlug } from '../../src/data/archive.js';
 import { injectPostMeta, buildSitemap } from '../_lib/seo.js';
 
 const CACHE = 'public, s-maxage=60, stale-while-revalidate=300';
@@ -23,21 +24,46 @@ async function appShell(req) {
   return r.text();
 }
 
+// Imported posts are static files; the server only needs their titles and pictures:
+// { "fb-123": [title, description, image, date] }.
+async function archiveSeo(req) {
+  try {
+    return JSON.parse(await readFile(path.join(process.cwd(), 'dist', 'archive', 'seo.json'), 'utf8'));
+  } catch {
+    try {
+      const r = await fetch(`https://${req.headers['x-forwarded-host'] || req.headers.host}/archive/seo.json`);
+      return await r.json();
+    } catch {
+      return {};
+    }
+  }
+}
+
 export default route(async (req, res) => {
   allow(req, ['GET', 'HEAD']);
   const origin = siteOrigin(req);
 
   if (req.query.kind === 'sitemap') {
     const posts = (await getIndex()).filter((p) => isLive(p));
+    const saved = Object.entries(await archiveSeo(req)).map(([slug, [, , , date]]) => ({ slug, date }));
     res.statusCode = 200;
     res.setHeader('Content-Type', 'application/xml; charset=utf-8');
     res.setHeader('Cache-Control', CACHE);
-    return res.end(buildSitemap(origin, posts));
+    return res.end(buildSitemap(origin, [...posts, ...saved]));
   }
 
   if (req.query.kind === 'post') {
     const slug = String(req.query.slug || '');
     const shell = await appShell(req);
+    if (isArchiveSlug(slug)) {
+      const found = (await archiveSeo(req))[slug];
+      res.setHeader('Content-Type', 'text/html; charset=utf-8');
+      res.statusCode = found ? 200 : 404;
+      res.setHeader('Cache-Control', found ? CACHE : 'no-store');
+      if (!found) return res.end(shell);
+      const [title, description, image] = found;
+      return res.end(injectPostMeta(shell, { origin, slug, title, description, image }));
+    }
     const entry = isValidSlug(slug) ? (await getIndex()).find((p) => p.slug === slug) : null;
     const post = entry && isLive(entry) ? await readPublished(slug) : null;
 

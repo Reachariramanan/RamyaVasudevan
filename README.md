@@ -23,24 +23,30 @@ npm run preview   # serve the build locally
 
 Vercel auto-detects Vite: build command `npm run build`, output `dist`. Every push to `main` deploys.
 
-## Importing posts (scrapers)
+## Posts from social media (the archive)
 
-New posts from Ramya's social pages arrive as **drafts** at `/admin`, in a "From Facebook" group. Choose a genre, then publish; the post shows its source and a link to the original. Genres are listed in `src/data/genres.js`. Pictures from published posts also appear on the Gallery page (for posts published before this, press **Rebuild blog list** in `/admin` → Look & backup).
+Ramya's public Facebook posts appear on the blog from static files in `public/archive/`, so they cost no Blob storage or operations. Posts written in `/admin` are mixed in by date. The blog shows 12 posts and the gallery 24 pictures at a time, and a month's file is downloaded only when a page needs it.
 
-Run these on the PC that holds the Facebook sign-in (needs Google Chrome and `.env.local`).
+To add what is new, on the PC that holds the Facebook sign-in (needs Google Chrome):
 
 ```bash
 npm run scrape:fb -- --login              # once: sign in yourself in the window that opens
 npm run scrape:fb -- --dry-run --limit 5  # look, save nothing
-npm run scrape                            # import what is new into the dev/ test area
-npm run scrape -- --live                  # import what is new into the real site
-npm run scrape:fb -- --full --live        # walk the whole history
-npm run scrape:fb -- --saved --live       # import what was already read, without opening Facebook
-npm run scrape:fb -- --local --full       # save to scrapers/fb/data on this PC only; nothing goes to the server
+npm run scrape                            # save what is new and rebuild public/archive
+git add public/archive scrapers/knowledge && git commit -m "New posts" && git push   # goes live
+npm run scrape:fb -- --full               # walk the whole history again
+npm run archive                           # rebuild only, after editing the knowledge file
 ```
 
-- Only her own posts marked **Public** are read. Short posts (under 80 characters) and reshares without her own words are recorded but get no draft.
-- What was found is kept in Blob under `scraped/`. A post imports once: deleting its draft is final, and later edits on Facebook are reported but never overwrite the draft.
+- **Genres and tags** are in `scrapers/knowledge/fb.json`, one entry per post. Change them there, or add `"hidden": true` to take a post off the site, then run `npm run archive`, commit and push.
+- New posts are tagged by matching words and marked `"auto": true`. To have them read properly, ask Claude Code to categorise them following `scrapers/knowledge/INSTRUCTIONS.md`.
+- Only her own posts marked **Public** are read. Posts under 80 characters and reshares without her own words are left off the blog. Videos are not saved; the post links to the original.
+- **This repository is public:** everything in `public/archive/` can be downloaded by anyone and stays in Git history after it is removed.
+- Archive posts cannot be edited in `/admin`. The older draft route (`npm run scrape -- --drafts [--live]`) still exists; do not use it for posts that are already in the archive, or they appear twice.
 - Facebook's terms prohibit unapproved automated collection, and the signed-in account could be restricted. The scraper stops at sign-in or security-check pages. If Facebook changes its page format, the run fails and saves the raw data for repairing `scrapers/fb/parse.mjs`.
 - The sign-in is stored in `%LOCALAPPDATA%\ramya-scraper`, never in this repository.
-- A new source is a folder in `scrapers/` exporting `source`, `platform`, `login` and `fetchPosts`, plus one line each in `scrapers/run.mjs` and `src/data/sources.js`.
+- A new source is a folder in `scrapers/` exporting `source`, `platform`, `login` and `fetchPosts`, plus one line each in `scrapers/run.mjs` and `src/data/sources.js`. The archive builder currently handles Facebook only.
+
+## Versions
+
+`versions/v1` to `v3` hold earlier versions on this PC only. Version 3 is also the Git tag `v3.0.0`.
