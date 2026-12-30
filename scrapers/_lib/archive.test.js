@@ -49,6 +49,18 @@ describe('buildArchive', () => {
     expect(read('search.json').rows[0][3]).toContain('கல்கி');
   });
 
+  it('orders a series by part number and links neighbours', async () => {
+    const knowledge = knowledgeFor(['100001', '100002']);
+    knowledge.series = { walk: { ta: 'நடை', en: 'The Walk', match: [] } };
+    Object.assign(knowledge.posts['100001'], { series: 'walk', part: 2 }); // posted first, numbered second
+    Object.assign(knowledge.posts['100002'], { series: 'walk', part: 1 });
+    await build(posts, knowledge);
+    expect(read('series.json').walk.map((ref) => ref.split(':')[1])).toEqual(['fb-100002', 'fb-100001']);
+    expect(read('manifest.json').series[0]).toMatchObject({ id: 'walk', count: 2 });
+    expect(read('posts/fb-100002.json').series).toMatchObject({ prev: null, next: { slug: 'fb-100001', part: 2 } });
+    expect(read('posts/fb-100002.json').related).toEqual([]);
+  });
+
   it('changes nothing when run again', async () => {
     const knowledge = knowledgeFor(['100001', '100002']);
     await build(posts, knowledge);

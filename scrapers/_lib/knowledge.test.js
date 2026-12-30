@@ -1,5 +1,5 @@
 import { describe, it, expect } from 'vitest';
-import { mergeBatches, validateKnowledge, autoTag } from './knowledge.mjs';
+import { mergeBatches, validateKnowledge, autoTag, findSeries } from './knowledge.mjs';
 
 const batch = {
   labels: {
@@ -42,5 +42,16 @@ describe('autoTag', () => {
   });
   it('does not match inside another English word', () => {
     expect(autoTag('a bookshelf and some spreadingness', labels).concepts).toEqual([]);
+  });
+});
+
+describe('findSeries', () => {
+  const series = { kolur: { match: ['திருக்கோளூர் பெண் பிள்ளை'] }, suki: { match: ['சுகி'] } };
+  it('reads the part number whatever the spacing and punctuation', () => {
+    expect(findSeries('திருக்கோளூர் பெண்பிள்ளை ரகசியம் - 51', series)).toEqual({ series: 'kolur', part: 51 });
+    expect(findSeries('*சுகி* …-18', series)).toEqual({ series: 'suki', part: 18 });
+  });
+  it('needs a number beside the name', () => {
+    expect(findSeries('சுகி வந்தாள்', series)).toEqual({});
   });
 });

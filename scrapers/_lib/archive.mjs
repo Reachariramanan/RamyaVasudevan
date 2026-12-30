@@ -4,6 +4,7 @@
 //   public/archive/posts/fb-<id>.json     one post in full. These are also the durable store:
 //                                         a post stays even if this PC's saved copy is lost.
 //   public/archive/search.json            what search and tag filters need
+//   public/archive/series.json            the playlists: parts of each serial, in order
 //   public/archive/seo.json               link previews and sitemap (read by the server)
 //   public/archive/img/<hash>.*           pictures, each stored once
 // Files are rewritten only when they change, so an update adds little to Git history.
@@ -100,8 +101,9 @@ const tagKeys = (entry) => TAG_KINDS.flatMap((kind) => (entry[kind] || []).map((
 /** The three posts sharing the most tags; a shared person or book says more than a shared theme. */
 function relatedTo(record, all, keysOf) {
   const mine = keysOf.get(record.slug);
+  // Parts of its own series are already linked as previous and next, so suggest something else.
   return all
-    .filter((other) => other !== record)
+    .filter((other) => other !== record && !(record.meta.series && other.meta.series?.id === record.meta.series.id))
     .map((other) => {
       const shared = keysOf.get(other.slug).filter((k) => mine.includes(k));
       const score = shared.reduce((sum, k) => sum + (k.startsWith('concepts:') ? 1 : 3), 0);
@@ -137,7 +139,7 @@ export async function buildArchive({ posts, knowledge, outDir, pictureFile, conv
     if (skipReason(post) || knowledge.posts[post.id]?.hidden) continue;
     records.set(slug, await recordFor(post, records.get(slug), { pictureFile, imgDir, convert, stored, warnings }));
     if (!knowledge.posts[post.id]) {
-      knowledge.posts[post.id] = autoTag(post.text, knowledge.labels);
+      knowledge.posts[post.id] = autoTag(post.text, knowledge.labels, knowledge.series);
       autoTagged.push(post.url);
     }
   }
@@ -156,7 +158,28 @@ export async function buildArchive({ posts, knowledge, outDir, pictureFile, conv
     record.meta.type = entry.type;
     record.meta.summary = entry.summary;
     record.meta.topics = tagKeys(entry).map((key) => ({ key, ...label(key) }));
+    const series = knowledge.series?.[entry.series];
+    if (series) record.meta.series = { id: entry.series, ta: series.ta, en: series.en, part: entry.part };
+    else delete record.meta.series;
+    delete record.series;
   }
+
+  // Playlists: parts in the order she numbered them, with each post linked to its neighbours.
+  const playlists = new Map();
+  for (const record of all) {
+    if (!record.meta.series) continue;
+    const { id } = record.meta.series;
+    if (!playlists.has(id)) playlists.set(id, []);
+    playlists.get(id).push(record);
+  }
+  for (const parts of playlists.values()) {
+    parts.sort((a, b) => a.meta.series.part - b.meta.series.part || newestFirst(b.meta, a.meta));
+    const link = (r) => (r ? { slug: r.slug, title: r.meta.title, part: r.meta.series.part } : null);
+    parts.forEach((record, i) => { record.series = { count: parts.length, prev: link(parts[i - 1]), next: link(parts[i + 1]) }; });
+  }
+  // The series with the newest part comes first.
+  const latest = (parts) => Math.max(...parts.map((r) => Date.parse(r.meta.date)));
+  const ordered = [...playlists].sort((a, b) => latest(b[1]) - latest(a[1]));
   for (const record of all) record.related = relatedTo(record, all, keysOf);
 
   let written = 0;
@@ -176,6 +199,7 @@ export async function buildArchive({ posts, knowledge, outDir, pictureFile, conv
       excerpt: meta.excerpt,
       cover: images[0]?.thumb || '',
       minutes: meta.minutes,
+      ...(meta.series ? { series: { id: meta.series.id, ta: meta.series.ta, part: meta.series.part } } : {}),
       images: images.map(({ src, thumb }) => ({ src, thumb })),
     });
   }
@@ -198,7 +222,17 @@ export async function buildArchive({ posts, knowledge, outDir, pictureFile, conv
       genres: list.reduce((acc, p) => ({ ...acc, [p.genre]: (acc[p.genre] || 0) + 1 }), {}),
     })),
     tags: top,
+    series: ordered.map(([id, parts]) => ({
+      id,
+      ta: knowledge.series[id].ta,
+      en: knowledge.series[id].en,
+      about: knowledge.series[id].about || '',
+      count: parts.length,
+      cover: parts.find((r) => r.images.length)?.images[0].thumb || '',
+    })),
   });
+
+  write(join(outDir, 'series.json'), Object.fromEntries(ordered.map(([id, parts]) => [id, parts.map((r) => refOf(r.meta.date, r.slug))])));
 
   write(join(outDir, 'search.json'), {
     labels: Object.fromEntries(Object.keys(counts).sort().map((key) => [key, [label(key).en, label(key).ta]])),
@@ -206,7 +240,7 @@ export async function buildArchive({ posts, knowledge, outDir, pictureFile, conv
       refOf(meta.date, slug),
       meta.genre,
       keysOf.get(slug),
-      fold([meta.title, meta.excerpt, meta.summary, ...meta.topics.flatMap((t) => [t.en, t.ta])].join(' ')),
+      fold([meta.title, meta.excerpt, meta.summary, meta.series?.ta, meta.series?.en, ...meta.topics.flatMap((t) => [t.en, t.ta])].join(' ')),
     ]),
   });
 

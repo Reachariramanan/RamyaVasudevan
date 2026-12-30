@@ -1,6 +1,7 @@
 // The knowledge graph of the archive, in scrapers/knowledge/<source>.json:
 //   labels.<kind>.<id> = { en, ta }                       the tags (concepts, people, places, works)
-//   posts.<postId>     = { genre, type, concepts: [ids], people, places, works, summary }
+//   posts.<postId>     = { genre, type, concepts: [ids], people, places, works, summary, series, part }
+//   series.<id>        = { ta, en, about, match: [words that open each part] }  (the playlists)
 // Edit a post's entry to change its genre or tags; add "hidden": true to take it off the site.
 // Subagents write it (see INSTRUCTIONS.md beside it); posts they have not seen are tagged here
 // by matching words, and marked "auto": true.
@@ -10,7 +11,7 @@ import { TAG_KINDS, fold } from '../../src/data/archive.js';
 const ID_RE = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
 const LIMITS = { concepts: 7, people: 8, places: 5, works: 6 };
 
-export const emptyKnowledge = () => ({ labels: Object.fromEntries(TAG_KINDS.map((k) => [k, {}])), posts: {} });
+export const emptyKnowledge = () => ({ labels: Object.fromEntries(TAG_KINDS.map((k) => [k, {}])), series: {}, posts: {} });
 
 /**
  * Join the subagents' batch files. `aliases` maps "kind:id" to the id it should become, or to ""
@@ -64,6 +65,8 @@ export function validateKnowledge(knowledge, ids) {
     else if (!isGenre(entry.genre)) problems.push(`${id}: unknown genre "${entry.genre}"`);
   }
   for (const [id, entry] of Object.entries(knowledge.posts)) {
+    if (entry.series && !knowledge.series?.[entry.series]) problems.push(`${id}: unknown series "${entry.series}"`);
+    if (entry.series && !Number.isFinite(entry.part)) problems.push(`${id}: series without a part number`);
     for (const kind of TAG_KINDS) {
       for (const tag of entry[kind] || []) {
         if (!knowledge.labels[kind]?.[tag]) problems.push(`${id}: no label for ${kind} "${tag}"`);
@@ -83,8 +86,24 @@ const GENRE_HINTS = [
 
 const escapeRe = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
 
+/**
+ * A new part of a serial: the series name near the start, then its number. Punctuation and spacing
+ * inside the name vary between parts, so only the letters have to line up.
+ */
+export function findSeries(text, series = {}) {
+  const opening = String(text || '').normalize('NFC').slice(0, 200);
+  for (const [id, { match = [] }] of Object.entries(series)) {
+    for (const name of match) {
+      const words = name.normalize('NFC').split(/\s+/).map(escapeRe).join('[^\\p{L}\\p{M}\\p{N}]*');
+      const found = opening.match(new RegExp(`${words}[^0-9]{0,40}?([0-9]{1,3})`, 'iu'));
+      if (found) return { series: id, part: Number(found[1]) };
+    }
+  }
+  return {};
+}
+
 /** Word matching against the labels already in use: a stand-in until subagents read the post. */
-export function autoTag(text, labels) {
+export function autoTag(text, labels, series) {
   const haystack = fold(text);
   const out = { genre: 'other', type: 'note', summary: '', auto: true };
   for (const kind of TAG_KINDS) {
@@ -101,5 +120,5 @@ export function autoTag(text, labels) {
       .map(([id]) => id);
   }
   out.genre = GENRE_HINTS.find(([, ids]) => ids.some((id) => out.concepts.includes(id)))?.[0] || 'other';
-  return out;
+  return { ...out, ...findSeries(text, series) };
 }

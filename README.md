@@ -38,6 +38,7 @@ npm run scrape:fb -- --full               # walk the whole history again
 npm run archive                           # rebuild only, after editing the knowledge file
 ```
 
+- **Series** (the playlists) are in the same file: `series` names each one, and a post's `series` and `part` place it. New parts are recognised from the series name and number at the start.
 - **Genres and tags** are in `scrapers/knowledge/fb.json`, one entry per post. Change them there, or add `"hidden": true` to take a post off the site, then run `npm run archive`, commit and push.
 - New posts are tagged by matching words and marked `"auto": true`. To have them read properly, ask Claude Code to categorise them following `scrapers/knowledge/INSTRUCTIONS.md`.
 - Only her own posts marked **Public** are read. Posts under 80 characters and reshares without her own words are left off the blog. Videos are not saved; the post links to the original.

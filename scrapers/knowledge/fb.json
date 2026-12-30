@@ -1959,7 +1959,9 @@
     "bhagavata-purana",
     "ramayana",
     "mahabharata"
-   ]
+   ],
+   "series": "endrendrum-anbudan",
+   "part": 20
   },
   "618446994633001": {
    "genre": "culture",
@@ -2037,7 +2039,9 @@
     "ramayana",
     "mahabharata",
     "bhagavata-purana"
-   ]
+   ],
+   "series": "endrendrum-anbudan",
+   "part": 21
   },
   "620785147732519": {
    "genre": "reflections",
@@ -2062,7 +2066,9 @@
    "works": [
     "ramayana",
     "mahabharata"
-   ]
+   ],
+   "series": "endrendrum-anbudan",
+   "part": 22
   },
   "621618434315857": {
    "genre": "reflections",
@@ -2089,7 +2095,9 @@
     "mahabharata",
     "bhagavad-gita",
     "bhagavata-purana"
-   ]
+   ],
+   "series": "endrendrum-anbudan",
+   "part": 23
   },
   "622091844268516": {
    "genre": "stories",
@@ -2110,7 +2118,9 @@
    "places": [
     "srivilliputhur"
    ],
-   "works": []
+   "works": [],
+   "series": "avalum-naanum",
+   "part": 1
   },
   "622896287521405": {
    "genre": "stories",
@@ -2134,7 +2144,9 @@
     "srivilliputhur",
     "madurai"
    ],
-   "works": []
+   "works": [],
+   "series": "avalum-naanum",
+   "part": 2
   },
   "623722254105475": {
    "genre": "stories",
@@ -2159,7 +2171,9 @@
    ],
    "works": [
     "thiruppallandu"
-   ]
+   ],
+   "series": "avalum-naanum",
+   "part": 3
   },
   "624543454023355": {
    "genre": "stories",
@@ -2184,7 +2198,9 @@
    ],
    "works": [
     "bhagavata-purana"
-   ]
+   ],
+   "series": "avalum-naanum",
+   "part": 4
   },
   "625366413941059": {
    "genre": "stories",
@@ -2208,7 +2224,9 @@
    ],
    "works": [
     "bhagavad-gita"
-   ]
+   ],
+   "series": "avalum-naanum",
+   "part": 5
   },
   "626187540525613": {
    "genre": "stories",
@@ -2233,7 +2251,9 @@
    "places": [
     "srivilliputhur"
    ],
-   "works": []
+   "works": [],
+   "series": "avalum-naanum",
+   "part": 6
   },
   "627004810443886": {
    "genre": "stories",
@@ -2256,7 +2276,9 @@
    "places": [
     "srivilliputhur"
    ],
-   "works": []
+   "works": [],
+   "series": "avalum-naanum",
+   "part": 7
   },
   "627888447022189": {
    "genre": "stories",
@@ -2282,7 +2304,9 @@
    ],
    "works": [
     "thiruppavai"
-   ]
+   ],
+   "series": "avalum-naanum",
+   "part": 8
   },
   "628729440271423": {
    "genre": "stories",
@@ -2308,7 +2332,9 @@
    ],
    "works": [
     "bhagavata-purana"
-   ]
+   ],
+   "series": "avalum-naanum",
+   "part": 9
   },
   "629514953526205": {
    "genre": "stories",
@@ -2332,7 +2358,9 @@
    "places": [
     "srivilliputhur"
    ],
-   "works": []
+   "works": [],
+   "series": "avalum-naanum",
+   "part": 10
   },
   "630314410112926": {
    "genre": "stories",
@@ -2353,7 +2381,9 @@
    "places": [
     "srivilliputhur"
    ],
-   "works": []
+   "works": [],
+   "series": "avalum-naanum",
+   "part": 11
   },
   "631334523344248": {
    "genre": "stories",
@@ -2378,7 +2408,9 @@
    "places": [
     "srivilliputhur"
    ],
-   "works": []
+   "works": [],
+   "series": "avalum-naanum",
+   "part": 12
   },
   "632166333261067": {
    "genre": "stories",
@@ -2402,7 +2434,9 @@
     "srivilliputhur",
     "tirumala"
    ],
-   "works": []
+   "works": [],
+   "series": "avalum-naanum",
+   "part": 13
   },
   "633269009817466": {
    "genre": "stories",
@@ -2424,7 +2458,9 @@
    "places": [
     "srivilliputhur"
    ],
-   "works": []
+   "works": [],
+   "series": "avalum-naanum",
+   "part": 14
   },
   "634097486401285": {
    "genre": "stories",
@@ -2449,7 +2485,9 @@
    ],
    "works": [
     "hayagriva-stotram"
-   ]
+   ],
+   "series": "avalum-naanum",
+   "part": 15
   },
   "634964396314594": {
    "genre": "stories",
@@ -2471,7 +2509,9 @@
     "vishnu"
    ],
    "places": [],
-   "works": []
+   "works": [],
+   "series": "avalum-naanum",
+   "part": 16
   },
   "635750169569350": {
    "genre": "stories",
@@ -2494,7 +2534,9 @@
     "vishnu"
    ],
    "places": [],
-   "works": []
+   "works": [],
+   "series": "avalum-naanum",
+   "part": 17
   },
   "636563079488059": {
    "genre": "stories",
@@ -2516,7 +2558,9 @@
     "lakshmi"
    ],
    "places": [],
-   "works": []
+   "works": [],
+   "series": "avalum-naanum",
+   "part": 18
   },
   "637432242734476": {
    "genre": "stories",
@@ -2539,7 +2583,9 @@
    "works": [
     "kunti-stuti",
     "mahabharata"
-   ]
+   ],
+   "series": "avalum-naanum",
+   "part": 19
   },
   "638339279310439": {
    "genre": "stories",
@@ -2563,7 +2609,9 @@
     "srivilliputhur",
     "gokulam"
    ],
-   "works": []
+   "works": [],
+   "series": "avalum-naanum",
+   "part": 20
   },
   "639129742564726": {
    "genre": "stories",
@@ -2589,7 +2637,9 @@
    ],
    "works": [
     "bhagavad-gita"
-   ]
+   ],
+   "series": "avalum-naanum",
+   "part": 21
   },
   "639905919153775": {
    "genre": "stories",
@@ -2619,7 +2669,9 @@
     "bhagavata-purana",
     "ramayana",
     "periyalvar-thirumozhi"
-   ]
+   ],
+   "series": "avalum-naanum",
+   "part": 22
   },
   "640750942402606": {
    "genre": "stories",
@@ -2647,7 +2699,9 @@
     "ramayana",
     "periyalvar-thirumozhi",
     "poonthalir"
-   ]
+   ],
+   "series": "avalum-naanum",
+   "part": 23
   },
   "641438452333855": {
    "genre": "stories",
@@ -2670,7 +2724,9 @@
    "places": [],
    "works": [
     "periyalvar-thirumozhi"
-   ]
+   ],
+   "series": "avalum-naanum",
+   "part": 24
   },
   "642331985577835": {
    "genre": "stories",
@@ -2693,7 +2749,9 @@
    "places": [],
    "works": [
     "prahlada-stuti"
-   ]
+   ],
+   "series": "avalum-naanum",
+   "part": 25
   },
   "643077852169915": {
    "genre": "stories",
@@ -2720,7 +2778,9 @@
    ],
    "works": [
     "periyalvar-thirumozhi"
-   ]
+   ],
+   "series": "avalum-naanum",
+   "part": 26
   },
   "643447222132978": {
    "genre": "events",
@@ -2759,7 +2819,9 @@
     "vidarbha",
     "dwaraka"
    ],
-   "works": []
+   "works": [],
+   "series": "avalum-naanum",
+   "part": 27
   },
   "644759642001736": {
    "genre": "stories",
@@ -2784,7 +2846,9 @@
    ],
    "works": [
     "periyalvar-thirumozhi"
-   ]
+   ],
+   "series": "avalum-naanum",
+   "part": 28
   },
   "645590855251948": {
    "genre": "stories",
@@ -2807,7 +2871,9 @@
     "srivilliputhur",
     "narmada"
    ],
-   "works": []
+   "works": [],
+   "series": "avalum-naanum",
+   "part": 29
   },
   "646457525165281": {
    "genre": "stories",
@@ -2829,7 +2895,9 @@
    "places": [],
    "works": [
     "thiruppallandu"
-   ]
+   ],
+   "series": "avalum-naanum",
+   "part": 30
   },
   "647302128414154": {
    "genre": "stories",
@@ -2852,7 +2920,9 @@
    "places": [],
    "works": [
     "thiruppavai"
-   ]
+   ],
+   "series": "avalum-naanum",
+   "part": 31
   },
   "648075341670166": {
    "genre": "stories",
@@ -2873,7 +2943,9 @@
    "places": [],
    "works": [
     "thiruppavai"
-   ]
+   ],
+   "series": "avalum-naanum",
+   "part": 32
   },
   "648867734924260": {
    "genre": "stories",
@@ -2896,7 +2968,9 @@
    "places": [],
    "works": [
     "thiruppavai"
-   ]
+   ],
+   "series": "avalum-naanum",
+   "part": 33
   },
   "650455081432192": {
    "genre": "stories",
@@ -2918,7 +2992,9 @@
    "places": [],
    "works": [
     "thiruppavai"
-   ]
+   ],
+   "series": "avalum-naanum",
+   "part": 34
   },
   "651248158019551": {
    "genre": "stories",
@@ -2944,7 +3020,9 @@
    ],
    "works": [
     "thiruppavai"
-   ]
+   ],
+   "series": "avalum-naanum",
+   "part": 35
   },
   "651991227945244": {
    "genre": "stories",
@@ -2968,7 +3046,9 @@
    ],
    "works": [
     "thiruppavai"
-   ]
+   ],
+   "series": "avalum-naanum",
+   "part": 36
   },
   "652764184534615": {
    "genre": "stories",
@@ -2992,7 +3072,9 @@
    ],
    "works": [
     "thiruppavai"
-   ]
+   ],
+   "series": "avalum-naanum",
+   "part": 37
   },
   "653802037764163": {
    "genre": "stories",
@@ -3016,7 +3098,9 @@
    "works": [
     "thiruppavai",
     "bhagavata-purana"
-   ]
+   ],
+   "series": "avalum-naanum",
+   "part": 38
   },
   "654338901043810": {
    "genre": "stories",
@@ -3042,7 +3126,9 @@
    ],
    "works": [
     "thiruppavai"
-   ]
+   ],
+   "series": "avalum-naanum",
+   "part": 39
   },
   "655129774298056": {
    "genre": "stories",
@@ -3068,7 +3154,9 @@
    "works": [
     "thiruppavai",
     "ramayana"
-   ]
+   ],
+   "series": "avalum-naanum",
+   "part": 40
   },
   "655882780889422": {
    "genre": "stories",
@@ -3091,7 +3179,9 @@
    ],
    "works": [
     "thiruppavai"
-   ]
+   ],
+   "series": "avalum-naanum",
+   "part": 41
   },
   "656651270812573": {
    "genre": "stories",
@@ -3116,7 +3206,9 @@
    ],
    "works": [
     "thiruppavai"
-   ]
+   ],
+   "series": "avalum-naanum",
+   "part": 42
   },
   "657466507397716": {
    "genre": "stories",
@@ -3141,7 +3233,9 @@
    ],
    "works": [
     "thiruppavai"
-   ]
+   ],
+   "series": "avalum-naanum",
+   "part": 43
   },
   "658270380650662": {
    "genre": "stories",
@@ -3167,7 +3261,9 @@
     "thiruppavai",
     "gokulam",
     "ambulimama"
-   ]
+   ],
+   "series": "avalum-naanum",
+   "part": 44
   },
   "659119787232388": {
    "genre": "stories",
@@ -3190,7 +3286,9 @@
    ],
    "works": [
     "thiruppavai"
-   ]
+   ],
+   "series": "avalum-naanum",
+   "part": 45
   },
   "660045347139832": {
    "genre": "stories",
@@ -3216,7 +3314,9 @@
    ],
    "works": [
     "thiruppavai"
-   ]
+   ],
+   "series": "avalum-naanum",
+   "part": 46
   },
   "660811343729899": {
    "genre": "stories",
@@ -3243,7 +3343,9 @@
    ],
    "works": [
     "thiruppavai"
-   ]
+   ],
+   "series": "avalum-naanum",
+   "part": 47
   },
   "661591386985228": {
    "genre": "stories",
@@ -3267,7 +3369,9 @@
    ],
    "works": [
     "thiruppavai"
-   ]
+   ],
+   "series": "avalum-naanum",
+   "part": 48
   },
   "662443250233375": {
    "genre": "stories",
@@ -3292,7 +3396,9 @@
    "works": [
     "thiruppavai",
     "bhagavad-gita"
-   ]
+   ],
+   "series": "avalum-naanum",
+   "part": 49
   },
   "663277750149925": {
    "genre": "stories",
@@ -3317,7 +3423,9 @@
    ],
    "works": [
     "thiruppavai"
-   ]
+   ],
+   "series": "avalum-naanum",
+   "part": 50
   },
   "664927776651589": {
    "genre": "stories",
@@ -3341,7 +3449,9 @@
    ],
    "works": [
     "thiruppavai"
-   ]
+   ],
+   "series": "avalum-naanum",
+   "part": 51
   },
   "665924636551903": {
    "genre": "stories",
@@ -3364,7 +3474,9 @@
    ],
    "works": [
     "thiruppavai"
-   ]
+   ],
+   "series": "avalum-naanum",
+   "part": 52
   },
   "666623453148688": {
    "genre": "stories",
@@ -3387,7 +3499,9 @@
    "works": [
     "thiruppavai",
     "kathopanishad"
-   ]
+   ],
+   "series": "avalum-naanum",
+   "part": 53
   },
   "667451396399227": {
    "genre": "stories",
@@ -3408,7 +3522,9 @@
    "places": [],
    "works": [
     "thiruppavai"
-   ]
+   ],
+   "series": "avalum-naanum",
+   "part": 54
   },
   "668270869650613": {
    "genre": "stories",
@@ -3430,7 +3546,9 @@
    "places": [],
    "works": [
     "thiruppavai"
-   ]
+   ],
+   "series": "avalum-naanum",
+   "part": 55
   },
   "669942859483414": {
    "genre": "stories",
@@ -3450,7 +3568,9 @@
    "places": [],
    "works": [
     "thiruppavai"
-   ]
+   ],
+   "series": "avalum-naanum",
+   "part": 56
   },
   "670749549402745": {
    "genre": "stories",
@@ -3472,7 +3592,9 @@
    "places": [],
    "works": [
     "thiruppavai"
-   ]
+   ],
+   "series": "avalum-naanum",
+   "part": 57
   },
   "672406065903760": {
    "genre": "stories",
@@ -3494,7 +3616,9 @@
    ],
    "works": [
     "thiruppavai"
-   ]
+   ],
+   "series": "avalum-naanum",
+   "part": 58
   },
   "674052145739152": {
    "genre": "stories",
@@ -3514,7 +3638,9 @@
    "places": [],
    "works": [
     "thiruppavai"
-   ]
+   ],
+   "series": "avalum-naanum",
+   "part": 59
   },
   "675129548964745": {
    "genre": "stories",
@@ -3535,7 +3661,9 @@
    ],
    "works": [
     "thiruppavai"
-   ]
+   ],
+   "series": "avalum-naanum",
+   "part": 60
   },
   "677557182055315": {
    "genre": "stories",
@@ -3560,7 +3688,9 @@
    ],
    "works": [
     "periyalvar-thirumozhi"
-   ]
+   ],
+   "series": "avalum-naanum",
+   "part": 61
   },
   "679318955212471": {
    "genre": "stories",
@@ -3584,7 +3714,9 @@
    ],
    "works": [
     "periyalvar-thirumozhi"
-   ]
+   ],
+   "series": "avalum-naanum",
+   "part": 62
   },
   "681006771710356": {
    "genre": "stories",
@@ -3606,7 +3738,9 @@
    "places": [],
    "works": [
     "periyalvar-thirumozhi"
-   ]
+   ],
+   "series": "avalum-naanum",
+   "part": 63
   },
   "681968221614211": {
    "genre": "stories",
@@ -3629,7 +3763,9 @@
    "works": [
     "periyalvar-thirumozhi",
     "bhagavata-purana"
-   ]
+   ],
+   "series": "avalum-naanum",
+   "part": 64
   },
   "683928458084854": {
    "genre": "stories",
@@ -3652,7 +3788,9 @@
    ],
    "works": [
     "nachiyar-tirumozhi"
-   ]
+   ],
+   "series": "avalum-naanum",
+   "part": 65
   },
   "686533224491044": {
    "genre": "stories",
@@ -3673,7 +3811,9 @@
    "places": [],
    "works": [
     "nachiyar-tirumozhi"
-   ]
+   ],
+   "series": "avalum-naanum",
+   "part": 66
   },
   "688152387662461": {
    "genre": "stories",
@@ -3694,7 +3834,9 @@
    "places": [],
    "works": [
     "nachiyar-tirumozhi"
-   ]
+   ],
+   "series": "avalum-naanum",
+   "part": 67
   },
   "689846277493072": {
    "genre": "stories",
@@ -3719,7 +3861,9 @@
    ],
    "works": [
     "nachiyar-tirumozhi"
-   ]
+   ],
+   "series": "avalum-naanum",
+   "part": 68
   },
   "691539707323729": {
    "genre": "stories",
@@ -3742,7 +3886,9 @@
    ],
    "works": [
     "nachiyar-tirumozhi"
-   ]
+   ],
+   "series": "avalum-naanum",
+   "part": 69
   },
   "693235267154173": {
    "genre": "stories",
@@ -3765,7 +3911,9 @@
    ],
    "works": [
     "nachiyar-tirumozhi"
-   ]
+   ],
+   "series": "avalum-naanum",
+   "part": 70
   },
   "694049363739430": {
    "genre": "stories",
@@ -3786,7 +3934,9 @@
    "places": [],
    "works": [
     "nachiyar-tirumozhi"
-   ]
+   ],
+   "series": "avalum-naanum",
+   "part": 71
   },
   "697515723392794": {
    "genre": "stories",
@@ -3809,7 +3959,9 @@
    "works": [
     "nachiyar-tirumozhi",
     "mayabazaar"
-   ]
+   ],
+   "series": "avalum-naanum",
+   "part": 72
   },
   "699441876533512": {
    "genre": "stories",
@@ -3831,7 +3983,9 @@
    "places": [],
    "works": [
     "nachiyar-tirumozhi"
-   ]
+   ],
+   "series": "avalum-naanum",
+   "part": 73
   },
   "700442493100117": {
    "genre": "books",
@@ -3881,7 +4035,9 @@
    ],
    "works": [
     "periyalvar-thirumozhi"
-   ]
+   ],
+   "series": "avalum-naanum",
+   "part": 74
   },
   "701430959667937": {
    "genre": "books",
@@ -3942,7 +4098,9 @@
    "places": [],
    "works": [
     "nachiyar-tirumozhi"
-   ]
+   ],
+   "series": "avalum-naanum",
+   "part": 75
   },
   "706738165803883": {
    "genre": "stories",
@@ -3964,7 +4122,9 @@
    "works": [
     "thiruppavai",
     "nachiyar-tirumozhi"
-   ]
+   ],
+   "series": "avalum-naanum",
+   "part": 76
   },
   "707916755686024": {
    "genre": "books",
@@ -4014,7 +4174,9 @@
    ],
    "works": [
     "periyalvar-thirumozhi"
-   ]
+   ],
+   "series": "avalum-naanum",
+   "part": 77
   },
   "715078514969848": {
    "genre": "stories",
@@ -4038,7 +4200,9 @@
    ],
    "works": [
     "nachiyar-tirumozhi"
-   ]
+   ],
+   "series": "avalum-naanum",
+   "part": 78
   },
   "715908444886855": {
    "genre": "stories",
@@ -4060,7 +4224,9 @@
    "places": [],
    "works": [
     "nachiyar-tirumozhi"
-   ]
+   ],
+   "series": "avalum-naanum",
+   "part": 79
   },
   "719777004499999": {
    "genre": "stories",
@@ -4082,7 +4248,9 @@
    "places": [],
    "works": [
     "nachiyar-tirumozhi"
-   ]
+   ],
+   "series": "avalum-naanum",
+   "part": 80
   },
   "721149641029402": {
    "genre": "events",
@@ -4125,7 +4293,9 @@
    ],
    "works": [
     "periyalvar-thirumozhi"
-   ]
+   ],
+   "series": "avalum-naanum",
+   "part": 81
   },
   "724113410733025": {
    "genre": "events",
@@ -4198,7 +4368,9 @@
    "works": [
     "periyalvar-thirumozhi",
     "nachiyar-tirumozhi"
-   ]
+   ],
+   "series": "avalum-naanum",
+   "part": 82
   },
   "727974443680255": {
    "genre": "stories",
@@ -4222,7 +4394,9 @@
    ],
    "works": [
     "nachiyar-tirumozhi"
-   ]
+   ],
+   "series": "avalum-naanum",
+   "part": 83
   },
   "729409056870127": {
    "genre": "stories",
@@ -4248,7 +4422,9 @@
     "srivilliputhur",
     "srirangam"
    ],
-   "works": []
+   "works": [],
+   "series": "avalum-naanum",
+   "part": 84
   },
   "730822900062076": {
    "genre": "stories",
@@ -4276,7 +4452,9 @@
     "thiruppavai",
     "nachiyar-tirumozhi",
     "avalum-naanum"
-   ]
+   ],
+   "series": "avalum-naanum",
+   "part": 85
   },
   "731428076668225": {
    "genre": "events",
@@ -4443,7 +4621,9 @@
    "places": [
     "srirangam"
    ],
-   "works": []
+   "works": [],
+   "series": "annaiyai-athanai",
+   "part": 1
   },
   "749663154844717": {
    "genre": "events",
@@ -4489,7 +4669,9 @@
     "kanchipuram",
     "srirangam"
    ],
-   "works": []
+   "works": [],
+   "series": "annaiyai-athanai",
+   "part": 2
   },
   "750443091433390": {
    "genre": "stories",
@@ -4513,7 +4695,9 @@
    "places": [
     "srirangam"
    ],
-   "works": []
+   "works": [],
+   "series": "annaiyai-athanai",
+   "part": 3
   },
   "751164484694584": {
    "genre": "stories",
@@ -4535,7 +4719,9 @@
    "places": [
     "srirangam"
    ],
-   "works": []
+   "works": [],
+   "series": "annaiyai-athanai",
+   "part": 4
   },
   "751178171359882": {
    "genre": "books",
@@ -4582,7 +4768,9 @@
     "brahma-sutra",
     "bodhayana-vritti",
     "thiruvaimozhi"
-   ]
+   ],
+   "series": "annaiyai-athanai",
+   "part": 5
   },
   "752664431211256": {
    "genre": "culture",
@@ -4646,7 +4834,9 @@
    ],
    "works": [
     "athimanusha-stavam"
-   ]
+   ],
+   "series": "annaiyai-athanai",
+   "part": 6
   },
   "754280947716271": {
    "genre": "stories",
@@ -4667,7 +4857,9 @@
    "places": [
     "srirangam"
    ],
-   "works": []
+   "works": [],
+   "series": "annaiyai-athanai",
+   "part": 7
   },
   "755000534310979": {
    "genre": "stories",
@@ -4697,7 +4889,9 @@
    "works": [
     "sundarabahu-stavam",
     "varadaraja-stavam"
-   ]
+   ],
+   "series": "annaiyai-athanai",
+   "part": 8
   },
   "755864370891262": {
    "genre": "books",
@@ -4747,7 +4941,9 @@
    ],
    "works": [
     "vaikunta-stavam"
-   ]
+   ],
+   "series": "annaiyai-athanai",
+   "part": 9
   },
   "757234734087559": {
    "genre": "stories",
@@ -4763,7 +4959,9 @@
    "places": [
     "madurai"
    ],
-   "works": []
+   "works": [],
+   "series": "suki",
+   "part": 1
   },
   "758035087340857": {
    "genre": "stories",
@@ -4778,7 +4976,9 @@
    ],
    "people": [],
    "places": [],
-   "works": []
+   "works": [],
+   "series": "suki",
+   "part": 2
   },
   "758711187273247": {
    "genre": "stories",
@@ -4800,7 +5000,9 @@
    "places": [
     "srirangam"
    ],
-   "works": []
+   "works": [],
+   "series": "annaiyai-athanai",
+   "part": 10
   },
   "759369870540712": {
    "genre": "stories",
@@ -4815,7 +5017,9 @@
    ],
    "people": [],
    "places": [],
-   "works": []
+   "works": [],
+   "series": "suki",
+   "part": 3
   },
   "760302443780788": {
    "genre": "stories",
@@ -4832,7 +5036,9 @@
     "tabby"
    ],
    "places": [],
-   "works": []
+   "works": [],
+   "series": "suki",
+   "part": 4
   },
   "761013677042998": {
    "genre": "events",
@@ -4882,7 +5088,9 @@
    ],
    "works": [
     "annaiyaai-aththanaai"
-   ]
+   ],
+   "series": "annaiyai-athanai",
+   "part": 11
   },
   "765556163255416": {
    "genre": "stories",
@@ -4899,7 +5107,9 @@
     "tabby"
    ],
    "places": [],
-   "works": []
+   "works": [],
+   "series": "suki",
+   "part": 5
   },
   "767397589737940": {
    "genre": "reflections",
@@ -4945,7 +5155,9 @@
    ],
    "works": [
     "annaiyaai-aththanaai"
-   ]
+   ],
+   "series": "annaiyai-athanai",
+   "part": 12
   },
   "770605842750448": {
    "genre": "stories",
@@ -4962,7 +5174,9 @@
     "tabby"
    ],
    "places": [],
-   "works": []
+   "works": [],
+   "series": "suki",
+   "part": 6
   },
   "771510879326611": {
    "genre": "stories",
@@ -4986,7 +5200,9 @@
    ],
    "works": [
     "annaiyaai-aththanaai"
-   ]
+   ],
+   "series": "annaiyai-athanai",
+   "part": 13
   },
   "772580449219654": {
    "genre": "stories",
@@ -5003,7 +5219,9 @@
     "tabby"
    ],
    "places": [],
-   "works": []
+   "works": [],
+   "series": "suki",
+   "part": 7
   },
   "774819222329110": {
    "genre": "stories",
@@ -5022,7 +5240,9 @@
    "places": [],
    "works": [
     "jana-gana-mana"
-   ]
+   ],
+   "series": "suki",
+   "part": 8
   },
   "775458332265199": {
    "genre": "events",
@@ -5074,7 +5294,9 @@
    "works": [
     "annaiyaai-aththanaai",
     "chandogya-upanishad"
-   ]
+   ],
+   "series": "annaiyai-athanai",
+   "part": 14
   },
   "780974965046869": {
    "genre": "stories",
@@ -5093,7 +5315,9 @@
    "places": [],
    "works": [
     "jana-gana-mana"
-   ]
+   ],
+   "series": "suki",
+   "part": 9
   },
   "782508641560168": {
    "genre": "stories",
@@ -5120,7 +5344,9 @@
    ],
    "works": [
     "annaiyaai-aththanaai"
-   ]
+   ],
+   "series": "annaiyai-athanai",
+   "part": 15
   },
   "783536204790745": {
    "genre": "stories",
@@ -5141,7 +5367,9 @@
     "s-janaki"
    ],
    "places": [],
-   "works": []
+   "works": [],
+   "series": "suki",
+   "part": 10
   },
   "784901787987520": {
    "genre": "events",
@@ -5213,7 +5441,9 @@
    "works": [
     "annaiyaai-aththanaai",
     "nalayira-divya-prabandham"
-   ]
+   ],
+   "series": "annaiyai-athanai",
+   "part": 16
   },
   "789146627563036": {
    "genre": "events",
@@ -5272,7 +5502,9 @@
     "tabby"
    ],
    "places": [],
-   "works": []
+   "works": [],
+   "series": "suki",
+   "part": 11
   },
   "791296567348042": {
    "genre": "events",
@@ -5323,7 +5555,9 @@
    ],
    "works": [
     "annaiyaai-aththanaai"
-   ]
+   ],
+   "series": "annaiyai-athanai",
+   "part": 17
   },
   "792367847240914": {
    "genre": "other",
@@ -5354,7 +5588,9 @@
    "places": [],
    "works": [
     "hum-log"
-   ]
+   ],
+   "series": "suki",
+   "part": 12
   },
   "795275356950163": {
    "genre": "stories",
@@ -5393,7 +5629,9 @@
    ],
    "people": [],
    "places": [],
-   "works": []
+   "works": [],
+   "series": "suki",
+   "part": 13
   },
   "799390473205318": {
    "genre": "stories",
@@ -5415,7 +5653,9 @@
    "places": [
     "srirangam"
    ],
-   "works": []
+   "works": [],
+   "series": "annaiyai-athanai",
+   "part": 18
   },
   "800162553128110": {
    "genre": "stories",
@@ -5437,7 +5677,9 @@
    "places": [
     "srirangam"
    ],
-   "works": []
+   "works": [],
+   "series": "annaiyai-athanai",
+   "part": 19
   },
   "801024676375231": {
    "genre": "stories",
@@ -5462,7 +5704,9 @@
    ],
    "works": [
     "thiruvaimozhi"
-   ]
+   ],
+   "series": "annaiyai-athanai",
+   "part": 20
   },
   "803892352755130": {
    "genre": "stories",
@@ -5485,7 +5729,9 @@
     "srirangam",
     "thiruvellarai"
    ],
-   "works": []
+   "works": [],
+   "series": "annaiyai-athanai",
+   "part": 21
   },
   "807742452370120": {
    "genre": "stories",
@@ -5510,7 +5756,9 @@
    ],
    "works": [
     "thiruvaimozhi"
-   ]
+   ],
+   "series": "annaiyai-athanai",
+   "part": 22
   },
   "809362728874759": {
    "genre": "stories",
@@ -5533,7 +5781,9 @@
    ],
    "works": [
     "thiruvaimozhi"
-   ]
+   ],
+   "series": "annaiyai-athanai",
+   "part": 23
   },
   "811865175291181": {
    "genre": "stories",
@@ -5559,7 +5809,9 @@
    ],
    "works": [
     "thiruvaimozhi"
-   ]
+   ],
+   "series": "annaiyai-athanai",
+   "part": 24
   },
   "814543741689991": {
    "genre": "stories",
@@ -5583,7 +5835,9 @@
    ],
    "works": [
     "thirunedunthandagam"
-   ]
+   ],
+   "series": "annaiyai-athanai",
+   "part": 25
   },
   "816794558131576": {
    "genre": "events",
@@ -5622,7 +5876,9 @@
     "srirangam",
     "kashi"
    ],
-   "works": []
+   "works": [],
+   "series": "annaiyai-athanai",
+   "part": 26
   },
   "821891690955196": {
    "genre": "stories",
@@ -5644,7 +5900,9 @@
    "works": [
     "gnana-saram",
     "prameya-saram"
-   ]
+   ],
+   "series": "annaiyai-athanai",
+   "part": 27
   },
   "822587800885585": {
    "genre": "events",
@@ -5676,7 +5934,9 @@
    ],
    "people": [],
    "places": [],
-   "works": []
+   "works": [],
+   "series": "suki",
+   "part": 14
   },
   "826706973807001": {
    "genre": "stories",
@@ -5703,7 +5963,9 @@
    "works": [
     "thiruvaimozhi",
     "stotra-ratnam"
-   ]
+   ],
+   "series": "annaiyai-athanai",
+   "part": 28
   },
   "827716907039341": {
    "genre": "books",
@@ -5751,7 +6013,9 @@
    "places": [
     "srirangam"
    ],
-   "works": []
+   "works": [],
+   "series": "annaiyai-athanai",
+   "part": 29
   },
   "831410010003364": {
    "genre": "stories",
@@ -5766,7 +6030,9 @@
    ],
    "people": [],
    "places": [],
-   "works": []
+   "works": [],
+   "series": "suki",
+   "part": 15
   },
   "833902643087434": {
    "genre": "stories",
@@ -5783,7 +6049,9 @@
     "vangipurathu-nambi"
    ],
    "places": [],
-   "works": []
+   "works": [],
+   "series": "annaiyai-athanai",
+   "part": 30
   },
   "838668892610809": {
    "genre": "other",
@@ -5839,7 +6107,9 @@
    ],
    "people": [],
    "places": [],
-   "works": []
+   "works": [],
+   "series": "suki",
+   "part": 16
   },
   "843830855427946": {
    "genre": "stories",
@@ -5868,7 +6138,9 @@
    "works": [
     "periya-thirumozhi",
     "thiruppallandu"
-   ]
+   ],
+   "series": "annaiyai-athanai",
+   "part": 31
   },
   "845497808594584": {
    "genre": "stories",
@@ -5883,7 +6155,9 @@
    ],
    "people": [],
    "places": [],
-   "works": []
+   "works": [],
+   "series": "suki",
+   "part": 17
   },
   "849617638182601": {
    "genre": "stories",
@@ -5913,7 +6187,9 @@
     "arayirappadi",
     "sri-bhashyam",
     "vishnu-puranam"
-   ]
+   ],
+   "series": "annaiyai-athanai",
+   "part": 32
   },
   "851407591336939": {
    "genre": "stories",
@@ -5930,7 +6206,9 @@
     "glory-teacher"
    ],
    "places": [],
-   "works": []
+   "works": [],
+   "series": "suki",
+   "part": 18
   },
   "851927014618330": {
    "genre": "books",
@@ -5952,7 +6230,9 @@
     "kottu-melam",
     "janani",
     "putru"
-   ]
+   ],
+   "series": "atchara-nathi",
+   "part": 1
   },
   "853140737830291": {
    "genre": "books",
@@ -5976,7 +6256,9 @@
     "ezhuthin-pirappu",
     "mahabali",
     "uravu"
-   ]
+   ],
+   "series": "atchara-nathi",
+   "part": 2
   },
   "865658643245167": {
    "genre": "events",
@@ -6019,7 +6301,9 @@
     "apoorva-ragam",
     "aval",
     "pancha-bootha-kathaigal"
-   ]
+   ],
+   "series": "atchara-nathi",
+   "part": 3
   },
   "879787488498949": {
    "genre": "stories",
@@ -6051,7 +6335,9 @@
     "amalanadipiran",
     "sri-bhashyam",
     "gita-bhashyam"
-   ]
+   ],
+   "series": "annaiyai-athanai",
+   "part": 33
   },
   "886919534452411": {
    "genre": "stories",
@@ -6073,7 +6359,9 @@
     "coimbatore",
     "western-ghats"
    ],
-   "works": []
+   "works": [],
+   "series": "the-conscious-return",
+   "part": 1
   },
   "887389484405416": {
    "genre": "stories",
@@ -6093,7 +6381,9 @@
    "places": [
     "chennai"
    ],
-   "works": []
+   "works": [],
+   "series": "the-conscious-return",
+   "part": 2
   },
   "888221200988911": {
    "genre": "stories",
@@ -6112,7 +6402,9 @@
    "places": [
     "chennai"
    ],
-   "works": []
+   "works": [],
+   "series": "the-conscious-return",
+   "part": 3
   },
   "889409050870126": {
    "genre": "stories",
@@ -6132,7 +6424,9 @@
    "places": [
     "chennai"
    ],
-   "works": []
+   "works": [],
+   "series": "the-conscious-return",
+   "part": 4
   },
   "890313980779633": {
    "genre": "events",
@@ -6168,7 +6462,9 @@
     "chennai",
     "coimbatore"
    ],
-   "works": []
+   "works": [],
+   "series": "the-conscious-return",
+   "part": 5
   },
   "891533890657642": {
    "genre": "stories",
@@ -6193,7 +6489,9 @@
     "uraiyur",
     "srirangam"
    ],
-   "works": []
+   "works": [],
+   "series": "annaiyai-athanai",
+   "part": 34
   },
   "891659720645059": {
    "genre": "books",
@@ -6235,7 +6533,9 @@
    "places": [
     "chennai"
    ],
-   "works": []
+   "works": [],
+   "series": "the-conscious-return",
+   "part": 6
   },
   "895001303644234": {
    "genre": "events",
@@ -6273,7 +6573,9 @@
    "places": [
     "chennai"
    ],
-   "works": []
+   "works": [],
+   "series": "the-conscious-return",
+   "part": 7
   },
   "904854842658880": {
    "genre": "stories",
@@ -6294,7 +6596,9 @@
     "coimbatore",
     "chennai"
    ],
-   "works": []
+   "works": [],
+   "series": "the-conscious-return",
+   "part": 8
   },
   "905874459223585": {
    "genre": "stories",
@@ -6318,7 +6622,9 @@
    "works": [
     "annaiyaai-aththanaai",
     "thiruvaimozhi"
-   ]
+   ],
+   "series": "annaiyai-athanai",
+   "part": 35
   },
   "907411555736542": {
    "genre": "stories",
@@ -6338,7 +6644,9 @@
     "chennai",
     "adyar-river"
    ],
-   "works": []
+   "works": [],
+   "series": "the-conscious-return",
+   "part": 9
   },
   "922558557555175": {
    "genre": "stories",
@@ -6366,7 +6674,9 @@
    "works": [
     "annaiyaai-aththanaai",
     "sri-bhashyam"
-   ]
+   ],
+   "series": "annaiyai-athanai",
+   "part": 36
   },
   "923429764134721": {
    "genre": "stories",
@@ -6390,7 +6700,9 @@
    ],
    "works": [
     "annaiyaai-aththanaai"
-   ]
+   ],
+   "series": "annaiyai-athanai",
+   "part": 37
   },
   "925012723976425": {
    "genre": "stories",
@@ -6418,7 +6730,9 @@
     "annaiyaai-aththanaai",
     "bhagavad-gita",
     "thiruvaimozhi"
-   ]
+   ],
+   "series": "annaiyai-athanai",
+   "part": 38
   },
   "925480443929653": {
    "genre": "books",
@@ -6495,7 +6809,9 @@
    "works": [
     "thirukkolur-pen-pillai-rahasyam",
     "aranganodu-pozhuthugal"
-   ]
+   ],
+   "series": "thirukkolur-pen-pillai-ragasiyam",
+   "part": 1
   },
   "927761523701545": {
    "genre": "culture",
@@ -6525,7 +6841,9 @@
    ],
    "works": [
     "thirukkolur-pen-pillai-rahasyam"
-   ]
+   ],
+   "series": "thirukkolur-pen-pillai-ragasiyam",
+   "part": 2
   },
   "928632760281088": {
    "genre": "culture",
@@ -6554,7 +6872,9 @@
    "works": [
     "thirukkolur-pen-pillai-rahasyam",
     "mahabharata"
-   ]
+   ],
+   "series": "thirukkolur-pen-pillai-ragasiyam",
+   "part": 3
   },
   "929367890207575": {
    "genre": "culture",
@@ -6582,7 +6902,9 @@
    "works": [
     "thirukkolur-pen-pillai-rahasyam",
     "nachiyar-tirumozhi"
-   ]
+   ],
+   "series": "thirukkolur-pen-pillai-ragasiyam",
+   "part": 4
   },
   "930174806793550": {
    "genre": "culture",
@@ -6610,7 +6932,9 @@
    "works": [
     "thirukkolur-pen-pillai-rahasyam",
     "ramayana"
-   ]
+   ],
+   "series": "thirukkolur-pen-pillai-ragasiyam",
+   "part": 5
   },
   "930756066735424": {
    "genre": "events",
@@ -6654,7 +6978,9 @@
    "works": [
     "thirukkolur-pen-pillai-rahasyam",
     "periya-thirumozhi"
-   ]
+   ],
+   "series": "thirukkolur-pen-pillai-ragasiyam",
+   "part": 6
   },
   "931868876624143": {
    "genre": "culture",
@@ -6680,7 +7006,9 @@
    "works": [
     "thirukkolur-pen-pillai-rahasyam",
     "periya-thirumozhi"
-   ]
+   ],
+   "series": "thirukkolur-pen-pillai-ragasiyam",
+   "part": 7
   },
   "933542816456749": {
    "genre": "culture",
@@ -6711,7 +7039,9 @@
    "works": [
     "thirukkolur-pen-pillai-rahasyam",
     "ramayana"
-   ]
+   ],
+   "series": "thirukkolur-pen-pillai-ragasiyam",
+   "part": 8
   },
   "934945486316482": {
    "genre": "culture",
@@ -6737,7 +7067,9 @@
    ],
    "works": [
     "thirukkolur-pen-pillai-rahasyam"
-   ]
+   ],
+   "series": "thirukkolur-pen-pillai-ragasiyam",
+   "part": 9
   },
   "935521442925553": {
    "genre": "culture",
@@ -6762,7 +7094,9 @@
    ],
    "works": [
     "thirukkolur-pen-pillai-rahasyam"
-   ]
+   ],
+   "series": "thirukkolur-pen-pillai-ragasiyam",
+   "part": 10
   },
   "935816866229344": {
    "genre": "culture",
@@ -6788,7 +7122,9 @@
    "works": [
     "thirukkolur-pen-pillai-rahasyam",
     "ramayana"
-   ]
+   ],
+   "series": "thirukkolur-pen-pillai-ragasiyam",
+   "part": 11
   },
   "936424206168610": {
    "genre": "culture",
@@ -6818,7 +7154,9 @@
    "works": [
     "thirukkolur-pen-pillai-rahasyam",
     "thiruppavai"
-   ]
+   ],
+   "series": "thirukkolur-pen-pillai-ragasiyam",
+   "part": 12
   },
   "937352466075784": {
    "genre": "culture",
@@ -6845,7 +7183,9 @@
    "works": [
     "thirukkolur-pen-pillai-rahasyam",
     "thiruppallandu"
-   ]
+   ],
+   "series": "thirukkolur-pen-pillai-ragasiyam",
+   "part": 13
   },
   "937752579369106": {
    "genre": "reflections",
@@ -6883,7 +7223,9 @@
    ],
    "works": [
     "thirukkolur-pen-pillai-rahasyam"
-   ]
+   ],
+   "series": "thirukkolur-pen-pillai-ragasiyam",
+   "part": 14
   },
   "939944895816541": {
    "genre": "culture",
@@ -6910,7 +7252,9 @@
    "works": [
     "thirukkolur-pen-pillai-rahasyam",
     "periya-thiruvandhadhi"
-   ]
+   ],
+   "series": "thirukkolur-pen-pillai-ragasiyam",
+   "part": 15
   },
   "940855032392194": {
    "genre": "culture",
@@ -6937,7 +7281,9 @@
    ],
    "works": [
     "thirukkolur-pen-pillai-rahasyam"
-   ]
+   ],
+   "series": "thirukkolur-pen-pillai-ragasiyam",
+   "part": 16
   },
   "941760382301659": {
    "genre": "culture",
@@ -6963,7 +7309,9 @@
     "thirukkolur-pen-pillai-rahasyam",
     "bhagavad-gita",
     "mahabharata"
-   ]
+   ],
+   "series": "thirukkolur-pen-pillai-ragasiyam",
+   "part": 17
   },
   "942619562215741": {
    "genre": "culture",
@@ -6992,7 +7340,9 @@
    "works": [
     "thirukkolur-pen-pillai-rahasyam",
     "ramayana"
-   ]
+   ],
+   "series": "thirukkolur-pen-pillai-ragasiyam",
+   "part": 18
   },
   "943481862129511": {
    "genre": "culture",
@@ -7019,7 +7369,9 @@
    "works": [
     "thirukkolur-pen-pillai-rahasyam",
     "ramayana"
-   ]
+   ],
+   "series": "thirukkolur-pen-pillai-ragasiyam",
+   "part": 19
   },
   "944299815381049": {
    "genre": "culture",
@@ -7046,7 +7398,9 @@
    "works": [
     "thirukkolur-pen-pillai-rahasyam",
     "ramayana"
-   ]
+   ],
+   "series": "thirukkolur-pen-pillai-ragasiyam",
+   "part": 20
   },
   "945415975269433": {
    "genre": "culture",
@@ -7072,7 +7426,9 @@
    "works": [
     "thirukkolur-pen-pillai-rahasyam",
     "ramayana"
-   ]
+   ],
+   "series": "thirukkolur-pen-pillai-ragasiyam",
+   "part": 21
   },
   "946292378515126": {
    "genre": "culture",
@@ -7101,7 +7457,9 @@
    "works": [
     "thirukkolur-pen-pillai-rahasyam",
     "thiruvaimozhi"
-   ]
+   ],
+   "series": "thirukkolur-pen-pillai-ragasiyam",
+   "part": 22
   },
   "947099835101047": {
    "genre": "culture",
@@ -7132,7 +7490,9 @@
    "works": [
     "thirukkolur-pen-pillai-rahasyam",
     "thiruvaimozhi"
-   ]
+   ],
+   "series": "thirukkolur-pen-pillai-ragasiyam",
+   "part": 23
   },
   "947984051679292": {
    "genre": "culture",
@@ -7164,7 +7524,9 @@
    "works": [
     "thirukkolur-pen-pillai-rahasyam",
     "thiruppavai"
-   ]
+   ],
+   "series": "thirukkolur-pen-pillai-ragasiyam",
+   "part": 24
   },
   "948884068255957": {
    "genre": "culture",
@@ -7191,7 +7553,9 @@
    "works": [
     "thirukkolur-pen-pillai-rahasyam",
     "kanninun-siruthambu"
-   ]
+   ],
+   "series": "thirukkolur-pen-pillai-ragasiyam",
+   "part": 25
   },
   "949681468176217": {
    "genre": "culture",
@@ -7217,7 +7581,9 @@
     "thirukkolur-pen-pillai-rahasyam",
     "bhagavad-gita",
     "ramayana"
-   ]
+   ],
+   "series": "thirukkolur-pen-pillai-ragasiyam",
+   "part": 26
   },
   "950831174727913": {
    "genre": "stories",
@@ -7276,7 +7642,9 @@
     "thirukkolur-pen-pillai-rahasyam",
     "perumal-thirumozhi",
     "bhagavad-gita"
-   ]
+   ],
+   "series": "thirukkolur-pen-pillai-ragasiyam",
+   "part": 27
   },
   "952756651202032": {
    "genre": "culture",
@@ -7302,7 +7670,9 @@
     "thirukkolur-pen-pillai-rahasyam",
     "aditya-hrudayam",
     "ramayana"
-   ]
+   ],
+   "series": "thirukkolur-pen-pillai-ragasiyam",
+   "part": 28
   },
   "953924477751916": {
    "genre": "culture",
@@ -7333,7 +7703,9 @@
     "thirukkolur-pen-pillai-rahasyam",
     "bhagavad-gita",
     "mahabharata"
-   ]
+   ],
+   "series": "thirukkolur-pen-pillai-ragasiyam",
+   "part": 29
   },
   "955402497604114": {
    "genre": "culture",
@@ -7364,7 +7736,9 @@
     "bhagavad-gita",
     "thiruvaimozhi",
     "ramayana"
-   ]
+   ],
+   "series": "thirukkolur-pen-pillai-ragasiyam",
+   "part": 30
   },
   "956697930807904": {
    "genre": "culture",
@@ -7395,7 +7769,9 @@
    ],
    "works": [
     "thirukkolur-pen-pillai-rahasyam"
-   ]
+   ],
+   "series": "thirukkolur-pen-pillai-ragasiyam",
+   "part": 31
   },
   "957382217406142": {
    "genre": "culture",
@@ -7423,7 +7799,9 @@
     "vishnu-puranam",
     "nanmugan-thiruvandhadhi",
     "stotra-ratnam"
-   ]
+   ],
+   "series": "thirukkolur-pen-pillai-ragasiyam",
+   "part": 32
   },
   "958576433953387": {
    "genre": "stories",
@@ -7475,7 +7853,9 @@
    "works": [
     "thirukkolur-pen-pillai-rahasyam",
     "stotra-ratnam"
-   ]
+   ],
+   "series": "thirukkolur-pen-pillai-ragasiyam",
+   "part": 33
   },
   "960736890404008": {
    "genre": "culture",
@@ -7501,7 +7881,9 @@
     "thirukkolur-pen-pillai-rahasyam",
     "kaisika-mahatmyam",
     "varaha-puranam"
-   ]
+   ],
+   "series": "thirukkolur-pen-pillai-ragasiyam",
+   "part": 34
   },
   "961592613651769": {
    "genre": "culture",
@@ -7528,7 +7910,9 @@
    ],
    "works": [
     "thirukkolur-pen-pillai-rahasyam"
-   ]
+   ],
+   "series": "thirukkolur-pen-pillai-ragasiyam",
+   "part": 35
   },
   "963272070150490": {
    "genre": "culture",
@@ -7554,7 +7938,9 @@
     "thirukkolur-pen-pillai-rahasyam",
     "ramayana",
     "perumal-thirumozhi"
-   ]
+   ],
+   "series": "thirukkolur-pen-pillai-ragasiyam",
+   "part": 36
   },
   "965059746638389": {
    "genre": "culture",
@@ -7579,7 +7965,9 @@
     "thirukkolur-pen-pillai-rahasyam",
     "thirumalai",
     "tiruppalliyezhuchi"
-   ]
+   ],
+   "series": "thirukkolur-pen-pillai-ragasiyam",
+   "part": 37
   },
   "965881689889528": {
    "genre": "culture",
@@ -7606,7 +7994,9 @@
    ],
    "works": [
     "thirukkolur-pen-pillai-rahasyam"
-   ]
+   ],
+   "series": "thirukkolur-pen-pillai-ragasiyam",
+   "part": 38
   },
   "967318426412521": {
    "genre": "stories",
@@ -7645,7 +8035,9 @@
    ],
    "people": [],
    "places": [],
-   "works": []
+   "works": [],
+   "series": "avalum-naanum",
+   "part": 12
   },
   "968834156260948": {
    "genre": "culture",
@@ -7671,7 +8063,9 @@
     "thirukkolur-pen-pillai-rahasyam",
     "amalanadipiran",
     "nalayira-divya-prabandham"
-   ]
+   ],
+   "series": "thirukkolur-pen-pillai-ragasiyam",
+   "part": 39
   },
   "969896846154679": {
    "genre": "stories",
@@ -7722,7 +8116,9 @@
     "thirukkolur-pen-pillai-rahasyam",
     "adhyatma-ramayanam",
     "ramayana"
-   ]
+   ],
+   "series": "thirukkolur-pen-pillai-ragasiyam",
+   "part": 40
   },
   "973018135842550": {
    "genre": "stories",
@@ -7773,7 +8169,9 @@
     "thiruvaimozhi",
     "garuda-purana",
     "naan-yaar"
-   ]
+   ],
+   "series": "uyirin-payanam",
+   "part": 1
   },
   "976207848856912": {
    "genre": "culture",
@@ -7797,7 +8195,9 @@
     "bhagavata-purana",
     "yoga-vasistha",
     "bhagavad-gita"
-   ]
+   ],
+   "series": "uyirin-payanam",
+   "part": 2
   },
   "977279158749781": {
    "genre": "culture",
@@ -7815,7 +8215,9 @@
    "places": [],
    "works": [
     "kathopanishad"
-   ]
+   ],
+   "series": "uyirin-payanam",
+   "part": 3
   },
   "978197851991245": {
    "genre": "culture",
@@ -7847,7 +8249,9 @@
     "naan-yaar",
     "sri-ramakrishna-lila-prasanga",
     "bible"
-   ]
+   ],
+   "series": "uyirin-payanam",
+   "part": 4
   },
   "979268885217475": {
    "genre": "culture",
@@ -7879,7 +8283,9 @@
     "moondram-thiruvandadhi",
     "tattva-trayam",
     "srivachana-bhushanam"
-   ]
+   ],
+   "series": "uyirin-payanam",
+   "part": 5
   },
   "980343398443357": {
    "genre": "culture",
@@ -7902,7 +8308,9 @@
    ],
    "works": [
     "thiruvaimozhi"
-   ]
+   ],
+   "series": "uyirin-payanam",
+   "part": 6
   },
   "981109295033434": {
    "genre": "culture",
@@ -7923,7 +8331,9 @@
    "places": [],
    "works": [
     "thiruvaimozhi"
-   ]
+   ],
+   "series": "uyirin-payanam",
+   "part": 7
   },
   "982213764922987": {
    "genre": "culture",
@@ -7948,7 +8358,9 @@
    ],
    "works": [
     "thirukkolur-pen-pillai-rahasyam"
-   ]
+   ],
+   "series": "thirukkolur-pen-pillai-ragasiyam",
+   "part": 41
   },
   "984578261353204": {
    "genre": "culture",
@@ -7974,7 +8386,9 @@
    ],
    "works": [
     "thirukkolur-pen-pillai-rahasyam"
-   ]
+   ],
+   "series": "thirukkolur-pen-pillai-ragasiyam",
+   "part": 42
   },
   "984690241342006": {
    "genre": "events",
@@ -8020,7 +8434,9 @@
    "works": [
     "thirukkolur-pen-pillai-rahasyam",
     "vishnu-sahasranamam"
-   ]
+   ],
+   "series": "thirukkolur-pen-pillai-ragasiyam",
+   "part": 43
   },
   "992002920610738": {
    "genre": "culture",
@@ -8046,7 +8462,9 @@
    "works": [
     "thirukkolur-pen-pillai-rahasyam",
     "periyalvar-thirumozhi"
-   ]
+   ],
+   "series": "thirukkolur-pen-pillai-ragasiyam",
+   "part": 44
   },
   "997366086741088": {
    "genre": "culture",
@@ -8071,7 +8489,9 @@
    ],
    "works": [
     "thirukkolur-pen-pillai-rahasyam"
-   ]
+   ],
+   "series": "thirukkolur-pen-pillai-ragasiyam",
+   "part": 45
   },
   "1000682486409448": {
    "genre": "stories",
@@ -8115,7 +8535,9 @@
    "works": [
     "thirukkolur-pen-pillai-rahasyam",
     "ramayana"
-   ]
+   ],
+   "series": "thirukkolur-pen-pillai-ragasiyam",
+   "part": 46
   },
   "1003615316116165": {
    "genre": "stories",
@@ -8250,7 +8672,9 @@
     "thirukkolur-pen-pillai-rahasyam",
     "periyalvar-thirumozhi",
     "ramayana"
-   ]
+   ],
+   "series": "thirukkolur-pen-pillai-ragasiyam",
+   "part": 47
   },
   "1029232790221084": {
    "genre": "culture",
@@ -8279,7 +8703,9 @@
    "works": [
     "thirukkolur-pen-pillai-rahasyam",
     "ramayana"
-   ]
+   ],
+   "series": "thirukkolur-pen-pillai-ragasiyam",
+   "part": 48
   },
   "1036745339469829": {
    "genre": "stories",
@@ -8330,7 +8756,9 @@
    "works": [
     "thirukkolur-pen-pillai-rahasyam",
     "ramayana"
-   ]
+   ],
+   "series": "thirukkolur-pen-pillai-ragasiyam",
+   "part": 49
   },
   "1048149938329369": {
    "genre": "culture",
@@ -8360,7 +8788,9 @@
    "works": [
     "thirukkolur-pen-pillai-rahasyam",
     "ramayana"
-   ]
+   ],
+   "series": "thirukkolur-pen-pillai-ragasiyam",
+   "part": 50
   },
   "1051627224648307": {
    "genre": "culture",
@@ -8389,7 +8819,9 @@
    "works": [
     "thirukkolur-pen-pillai-rahasyam",
     "ramayana"
-   ]
+   ],
+   "series": "thirukkolur-pen-pillai-ragasiyam",
+   "part": 51
   },
   "1067785726365790": {
    "genre": "events",
@@ -8408,6 +8840,72 @@
    "places": [],
    "works": [
     "annaiyaai-aththanaai"
+   ]
+  }
+ },
+ "series": {
+  "endrendrum-anbudan": {
+   "ta": "என்றென்றும் அன்புடன்",
+   "en": "Endrendrum Anbudan (Ever With Love)",
+   "about": "Reflective essays on human qualities such as laziness, learning, compassion and perspective.",
+   "match": [
+    "என்றென்றும் அன்புடன்"
+   ]
+  },
+  "avalum-naanum": {
+   "ta": "அவளும் நானும்",
+   "en": "Avalum Naanum (She and I)",
+   "about": "A girl's childhood with her grandmother Ammamma, told alongside the story of Andal.",
+   "match": [
+    "அவளும் நானும்"
+   ]
+  },
+  "annaiyai-athanai": {
+   "ta": "அன்னையாய் அத்தனாய்",
+   "en": "Annaiyai Athanai (As Mother, As Father)",
+   "about": "Episodes from the lives of Ramanuja and his disciples, told as devotional chapters.",
+   "match": [
+    "அன்னையாய் அத்தனாய்"
+   ]
+  },
+  "suki": {
+   "ta": "சுகி",
+   "en": "Suki",
+   "about": "Children's stories about a little girl named Suki and her talking companion Toffee.",
+   "match": [
+    "சுகி"
+   ]
+  },
+  "atchara-nathi": {
+   "ta": "அட்சர நதி",
+   "en": "Atchara Nathi (River of Letters)",
+   "about": "Essays on the writer La. Sa. Ramamirtham's fiction and philosophy.",
+   "match": [
+    "அட்சர நதி"
+   ]
+  },
+  "thirukkolur-pen-pillai-ragasiyam": {
+   "ta": "திருக்கோளூர் பெண்பிள்ளை ரகசியம்",
+   "en": "Thirukkolur Penpillai Ragasiyam (The Thirukkolur Woman's Secrets)",
+   "about": "A woman leaving Thirukkolur explains to Ramanuja, one saying at a time, why she feels unworthy to live there.",
+   "match": [
+    "திருக்கோளூர் பெண் பிள்ளை"
+   ]
+  },
+  "uyirin-payanam": {
+   "ta": "உயிரின் பயணம்",
+   "en": "Uyirin Payanam (The Journey of the Soul)",
+   "about": "A discussion of death, karma and the soul's journey to liberation.",
+   "match": [
+    "உயிரின் பயணம்"
+   ]
+  },
+  "the-conscious-return": {
+   "ta": "The Global Blueprint: The Conscious Return",
+   "en": "A book in English",
+   "about": "An English-language book in chapters, where a city boy named Vikram learns sustainable living from his elders.",
+   "match": [
+    "CHAPTER"
    ]
   }
  }

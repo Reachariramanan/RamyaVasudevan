@@ -63,6 +63,11 @@ export default function BlogPost() {
             {formatDate(meta.date)}{meta.tags?.length ? ` · ${meta.tags.map((t) => `#${t}`).join(' ')}` : ''}
           </p>
           <h1>{meta.title}</h1>
+          {meta.series && (
+            <p className="post-series">
+              <Link to={`/blog?series=${meta.series.id}`} title={meta.series.en}>▤ {meta.series.ta}</Link> · part {meta.series.part}
+            </p>
+          )}
         </header>
         {meta.cover && <img className="post-hero-img" src={meta.cover} alt="" />}
         <div className="post-body"><Markdown>{body}</Markdown></div>
@@ -76,6 +81,13 @@ export default function BlogPost() {
             Source: {SOURCES[meta.source.platform].label} ·{' '}
             <a href={meta.source.url} target="_blank" rel="noopener noreferrer">View original post ↗</a>
           </p>
+        )}
+        {post.series && (
+          <nav className="series-nav" aria-label="Parts of this series">
+            {post.series.prev ? <Link to={`/blog/${post.series.prev.slug}`}>‹ Part {post.series.prev.part}</Link> : <span />}
+            <Link to={`/blog?series=${meta.series.id}`}>All {post.series.count} parts</Link>
+            {post.series.next ? <Link to={`/blog/${post.series.next.slug}`}>Part {post.series.next.part} ›</Link> : <span />}
+          </nav>
         )}
         <footer className="post-foot">
           <a className="button" href={`https://wa.me/?text=${encodeURIComponent(`${meta.title} ${url}`)}`} target="_blank" rel="noopener noreferrer">Share on WhatsApp ↗</a>

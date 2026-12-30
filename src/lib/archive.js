@@ -22,6 +22,7 @@ export const archive = {
   manifest: () => cached('manifest.json'),
   month: (m) => cached(`months/${m}.json`),
   search: () => cached('search.json'),
+  series: () => cached('series.json'),
   post: (slug) => (isArchiveSlug(slug) ? getJson(`posts/${slug}.json`) : Promise.reject(new ApiError(404, 'Not found'))),
 };
 
@@ -44,6 +45,7 @@ export async function loadCatalogue() {
   return {
     months: saved.value?.months || [],
     topTags: saved.value?.tags || [],
+    series: saved.value?.series || [],
     extra: (written.value || []).map(asCard),
   };
 }

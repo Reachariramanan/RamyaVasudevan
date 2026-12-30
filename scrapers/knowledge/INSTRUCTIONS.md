@@ -68,3 +68,8 @@ Every post in your batch gets exactly one entry. Every tag id used in `posts` ha
   `sudha-murty`).
 - `places`: real places that matter to the post, at most 5.
 - `works`: books, texts, films, songs named in the post, at most 6.
+
+## Series
+If a post is a part of a serial listed under `series` in `fb.json`, give its entry `series` (that id)
+and `part` (the number she wrote). A new serial of three or more posts gets its own `series` entry
+with `ta`, `en`, a one-sentence `about`, and `match` (the words that open each part).

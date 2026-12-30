@@ -25,6 +25,7 @@ export default function Blog() {
   const tag = params.get('tag') || '';
   const q = params.get('q') || '';
   const page = Number(params.get('page')) || 1;
+  const series = params.get('series') || '';
 
   const [catalogue, setCatalogue] = useState(null);
   const [view, setView] = useState(null);
@@ -38,7 +39,7 @@ export default function Blog() {
 
   // What the list on screen was loaded for. Until it matches what is asked for, say it is loading
   // rather than showing the previous list under the new filter's name.
-  const wanted = JSON.stringify([q, tag, genre, page]);
+  const wanted = JSON.stringify([series, q, tag, genre, page]);
   const loading = !!view && view.wanted !== wanted;
 
   useEffect(() => {
@@ -47,6 +48,8 @@ export default function Blog() {
     const { months, extra } = catalogue;
     const common = { months, extra, page, size: PAGE_SIZE, loadMonth: archive.month };
     (async () => {
+      // A playlist shows its parts in order, from the first.
+      if (series) return refsPage({ ...common, refs: (await archive.series())[series] || [] });
       if (!q && !tag) return browsePage({ ...common, genre });
       const index = await archive.search().catch(() => ({ rows: [], labels: {} }));
       const refs = filterRows([...index.rows, ...extraRows(extra)], { q, tag, genre });
@@ -55,11 +58,11 @@ export default function Blog() {
       .then((v) => live && (setView({ ...v, wanted }), setFailed(false)))
       .catch(() => live && setFailed(true));
     return () => { live = false; };
-  }, [catalogue, q, tag, genre, page]);
+  }, [catalogue, series, q, tag, genre, page]);
 
   // Changing a filter starts again from the first page.
   const show = (next, keepPage = false) => {
-    const all = { genre, tag, q, page: keepPage ? page : 1, ...next };
+    const all = { series, genre, tag, q, page: keepPage ? page : 1, ...next };
     setParams(Object.fromEntries(Object.entries(all).filter(([k, v]) => v && !(k === 'page' && v === 1))), { replace: true });
   };
 
@@ -82,6 +85,8 @@ export default function Blog() {
     : [];
   const empty = catalogue && !catalogue.months.length && !catalogue.extra.length;
   const filtered = genre || tag || q;
+  const playlist = series ? catalogue?.series.find((s) => s.id === series) : null;
+  const open = (id) => { setText(''); setParams(id ? { series: id } : {}, { replace: true }); };
   const tagLabel = catalogue?.topTags.find((t) => t.key === tag)?.en || view?.tagLabel || tag.split(':')[1];
 
   const chip = (key, label, on, onClick, title) => (
@@ -105,7 +110,37 @@ export default function Blog() {
         {!failed && view === null && <p className="notice" aria-live="polite">Loading…</p>}
         {empty && <p className="notice">The first post is on its way. Please check back soon.</p>}
 
-        {catalogue && !empty && (
+        {series && catalogue && (
+          <div className="playlist-head">
+            <button type="button" className="link-button" onClick={() => open('')}>← All posts</button>
+            {playlist ? (
+              <>
+                <p className="section-kicker">Series · {playlist.count} posts, in order</p>
+                <h2>{playlist.ta}</h2>
+                <p><strong>{playlist.en}</strong>{playlist.about ? ` — ${playlist.about}` : ''}</p>
+              </>
+            ) : <p className="notice">That series is not here.</p>}
+          </div>
+        )}
+
+        {!series && !filtered && page === 1 && catalogue?.series.length > 0 && (
+          <div className="playlists">
+            <h2>Series</h2>
+            <ul>
+              {catalogue.series.map((s) => (
+                <li key={s.id}>
+                  <button type="button" className="playlist-card" onClick={() => open(s.id)} title={s.about}>
+                    {s.cover ? <img src={s.cover} alt="" loading="lazy" decoding="async" /> : <span className="playlist-blank" />}
+                    <strong>{s.ta}</strong>
+                    <small>{s.en} · {s.count} posts</small>
+                  </button>
+                </li>
+              ))}
+            </ul>
+          </div>
+        )}
+
+        {catalogue && !empty && !series && (
           <div className="blog-tools">
             <input type="search" className="blog-search" value={text} onChange={(e) => setText(e.target.value)} placeholder="Search posts — தேடுக" aria-label="Search posts" />
             {used.length > 0 && (
@@ -151,6 +186,11 @@ export default function Blog() {
                   </Link>
                 )}
                 <span className="tag">{genreLabel(p.genre)} · {formatDate(p.date)} · {p.minutes} min read</span>
+                {p.series && (
+                  <button type="button" className="series-badge" onClick={() => { open(p.series.id); top.current?.scrollIntoView(); }}>
+                    ▤ {p.series.ta} · {p.series.part}
+                  </button>
+                )}
                 <h3><Link to={`/blog/${p.slug}`}>{p.title}</Link></h3>
                 {p.excerpt && <p>{p.excerpt}</p>}
                 <Link className="arrow" to={`/blog/${p.slug}`}>Read the post ↗</Link>
@@ -158,7 +198,9 @@ export default function Blog() {
             ))}
           </div>
         )}
-        {view && <Pager page={view.page} pages={pageCount(view.total, PAGE_SIZE)} onPage={turn} label="Pages of posts" />}
+        {view && (
+          <Pager page={view.page} pages={pageCount(view.total, PAGE_SIZE)} onPage={turn} label="Pages of posts" {...(series ? { back: 'Earlier parts', forward: 'Later parts' } : {})} />
+        )}
       </section>
     </>
   );
